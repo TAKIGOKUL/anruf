@@ -1,0 +1,5252 @@
+[
+ {
+  "id": 1251,
+  "de": "der Arbeitsvertrag, ¨-e",
+  "lemma": "Arbeitsvertrag",
+  "en": "employment contract",
+  "ipa": "ˈaʁbaɪ̯tsfɛɐ̯ˌtʁaːk",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "work",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Lesen Sie den Arbeitsvertrag in Ruhe durch, bevor Sie unterschreiben.",
+    "en": "Read through the employment contract calmly before you sign."
+   },
+   {
+    "de": "In meinem Arbeitsvertrag stehen dreißig Urlaubstage pro Jahr.",
+    "en": "My employment contract states thirty days' holiday per year."
+   }
+  ]
+ },
+ {
+  "id": 1252,
+  "de": "die Probezeit, -en",
+  "lemma": "Probezeit",
+  "en": "probationary period",
+  "ipa": "ˈpʁoːbəˌtsaɪ̯t",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "work",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Probezeit dauert bei uns sechs Monate.",
+    "en": "The probationary period here lasts six months."
+   },
+   {
+    "de": "In der Probezeit kann man mit zwei Wochen Frist kündigen.",
+    "en": "During probation you can give two weeks' notice."
+   }
+  ]
+ },
+ {
+  "id": 1253,
+  "de": "die Arbeitszeit, -en",
+  "lemma": "Arbeitszeit",
+  "en": "working hours",
+  "ipa": "ˈaʁbaɪ̯tsˌtsaɪ̯t",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "work",
+  "notes": "Gleitzeit = flexitime",
+  "examples": [
+   {
+    "de": "Meine Arbeitszeit ist von acht bis halb fünf.",
+    "en": "My working hours are from eight until half past four."
+   },
+   {
+    "de": "Wir haben flexible Arbeitszeiten und können früher gehen.",
+    "en": "We have flexible working hours and can leave earlier."
+   }
+  ]
+ },
+ {
+  "id": 1254,
+  "de": "Vollzeit",
+  "lemma": "Vollzeit",
+  "en": "full-time",
+  "ipa": "ˈfɔlˌtsaɪ̯t",
+  "pos": "adv",
+  "level": "B1",
+  "topic": "work",
+  "notes": "in Vollzeit arbeiten; Gegenteil: Teilzeit",
+  "examples": [
+   {
+    "de": "Ich arbeite Vollzeit, also vierzig Stunden pro Woche.",
+    "en": "I work full-time, that is forty hours a week."
+   },
+   {
+    "de": "Nach der Elternzeit möchte ich wieder in Vollzeit arbeiten.",
+    "en": "After parental leave I'd like to work full-time again."
+   }
+  ]
+ },
+ {
+  "id": 1255,
+  "de": "Teilzeit",
+  "lemma": "Teilzeit",
+  "en": "part-time",
+  "ipa": "ˈtaɪ̯lˌtsaɪ̯t",
+  "pos": "adv",
+  "level": "B1",
+  "topic": "work",
+  "notes": "in Teilzeit arbeiten",
+  "examples": [
+   {
+    "de": "Seit die Kinder da sind, arbeite ich in Teilzeit.",
+    "en": "Since the kids came along I've been working part-time."
+   },
+   {
+    "de": "Die Stelle ist auch in Teilzeit möglich.",
+    "en": "The position is also available part-time."
+   }
+  ]
+ },
+ {
+  "id": 1256,
+  "de": "der Minijob, -s",
+  "lemma": "Minijob",
+  "en": "mini-job (up to a low monthly limit)",
+  "ipa": "ˈmɪniˌdʒɔp",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "work",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Neben dem Studium habe ich einen Minijob im Supermarkt.",
+    "en": "Alongside my studies I have a mini-job at the supermarket."
+   },
+   {
+    "de": "Im Minijob muss man keine Steuern zahlen.",
+    "en": "You don't have to pay tax in a mini-job."
+   }
+  ]
+ },
+ {
+  "id": 1257,
+  "de": "die Fachkraft, ¨-e",
+  "lemma": "Fachkraft",
+  "en": "skilled worker, specialist",
+  "ipa": "ˈfaxˌkʁaft",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "work",
+  "notes": "der Fachkräftemangel",
+  "examples": [
+   {
+    "de": "In der Pflege werden dringend Fachkräfte gesucht.",
+    "en": "Skilled workers are urgently needed in nursing."
+   },
+   {
+    "de": "Der Fachkräftemangel ist für viele Firmen ein großes Problem.",
+    "en": "The skills shortage is a big problem for many companies."
+   }
+  ]
+ },
+ {
+  "id": 1258,
+  "de": "das Team, -s",
+  "lemma": "Team",
+  "en": "team",
+  "ipa": "tiːm",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "work",
+  "notes": "das Team, -s",
+  "examples": [
+   {
+    "de": "Unser Team besteht aus sechs Leuten aus vier Ländern.",
+    "en": "Our team consists of six people from four countries."
+   },
+   {
+    "de": "Im Team arbeitet es sich einfach besser.",
+    "en": "Working as a team is simply better."
+   }
+  ]
+ },
+ {
+  "id": 1259,
+  "de": "die Zusammenarbeit",
+  "lemma": "Zusammenarbeit",
+  "en": "cooperation, collaboration",
+  "ipa": "tsuˈzamənˌʔaʁbaɪ̯t",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "work",
+  "notes": "zusammenarbeiten",
+  "examples": [
+   {
+    "de": "Vielen Dank für die gute Zusammenarbeit!",
+    "en": "Thank you for the good cooperation!"
+   },
+   {
+    "de": "Die Zusammenarbeit mit der neuen Abteilung klappt sehr gut.",
+    "en": "Working with the new department is going very well."
+   }
+  ]
+ },
+ {
+  "id": 1260,
+  "de": "der Vorgesetzte, -n",
+  "lemma": "Vorgesetzte",
+  "en": "superior, line manager",
+  "ipa": "ˈfoːɐ̯ɡəˌzɛtstə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "work",
+  "notes": "adjektivisch dekliniert; f: die Vorgesetzte",
+  "examples": [
+   {
+    "de": "Sprechen Sie das Problem am besten direkt mit Ihrem Vorgesetzten an.",
+    "en": "It's best to raise the problem directly with your line manager."
+   },
+   {
+    "de": "Meine Vorgesetzte hat mir mehr Verantwortung gegeben.",
+    "en": "My manager has given me more responsibility."
+   }
+  ]
+ },
+ {
+  "id": 1261,
+  "de": "die Verantwortung",
+  "lemma": "Verantwortung",
+  "en": "responsibility",
+  "ipa": "fɛɐ̯ˈʔantvɔʁtʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "work",
+  "notes": "Verantwortung übernehmen",
+  "examples": [
+   {
+    "de": "Als Teamleiterin trage ich die Verantwortung für zehn Leute.",
+    "en": "As team leader I'm responsible for ten people."
+   },
+   {
+    "de": "Er will keine Verantwortung für den Fehler übernehmen.",
+    "en": "He won't take responsibility for the mistake."
+   }
+  ]
+ },
+ {
+  "id": 1262,
+  "de": "die Leistung, -en",
+  "lemma": "Leistung",
+  "en": "performance, achievement; benefit",
+  "ipa": "ˈlaɪ̯stʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "work",
+  "notes": "Leistungen der Krankenkasse",
+  "examples": [
+   {
+    "de": "Mein Chef ist mit meiner Leistung sehr zufrieden.",
+    "en": "My boss is very pleased with my performance."
+   },
+   {
+    "de": "Diese Leistung wird von der Krankenkasse nicht übernommen.",
+    "en": "This service isn't covered by the health insurer."
+   }
+  ]
+ },
+ {
+  "id": 1263,
+  "de": "leisten",
+  "lemma": "leisten",
+  "en": "to achieve, to perform",
+  "ipa": "ˈlaɪ̯stn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "work",
+  "notes": "Hilfe leisten; sich leisten = afford",
+  "examples": [
+   {
+    "de": "Das Team hat dieses Jahr Großartiges geleistet.",
+    "en": "The team achieved great things this year."
+   },
+   {
+    "de": "Jeder ist verpflichtet, Erste Hilfe zu leisten.",
+    "en": "Everyone is obliged to give first aid."
+   }
+  ]
+ },
+ {
+  "id": 1264,
+  "de": "die Erste Hilfe",
+  "lemma": "Erste Hilfe",
+  "en": "first aid",
+  "ipa": "ˈeːɐ̯stə ˈhɪlfə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "der Erste-Hilfe-Kurs",
+  "examples": [
+   {
+    "de": "Für den Führerschein braucht man einen Erste-Hilfe-Kurs.",
+    "en": "You need a first-aid course for a driving licence."
+   },
+   {
+    "de": "Bis der Krankenwagen kam, hat sie Erste Hilfe geleistet.",
+    "en": "She gave first aid until the ambulance arrived."
+   }
+  ]
+ },
+ {
+  "id": 1265,
+  "de": "der Kundenservice",
+  "lemma": "Kundenservice",
+  "en": "customer service",
+  "ipa": "ˈkʊndn̩ˌzøːɐ̯vɪs",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "shopping_money",
+  "notes": "der Kundenservice; die Hotline",
+  "examples": [
+   {
+    "de": "Ich habe den Kundenservice schon dreimal angerufen.",
+    "en": "I've already called customer service three times."
+   },
+   {
+    "de": "Der Kundenservice hat mir sofort eine neue Karte geschickt.",
+    "en": "Customer service sent me a new card straight away."
+   }
+  ]
+ },
+ {
+  "id": 1266,
+  "de": "die Ausrede, -n",
+  "lemma": "Ausrede",
+  "en": "excuse",
+  "ipa": "ˈaʊ̯sˌʁeːdə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Das ist doch nur eine Ausrede, weil du keine Lust hast!",
+    "en": "That's just an excuse because you don't feel like it!"
+   },
+   {
+    "de": "Er hat immer eine Ausrede, wenn er zu spät kommt.",
+    "en": "He always has an excuse when he's late."
+   }
+  ]
+ },
+ {
+  "id": 1267,
+  "de": "das Entschuldigungsschreiben, -",
+  "lemma": "Entschuldigungsschreiben",
+  "en": "letter of excuse",
+  "ipa": "ɛntˈʃʊldɪɡʊŋsˌʃʁaɪ̯bn̩",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "das Entschuldigungsschreiben",
+  "examples": [
+   {
+    "de": "Für die Schule brauche ich ein Entschuldigungsschreiben von den Eltern.",
+    "en": "For school I need a letter of excuse from my parents."
+   },
+   {
+    "de": "Ohne Entschuldigungsschreiben gilt der Tag als unentschuldigt.",
+    "en": "Without a note the day counts as unexcused absence."
+   }
+  ]
+ },
+ {
+  "id": 1268,
+  "de": "die Anwesenheit",
+  "lemma": "Anwesenheit",
+  "en": "presence, attendance",
+  "ipa": "ˈanveːzn̩haɪ̯t",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "anwesend / abwesend",
+  "examples": [
+   {
+    "de": "Im Integrationskurs wird die Anwesenheit jeden Tag kontrolliert.",
+    "en": "Attendance is checked every day in the integration course."
+   },
+   {
+    "de": "Alle Mitarbeiter waren bei der Besprechung anwesend.",
+    "en": "All the employees were present at the meeting."
+   }
+  ]
+ },
+ {
+  "id": 1269,
+  "de": "die Bedingung, -en",
+  "lemma": "Bedingung",
+  "en": "condition",
+  "ipa": "bəˈdɪŋʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "opinion_argument",
+  "notes": "unter der Bedingung, dass ...",
+  "examples": [
+   {
+    "de": "Ich helfe dir unter einer Bedingung: Du kochst heute.",
+    "en": "I'll help you on one condition: you cook today."
+   },
+   {
+    "de": "Die Arbeitsbedingungen in der Fabrik sind schlecht.",
+    "en": "The working conditions in the factory are poor."
+   }
+  ]
+ },
+ {
+  "id": 1270,
+  "de": "die Voraussetzung, -en",
+  "lemma": "Voraussetzung",
+  "en": "prerequisite, requirement",
+  "ipa": "foˈʁaʊ̯sˌzɛtsʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "opinion_argument",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Gute Deutschkenntnisse sind eine Voraussetzung für die Stelle.",
+    "en": "Good German is a requirement for the job."
+   },
+   {
+    "de": "Welche Voraussetzungen muss ich für die Einbürgerung erfüllen?",
+    "en": "What requirements must I meet for naturalisation?"
+   }
+  ]
+ },
+ {
+  "id": 1271,
+  "de": "erfüllen",
+  "lemma": "erfüllen",
+  "en": "to fulfil, to meet",
+  "ipa": "ɛɐ̯ˈfʏlən",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "bureaucracy",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Leider erfüllen Sie nicht alle Voraussetzungen.",
+    "en": "Unfortunately you don't meet all the requirements."
+   },
+   {
+    "de": "Mit der Reise hat er sich einen Traum erfüllt.",
+    "en": "With the trip he fulfilled a dream."
+   }
+  ]
+ },
+ {
+  "id": 1272,
+  "de": "die Kenntnisse (Pl.)",
+  "lemma": "Kenntnisse",
+  "en": "knowledge, skills",
+  "ipa": "ˈkɛntnɪsə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "work",
+  "notes": "Sprachkenntnisse, Computerkenntnisse",
+  "examples": [
+   {
+    "de": "Sie brauchen gute Kenntnisse in Excel.",
+    "en": "You need good knowledge of Excel."
+   },
+   {
+    "de": "Meine Deutschkenntnisse reichen für den Alltag.",
+    "en": "My German is good enough for everyday life."
+   }
+  ]
+ },
+ {
+  "id": 1273,
+  "de": "die Fähigkeit, -en",
+  "lemma": "Fähigkeit",
+  "en": "ability, skill",
+  "ipa": "ˈfɛːɪçkaɪ̯t",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "work",
+  "notes": "fähig = capable",
+  "examples": [
+   {
+    "de": "Sie hat die Fähigkeit, Menschen zu motivieren.",
+    "en": "She has the ability to motivate people."
+   },
+   {
+    "de": "Welche Fähigkeiten bringen Sie für die Stelle mit?",
+    "en": "What skills do you bring to the position?"
+   }
+  ]
+ },
+ {
+  "id": 1274,
+  "de": "die Stärke, -n",
+  "lemma": "Stärke",
+  "en": "strength",
+  "ipa": "ˈʃtɛʁkə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "work",
+  "notes": "Stärken und Schwächen",
+  "examples": [
+   {
+    "de": "Was sind Ihre größten Stärken und Schwächen?",
+    "en": "What are your greatest strengths and weaknesses?"
+   },
+   {
+    "de": "Geduld ist nicht gerade meine Stärke.",
+    "en": "Patience isn't exactly my strong point."
+   }
+  ]
+ },
+ {
+  "id": 1275,
+  "de": "die Schwäche, -n",
+  "lemma": "Schwäche",
+  "en": "weakness",
+  "ipa": "ˈʃvɛçə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "work",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Eine meiner Schwächen ist, dass ich schlecht Nein sagen kann.",
+    "en": "One of my weaknesses is that I find it hard to say no."
+   },
+   {
+    "de": "Nach der Grippe spüre ich noch eine allgemeine Schwäche.",
+    "en": "After the flu I still feel generally weak."
+   }
+  ]
+ },
+ {
+  "id": 1276,
+  "de": "selbstständig",
+  "lemma": "selbstständig",
+  "en": "independent; self-employed",
+  "ipa": "ˈzɛlpstˌʃtɛndɪç",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "work",
+  "notes": "sich selbstständig machen = start a business",
+  "examples": [
+   {
+    "de": "Sie arbeitet sehr selbstständig und zuverlässig.",
+    "en": "She works very independently and reliably."
+   },
+   {
+    "de": "Mein Mann hat sich als Friseur selbstständig gemacht.",
+    "en": "My husband has set up his own business as a hairdresser."
+   }
+  ]
+ },
+ {
+  "id": 1277,
+  "de": "zuverlässig",
+  "lemma": "zuverlässig",
+  "en": "reliable",
+  "ipa": "ˈtsuːfɛɐ̯ˌlɛsɪç",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "work",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Wir suchen eine zuverlässige Babysitterin für zwei Abende.",
+    "en": "We're looking for a reliable babysitter for two evenings."
+   },
+   {
+    "de": "Der Bus ist hier leider nicht besonders zuverlässig.",
+    "en": "Unfortunately the bus here isn't particularly reliable."
+   }
+  ]
+ },
+ {
+  "id": 1278,
+  "de": "flexibel",
+  "lemma": "flexibel",
+  "en": "flexible",
+  "ipa": "flɛˈksiːbl̩",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "work",
+  "notes": "flexibler",
+  "examples": [
+   {
+    "de": "Ich bin zeitlich flexibel und kann auch am Wochenende arbeiten.",
+    "en": "I'm flexible with my time and can also work weekends."
+   },
+   {
+    "de": "Die Firma bietet flexible Arbeitszeiten an.",
+    "en": "The company offers flexible working hours."
+   }
+  ]
+ },
+ {
+  "id": 1279,
+  "de": "fleißig",
+  "lemma": "fleißig",
+  "en": "hard-working, diligent",
+  "ipa": "ˈflaɪ̯sɪç",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "work",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Sie ist sehr fleißig und lernt jeden Abend Vokabeln.",
+    "en": "She's very hard-working and learns vocabulary every evening."
+   },
+   {
+    "de": "Die fleißigen Kollegen bleiben oft länger im Büro.",
+    "en": "The hard-working colleagues often stay longer at the office."
+   }
+  ]
+ },
+ {
+  "id": 1280,
+  "de": "ehrlich",
+  "lemma": "ehrlich",
+  "en": "honest",
+  "ipa": "ˈeːɐ̯lɪç",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "ehrlich gesagt = to be honest",
+  "examples": [
+   {
+    "de": "Ehrlich gesagt gefällt mir die Wohnung nicht.",
+    "en": "To be honest I don't like the flat."
+   },
+   {
+    "de": "Danke, dass du so ehrlich zu mir warst.",
+    "en": "Thanks for being so honest with me."
+   }
+  ]
+ },
+ {
+  "id": 1281,
+  "de": "ernst",
+  "lemma": "ernst",
+  "en": "serious",
+  "ipa": "ɛʁnst",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "ernst nehmen = take seriously",
+  "examples": [
+   {
+    "de": "Nehmen Sie die Schmerzen ernst und gehen Sie zum Arzt.",
+    "en": "Take the pain seriously and go to the doctor."
+   },
+   {
+    "de": "Meinst du das ernst oder machst du Spaß?",
+    "en": "Are you serious or are you joking?"
+   }
+  ]
+ },
+ {
+  "id": 1282,
+  "de": "geduldig",
+  "lemma": "geduldig",
+  "en": "patient",
+  "ipa": "ɡəˈdʊldɪç",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Lehrerin ist sehr geduldig mit uns.",
+    "en": "The teacher is very patient with us."
+   },
+   {
+    "de": "Bitte seien Sie noch ein bisschen geduldig.",
+    "en": "Please be patient a little longer."
+   }
+  ]
+ },
+ {
+  "id": 1283,
+  "de": "neugierig",
+  "lemma": "neugierig",
+  "en": "curious",
+  "ipa": "ˈnɔɪ̯ˌɡiːʁɪç",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "auf + Akk",
+  "examples": [
+   {
+    "de": "Ich bin schon neugierig auf die neue Kollegin.",
+    "en": "I'm curious to meet the new colleague."
+   },
+   {
+    "de": "Unsere Nachbarin ist ziemlich neugierig und schaut aus dem Fenster.",
+    "en": "Our neighbour is pretty nosy and looks out of the window."
+   }
+  ]
+ },
+ {
+  "id": 1284,
+  "de": "schüchtern",
+  "lemma": "schüchtern",
+  "en": "shy",
+  "ipa": "ˈʃʏçtɐn",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Am Anfang war ich im Kurs sehr schüchtern.",
+    "en": "At first I was very shy in the course."
+   },
+   {
+    "de": "Unser Sohn ist schüchtern und spricht wenig mit Fremden.",
+    "en": "Our son is shy and speaks little with strangers."
+   }
+  ]
+ },
+ {
+  "id": 1285,
+  "de": "die Laune, -n",
+  "lemma": "Laune",
+  "en": "mood",
+  "ipa": "ˈlaʊ̯nə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "gute/schlechte Laune haben",
+  "examples": [
+   {
+    "de": "Warum hast du heute so schlechte Laune?",
+    "en": "Why are you in such a bad mood today?"
+   },
+   {
+    "de": "Bei Sonnenschein habe ich sofort bessere Laune.",
+    "en": "When the sun shines I'm in a better mood straight away."
+   }
+  ]
+ },
+ {
+  "id": 1286,
+  "de": "die Stimmung, -en",
+  "lemma": "Stimmung",
+  "en": "mood, atmosphere",
+  "ipa": "ˈʃtɪmʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Auf der Feier war die Stimmung richtig gut.",
+    "en": "The atmosphere at the party was really good."
+   },
+   {
+    "de": "Im Team ist die Stimmung gerade etwas angespannt.",
+    "en": "The mood in the team is a bit tense at the moment."
+   }
+  ]
+ },
+ {
+  "id": 1287,
+  "de": "Angst haben",
+  "lemma": "Angst haben",
+  "en": "to be afraid",
+  "ipa": "aŋst ˈhaːbn̩",
+  "pos": "phrase",
+  "level": "A2",
+  "topic": "social_feelings",
+  "notes": "vor + Dat",
+  "examples": [
+   {
+    "de": "Mein Sohn hat Angst vor großen Hunden.",
+    "en": "My son is afraid of big dogs."
+   },
+   {
+    "de": "Ich habe Angst, dass ich die Prüfung nicht bestehe.",
+    "en": "I'm afraid I won't pass the exam."
+   }
+  ]
+ },
+ {
+  "id": 1288,
+  "de": "sich Sorgen machen",
+  "lemma": "sich Sorgen machen",
+  "en": "to worry",
+  "ipa": "zɪç ˈzɔʁɡn̩ ˈmaxn̩",
+  "pos": "phrase",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "um + Akk",
+  "examples": [
+   {
+    "de": "Du musst dir keine Sorgen um mich machen.",
+    "en": "You don't need to worry about me."
+   },
+   {
+    "de": "Meine Eltern machen sich Sorgen, weil ich so weit weg wohne.",
+    "en": "My parents worry because I live so far away."
+   }
+  ]
+ },
+ {
+  "id": 1289,
+  "de": "beruhigen",
+  "lemma": "beruhigen",
+  "en": "to calm down, to reassure",
+  "ipa": "bəˈʁuːɪɡn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "sich beruhigen",
+  "examples": [
+   {
+    "de": "Beruhige dich, wir finden eine Lösung.",
+    "en": "Calm down, we'll find a solution."
+   },
+   {
+    "de": "Die Worte des Arztes haben mich sehr beruhigt.",
+    "en": "The doctor's words reassured me a lot."
+   }
+  ]
+ },
+ {
+  "id": 1290,
+  "de": "sich aufregen",
+  "lemma": "aufregen",
+  "en": "to get worked up",
+  "ipa": "zɪç ˈaʊ̯fˌʁeːɡn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "reflexiv, trennbar; über + Akk",
+  "examples": [
+   {
+    "de": "Reg dich nicht so auf, das ist doch nicht so schlimm.",
+    "en": "Don't get so worked up, it's not that bad."
+   },
+   {
+    "de": "Mein Vater regt sich jeden Tag über die Nachrichten auf.",
+    "en": "My father gets worked up about the news every day."
+   }
+  ]
+ },
+ {
+  "id": 1291,
+  "de": "aufgeregt",
+  "lemma": "aufgeregt",
+  "en": "excited; nervous",
+  "ipa": "ˈaʊ̯fɡəˌʁeːkt",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Kinder sind vor Weihnachten ganz aufgeregt.",
+    "en": "The children are really excited before Christmas."
+   },
+   {
+    "de": "Vor der Operation war ich ziemlich aufgeregt.",
+    "en": "I was quite nervous before the operation."
+   }
+  ]
+ },
+ {
+  "id": 1292,
+  "de": "erleichtert",
+  "lemma": "erleichtert",
+  "en": "relieved",
+  "ipa": "ɛɐ̯ˈlaɪ̯çtɐt",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich bin so erleichtert, dass alles gut gegangen ist.",
+    "en": "I'm so relieved that everything went well."
+   },
+   {
+    "de": "Nach dem Befund war die ganze Familie erleichtert.",
+    "en": "After the results the whole family was relieved."
+   }
+  ]
+ },
+ {
+  "id": 1293,
+  "de": "die Trauer",
+  "lemma": "Trauer",
+  "en": "grief, mourning",
+  "ipa": "ˈtʁaʊ̯ɐ",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "social_feelings",
+  "notes": "trauern um + Akk",
+  "examples": [
+   {
+    "de": "In der Zeit der Trauer hat mir meine Familie sehr geholfen.",
+    "en": "During the time of mourning my family helped me a lot."
+   },
+   {
+    "de": "Wir trauern um unseren lieben Kollegen.",
+    "en": "We mourn our dear colleague."
+   }
+  ]
+ },
+ {
+  "id": 1294,
+  "de": "die Beerdigung, -en",
+  "lemma": "Beerdigung",
+  "en": "funeral",
+  "ipa": "bəˈʔeːɐ̯dɪɡʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "auch: die Beisetzung",
+  "examples": [
+   {
+    "de": "Zur Beerdigung kamen über hundert Menschen.",
+    "en": "Over a hundred people came to the funeral."
+   },
+   {
+    "de": "Ich nehme mir für die Beerdigung einen Tag frei.",
+    "en": "I'm taking a day off for the funeral."
+   }
+  ]
+ },
+ {
+  "id": 1295,
+  "de": "das Beileid",
+  "lemma": "Beileid",
+  "en": "condolences",
+  "ipa": "ˈbaɪ̯ˌlaɪ̯t",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "Herzliches Beileid! = My condolences",
+  "examples": [
+   {
+    "de": "Mein herzliches Beileid zum Tod Ihrer Mutter.",
+    "en": "My deepest condolences on the death of your mother."
+   },
+   {
+    "de": "Wir möchten Ihnen unser Beileid aussprechen.",
+    "en": "We would like to express our condolences."
+   }
+  ]
+ },
+ {
+  "id": 1296,
+  "de": "der Tod",
+  "lemma": "Tod",
+  "en": "death",
+  "ipa": "toːt",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "tot = dead",
+  "examples": [
+   {
+    "de": "Nach dem Tod ihres Mannes ist sie zu ihrer Tochter gezogen.",
+    "en": "After her husband's death she moved in with her daughter."
+   },
+   {
+    "de": "Der plötzliche Tod hat uns alle geschockt.",
+    "en": "The sudden death shocked us all."
+   }
+  ]
+ },
+ {
+  "id": 1297,
+  "de": "lebendig",
+  "lemma": "lebendig",
+  "en": "alive, lively",
+  "ipa": "leˈbɛndɪç",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Das Viertel ist abends sehr lebendig.",
+    "en": "The neighbourhood is very lively in the evenings."
+   },
+   {
+    "de": "Die Lehrerin erklärt Geschichte sehr lebendig.",
+    "en": "The teacher explains history in a very lively way."
+   }
+  ]
+ },
+ {
+  "id": 1298,
+  "de": "die Kreditkarte, -n",
+  "lemma": "Kreditkarte",
+  "en": "credit card",
+  "ipa": "kʁeˈdiːtˌkaʁtə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Kann ich im Hotel mit Kreditkarte bezahlen?",
+    "en": "Can I pay by credit card at the hotel?"
+   },
+   {
+    "de": "Für die Mietwagenbuchung braucht man eine Kreditkarte.",
+    "en": "You need a credit card to book a rental car."
+   }
+  ]
+ },
+ {
+  "id": 1299,
+  "de": "das Girokonto, -konten",
+  "lemma": "Girokonto",
+  "en": "current account",
+  "ipa": "ˈʒiːʁoˌkɔnto",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Für das Gehalt brauchen Sie ein Girokonto in Deutschland.",
+    "en": "You need a German current account for your salary."
+   },
+   {
+    "de": "Ein Girokonto ohne Gebühren ist heute selten.",
+    "en": "A current account with no fees is rare nowadays."
+   }
+  ]
+ },
+ {
+  "id": 1300,
+  "de": "eröffnen",
+  "lemma": "eröffnen",
+  "en": "to open (account, business)",
+  "ipa": "ɛɐ̯ˈʔœfnən",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "shopping_money",
+  "notes": "untrennbar",
+  "examples": [
+   {
+    "de": "Ich möchte gern ein Konto eröffnen.",
+    "en": "I'd like to open an account."
+   },
+   {
+    "de": "Nächsten Monat eröffnet in unserer Straße ein neues Café.",
+    "en": "A new café is opening in our street next month."
+   }
+  ]
+ },
+ {
+  "id": 1301,
+  "de": "der Dauerauftrag, ¨-e",
+  "lemma": "Dauerauftrag",
+  "en": "standing order",
+  "ipa": "ˈdaʊ̯ɐˌʔaʊ̯ftʁaːk",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Miete zahle ich per Dauerauftrag.",
+    "en": "I pay the rent by standing order."
+   },
+   {
+    "de": "Ich muss den Dauerauftrag nach der Mieterhöhung ändern.",
+    "en": "I have to change the standing order after the rent increase."
+   }
+  ]
+ },
+ {
+  "id": 1302,
+  "de": "die Lastschrift, -en",
+  "lemma": "Lastschrift",
+  "en": "direct debit",
+  "ipa": "ˈlastˌʃʁɪft",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "shopping_money",
+  "notes": "das Lastschriftverfahren; abbuchen",
+  "examples": [
+   {
+    "de": "Der Beitrag wird per Lastschrift abgebucht.",
+    "en": "The contribution is collected by direct debit."
+   },
+   {
+    "de": "Ich habe die Lastschrift zurückgehen lassen, weil sie falsch war.",
+    "en": "I had the direct debit reversed because it was wrong."
+   }
+  ]
+ },
+ {
+  "id": 1303,
+  "de": "abbuchen",
+  "lemma": "abbuchen",
+  "en": "to debit",
+  "ipa": "ˈapˌbuːxn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "shopping_money",
+  "notes": "trennbar",
+  "examples": [
+   {
+    "de": "Der Betrag wird am Monatsanfang von Ihrem Konto abgebucht.",
+    "en": "The amount is debited from your account at the start of the month."
+   },
+   {
+    "de": "Die Bank hat zweimal die gleiche Summe abgebucht.",
+    "en": "The bank debited the same amount twice."
+   }
+  ]
+ },
+ {
+  "id": 1304,
+  "de": "der Kontoauszug, ¨-e",
+  "lemma": "Kontoauszug",
+  "en": "bank statement",
+  "ipa": "ˈkɔntoˌʔaʊ̯stsuːk",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Für den Antrag brauchen Sie die Kontoauszüge der letzten drei Monate.",
+    "en": "For the application you need the last three months' bank statements."
+   },
+   {
+    "de": "Auf dem Kontoauszug sehe ich eine unbekannte Abbuchung.",
+    "en": "I can see an unknown debit on my bank statement."
+   }
+  ]
+ },
+ {
+  "id": 1305,
+  "de": "die Summe, -n",
+  "lemma": "Summe",
+  "en": "sum, total",
+  "ipa": "ˈzʊmə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Summe ist höher, als ich erwartet habe.",
+    "en": "The total is higher than I expected."
+   },
+   {
+    "de": "Er hat eine große Summe für ein Kinderhospiz gespendet.",
+    "en": "He donated a large sum to a children's hospice."
+   }
+  ]
+ },
+ {
+  "id": 1306,
+  "de": "die Kosten (Pl.)",
+  "lemma": "Kosten",
+  "en": "costs",
+  "ipa": "ˈkɔstn̩",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "shopping_money",
+  "notes": "auf Kosten von",
+  "examples": [
+   {
+    "de": "Die Kosten für die Brille übernimmt die Kasse nicht.",
+    "en": "The health insurer won't pay the costs of the glasses."
+   },
+   {
+    "de": "Die Kosten für den Umzug waren höher als gedacht.",
+    "en": "The cost of the move was higher than expected."
+   }
+  ]
+ },
+ {
+  "id": 1307,
+  "de": "kostenlos",
+  "lemma": "kostenlos",
+  "en": "free (of charge)",
+  "ipa": "ˈkɔstn̩ˌloːs",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "shopping_money",
+  "notes": "auch: gratis, umsonst",
+  "examples": [
+   {
+    "de": "Die Beratung ist für Sie kostenlos.",
+    "en": "The advice is free of charge for you."
+   },
+   {
+    "de": "Kinder unter sechs Jahren fahren kostenlos mit.",
+    "en": "Children under six travel free."
+   }
+  ]
+ },
+ {
+  "id": 1308,
+  "de": "umsonst",
+  "lemma": "umsonst",
+  "en": "free; in vain",
+  "ipa": "ʊmˈzɔnst",
+  "pos": "adv",
+  "level": "B1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Der Eintritt ins Museum ist heute umsonst.",
+    "en": "Admission to the museum is free today."
+   },
+   {
+    "de": "Ich bin umsonst zum Amt gefahren, es war geschlossen.",
+    "en": "I went to the office for nothing, it was closed."
+   }
+  ]
+ },
+ {
+  "id": 1309,
+  "de": "preiswert",
+  "lemma": "preiswert",
+  "en": "good value, inexpensive",
+  "ipa": "ˈpʁaɪ̯sˌveːɐ̯t",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Das Restaurant ist gut und preiswert.",
+    "en": "The restaurant is good and reasonably priced."
+   },
+   {
+    "de": "Gebrauchte Möbel sind oft sehr preiswert.",
+    "en": "Second-hand furniture is often very good value."
+   }
+  ]
+ },
+ {
+  "id": 1310,
+  "de": "gebraucht",
+  "lemma": "gebraucht",
+  "en": "used, second-hand",
+  "ipa": "ɡəˈbʁaʊ̯xt",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Wir haben das Kinderbett gebraucht gekauft.",
+    "en": "We bought the cot second-hand."
+   },
+   {
+    "de": "Ein gebrauchtes Auto ist für uns die beste Lösung.",
+    "en": "A used car is the best solution for us."
+   }
+  ]
+ },
+ {
+  "id": 1311,
+  "de": "der Flohmarkt, ¨-e",
+  "lemma": "Flohmarkt",
+  "en": "flea market",
+  "ipa": "ˈfloːˌmaʁkt",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Am Sonntag verkaufen wir alte Sachen auf dem Flohmarkt.",
+    "en": "On Sunday we're selling old things at the flea market."
+   },
+   {
+    "de": "Die Lampe habe ich auf dem Flohmarkt gefunden.",
+    "en": "I found the lamp at the flea market."
+   }
+  ]
+ },
+ {
+  "id": 1312,
+  "de": "die Garantie, -n",
+  "lemma": "Garantie",
+  "en": "guarantee, warranty",
+  "ipa": "ɡaʁanˈtiː",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Auf das Handy gibt es zwei Jahre Garantie.",
+    "en": "The phone comes with a two-year warranty."
+   },
+   {
+    "de": "Ist die Waschmaschine noch in der Garantie?",
+    "en": "Is the washing machine still under warranty?"
+   }
+  ]
+ },
+ {
+  "id": 1313,
+  "de": "die Reklamation, -en",
+  "lemma": "Reklamation",
+  "en": "complaint (about goods)",
+  "ipa": "ʁeklamaˈtsi̯oːn",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "shopping_money",
+  "notes": "reklamieren",
+  "examples": [
+   {
+    "de": "Ich möchte eine Reklamation machen, das Gerät ist defekt.",
+    "en": "I'd like to make a complaint, the device is faulty."
+   },
+   {
+    "de": "Für Reklamationen brauchen Sie den Kassenbon.",
+    "en": "You need the receipt for complaints."
+   }
+  ]
+ },
+ {
+  "id": 1314,
+  "de": "defekt",
+  "lemma": "defekt",
+  "en": "faulty, defective",
+  "ipa": "deˈfɛkt",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "shopping_money",
+  "notes": "auch: kaputt",
+  "examples": [
+   {
+    "de": "Der Fernseher war schon beim Auspacken defekt.",
+    "en": "The TV was faulty when we unpacked it."
+   },
+   {
+    "de": "Die Klingel ist seit Tagen defekt.",
+    "en": "The doorbell has been broken for days."
+   }
+  ]
+ },
+ {
+  "id": 1315,
+  "de": "das Gerät, -e",
+  "lemma": "Gerät",
+  "en": "device, appliance",
+  "ipa": "ɡəˈʁɛːt",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "media_tech",
+  "notes": "Haushaltsgerät",
+  "examples": [
+   {
+    "de": "Alle Geräte in der Küche sind neu.",
+    "en": "All the appliances in the kitchen are new."
+   },
+   {
+    "de": "Schalten Sie das Gerät aus, bevor Sie es reinigen.",
+    "en": "Switch off the device before cleaning it."
+   }
+  ]
+ },
+ {
+  "id": 1316,
+  "de": "einschalten",
+  "lemma": "einschalten",
+  "en": "to switch on",
+  "ipa": "ˈaɪ̯nˌʃaltn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "media_tech",
+  "notes": "trennbar; auch: anmachen",
+  "examples": [
+   {
+    "de": "Kannst du bitte die Heizung einschalten?",
+    "en": "Can you switch on the heating, please?"
+   },
+   {
+    "de": "Schalten Sie das Handy im Flugzeug in den Flugmodus.",
+    "en": "Switch your phone to flight mode on the plane."
+   }
+  ]
+ },
+ {
+  "id": 1317,
+  "de": "ausschalten",
+  "lemma": "ausschalten",
+  "en": "to switch off",
+  "ipa": "ˈaʊ̯sˌʃaltn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "media_tech",
+  "notes": "trennbar; auch: ausmachen",
+  "examples": [
+   {
+    "de": "Bitte schalten Sie während der Vorstellung Ihre Handys aus.",
+    "en": "Please switch off your phones during the performance."
+   },
+   {
+    "de": "Hast du den Computer vor dem Urlaub ausgeschaltet?",
+    "en": "Did you switch off the computer before the holiday?"
+   }
+  ]
+ },
+ {
+  "id": 1318,
+  "de": "anmachen",
+  "lemma": "anmachen",
+  "en": "to turn on",
+  "ipa": "ˈanˌmaxn̩",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "housing",
+  "notes": "trennbar; ugs.",
+  "examples": [
+   {
+    "de": "Mach bitte das Licht an, es ist so dunkel hier.",
+    "en": "Please turn the light on, it's so dark in here."
+   },
+   {
+    "de": "Im Winter machen wir abends den Kamin an.",
+    "en": "In winter we light the fireplace in the evening."
+   }
+  ]
+ },
+ {
+  "id": 1319,
+  "de": "ausmachen",
+  "lemma": "ausmachen",
+  "en": "to turn off; to arrange; to matter",
+  "ipa": "ˈaʊ̯sˌmaxn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "trennbar; Das macht nichts aus = it doesn't matter",
+  "examples": [
+   {
+    "de": "Mach bitte den Fernseher aus, wir essen jetzt.",
+    "en": "Please turn off the TV, we're eating now."
+   },
+   {
+    "de": "Macht es Ihnen etwas aus, wenn ich das Fenster öffne?",
+    "en": "Do you mind if I open the window?"
+   }
+  ]
+ },
+ {
+  "id": 1320,
+  "de": "die Bedienungsanleitung, -en",
+  "lemma": "Bedienungsanleitung",
+  "en": "instruction manual",
+  "ipa": "bəˈdiːnʊŋsˌʔanlaɪ̯tʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "media_tech",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Lies doch erst mal die Bedienungsanleitung!",
+    "en": "Why don't you read the instructions first!"
+   },
+   {
+    "de": "Die Bedienungsanleitung gibt es auch auf Deutsch.",
+    "en": "The instruction manual is also available in German."
+   }
+  ]
+ },
+ {
+  "id": 1321,
+  "de": "der Haushalt, -e",
+  "lemma": "Haushalt",
+  "en": "household; housework; budget",
+  "ipa": "ˈhaʊ̯sˌhalt",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Wir teilen uns die Arbeit im Haushalt.",
+    "en": "We share the housework."
+   },
+   {
+    "de": "In unserem Haushalt leben fünf Personen.",
+    "en": "Five people live in our household."
+   }
+  ]
+ },
+ {
+  "id": 1322,
+  "de": "die Wäsche",
+  "lemma": "Wäsche",
+  "en": "laundry, washing",
+  "ipa": "ˈvɛʃə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "Wäsche waschen/aufhängen",
+  "examples": [
+   {
+    "de": "Kannst du die Wäsche aufhängen, bevor du gehst?",
+    "en": "Can you hang out the washing before you go?"
+   },
+   {
+    "de": "Ich wasche die Wäsche immer am Sonntag.",
+    "en": "I always do the laundry on Sunday."
+   }
+  ]
+ },
+ {
+  "id": 1323,
+  "de": "aufräumen",
+  "lemma": "aufräumen",
+  "en": "to tidy up",
+  "ipa": "ˈaʊ̯fˌʁɔɪ̯mən",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "trennbar",
+  "examples": [
+   {
+    "de": "Räum bitte dein Zimmer auf, bevor Oma kommt.",
+    "en": "Please tidy your room before Grandma comes."
+   },
+   {
+    "de": "Nach der Party mussten wir stundenlang aufräumen.",
+    "en": "After the party we had to tidy up for hours."
+   }
+  ]
+ },
+ {
+  "id": 1324,
+  "de": "staubsaugen",
+  "lemma": "staubsaugen",
+  "en": "to vacuum",
+  "ipa": "ˈʃtaʊ̯pˌzaʊ̯ɡn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "Perfekt: hat gestaubsaugt; der Staubsauger",
+  "examples": [
+   {
+    "de": "Am Samstag sauge ich immer die ganze Wohnung.",
+    "en": "On Saturdays I always vacuum the whole flat."
+   },
+   {
+    "de": "Bitte nicht nach 22 Uhr staubsaugen.",
+    "en": "Please don't vacuum after 10 pm."
+   }
+  ]
+ },
+ {
+  "id": 1325,
+  "de": "spülen",
+  "lemma": "spülen",
+  "en": "to rinse; to wash up",
+  "ipa": "ˈʃpyːlən",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "Geschirr spülen",
+  "examples": [
+   {
+    "de": "Wer spült heute nach dem Essen das Geschirr?",
+    "en": "Who's doing the washing-up after dinner today?"
+   },
+   {
+    "de": "Spülen Sie den Mund nach dem Essen mit Wasser aus.",
+    "en": "Rinse your mouth with water after eating."
+   }
+  ]
+ },
+ {
+  "id": 1326,
+  "de": "das Geschirr",
+  "lemma": "Geschirr",
+  "en": "dishes, crockery",
+  "ipa": "ɡəˈʃɪʁ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Das schmutzige Geschirr steht noch in der Spüle.",
+    "en": "The dirty dishes are still in the sink."
+   },
+   {
+    "de": "Wir brauchen neues Geschirr für die Party.",
+    "en": "We need new crockery for the party."
+   }
+  ]
+ },
+ {
+  "id": 1327,
+  "de": "die Ordnung",
+  "lemma": "Ordnung",
+  "en": "order, tidiness",
+  "ipa": "ˈɔʁdnʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "in Ordnung = OK",
+  "examples": [
+   {
+    "de": "Ist alles in Ordnung mit dir?",
+    "en": "Is everything OK with you?"
+   },
+   {
+    "de": "In ihrer Wohnung herrscht immer perfekte Ordnung.",
+    "en": "Her flat is always perfectly tidy."
+   }
+  ]
+ },
+ {
+  "id": 1328,
+  "de": "der Schlüsseldienst, -e",
+  "lemma": "Schlüsseldienst",
+  "en": "locksmith service",
+  "ipa": "ˈʃlʏsl̩ˌdiːnst",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich habe mich ausgesperrt und muss den Schlüsseldienst rufen.",
+    "en": "I've locked myself out and have to call a locksmith."
+   },
+   {
+    "de": "Der Schlüsseldienst am Wochenende ist sehr teuer.",
+    "en": "The weekend locksmith service is very expensive."
+   }
+  ]
+ },
+ {
+  "id": 1329,
+  "de": "abschließen",
+  "lemma": "abschließen",
+  "en": "to lock; to complete",
+  "ipa": "ˈapˌʃliːsn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "trennbar, unregelmäßig",
+  "examples": [
+   {
+    "de": "Vergiss nicht, abends die Haustür abzuschließen.",
+    "en": "Don't forget to lock the front door in the evening."
+   },
+   {
+    "de": "Sie hat ihr Studium letztes Jahr abgeschlossen.",
+    "en": "She completed her studies last year."
+   }
+  ]
+ },
+ {
+  "id": 1330,
+  "de": "die Klingel, -n",
+  "lemma": "Klingel",
+  "en": "doorbell",
+  "ipa": "ˈklɪŋl̩",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Unser Name steht noch nicht an der Klingel.",
+    "en": "Our name isn't on the doorbell yet."
+   },
+   {
+    "de": "Die Klingel ist kaputt, bitte klopfen Sie.",
+    "en": "The doorbell is broken, please knock."
+   }
+  ]
+ },
+ {
+  "id": 1331,
+  "de": "die Steckdose, -n",
+  "lemma": "Steckdose",
+  "en": "socket, power point",
+  "ipa": "ˈʃtɛkˌdoːzə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Im Schlafzimmer gibt es nur eine Steckdose.",
+    "en": "There's only one socket in the bedroom."
+   },
+   {
+    "de": "Ist hier in der Nähe eine Steckdose für mein Ladekabel?",
+    "en": "Is there a socket near here for my charger?"
+   }
+  ]
+ },
+ {
+  "id": 1332,
+  "de": "der Boden, ¨-",
+  "lemma": "Boden",
+  "en": "floor; ground; soil",
+  "ipa": "ˈboːdn̩",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Kinder spielen auf dem Boden im Wohnzimmer.",
+    "en": "The children are playing on the living room floor."
+   },
+   {
+    "de": "Der Boden im Garten ist sehr trocken.",
+    "en": "The soil in the garden is very dry."
+   }
+  ]
+ },
+ {
+  "id": 1333,
+  "de": "die Decke, -n",
+  "lemma": "Decke",
+  "en": "ceiling; blanket",
+  "ipa": "ˈdɛkə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "An der Decke im Bad ist ein Wasserfleck.",
+    "en": "There's a water stain on the bathroom ceiling."
+   },
+   {
+    "de": "Kann ich noch eine zweite Decke haben, mir ist kalt?",
+    "en": "Can I have a second blanket, I'm cold?"
+   }
+  ]
+ },
+ {
+  "id": 1334,
+  "de": "das Kissen, -",
+  "lemma": "Kissen",
+  "en": "cushion, pillow",
+  "ipa": "ˈkɪsn̩",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich schlafe am liebsten mit zwei Kissen.",
+    "en": "I prefer to sleep with two pillows."
+   },
+   {
+    "de": "Die Kissen auf dem Sofa sind neu.",
+    "en": "The cushions on the sofa are new."
+   }
+  ]
+ },
+ {
+  "id": 1335,
+  "de": "der Teppich, -e",
+  "lemma": "Teppich",
+  "en": "carpet, rug",
+  "ipa": "ˈtɛpɪç",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Auf dem Teppich ist Rotwein, wie bekomme ich das weg?",
+    "en": "There's red wine on the rug, how do I get it out?"
+   },
+   {
+    "de": "Der Teppich im Flur ist schon sehr alt.",
+    "en": "The carpet in the hallway is already very old."
+   }
+  ]
+ },
+ {
+  "id": 1336,
+  "de": "der Vorhang, ¨-e",
+  "lemma": "Vorhang",
+  "en": "curtain",
+  "ipa": "ˈfoːɐ̯ˌhaŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "auch: die Gardine",
+  "examples": [
+   {
+    "de": "Mach bitte die Vorhänge zu, die Sonne blendet.",
+    "en": "Please close the curtains, the sun is dazzling."
+   },
+   {
+    "de": "Für das Schlafzimmer brauchen wir dunkle Vorhänge.",
+    "en": "We need dark curtains for the bedroom."
+   }
+  ]
+ },
+ {
+  "id": 1337,
+  "de": "die Garage, -n",
+  "lemma": "Garage",
+  "en": "garage",
+  "ipa": "ɡaˈʁaːʒə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Das Auto steht in der Garage.",
+    "en": "The car is in the garage."
+   },
+   {
+    "de": "Die Garage kostet fünfzig Euro extra im Monat.",
+    "en": "The garage costs fifty euros extra a month."
+   }
+  ]
+ },
+ {
+  "id": 1338,
+  "de": "der Hof, ¨-e",
+  "lemma": "Hof",
+  "en": "courtyard, yard; farm",
+  "ipa": "hoːf",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "der Bauernhof = farm",
+  "examples": [
+   {
+    "de": "Die Mülltonnen stehen hinten im Hof.",
+    "en": "The bins are at the back in the courtyard."
+   },
+   {
+    "de": "Die Kinder spielen im Hof Fußball.",
+    "en": "The children are playing football in the yard."
+   }
+  ]
+ },
+ {
+  "id": 1339,
+  "de": "der Altbau, -ten",
+  "lemma": "Altbau",
+  "en": "old building (pre-war)",
+  "ipa": "ˈaltˌbaʊ̯",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "Gegenteil: der Neubau",
+  "examples": [
+   {
+    "de": "Wir wohnen in einem schönen Altbau mit hohen Decken.",
+    "en": "We live in a lovely old building with high ceilings."
+   },
+   {
+    "de": "Im Altbau ist es im Winter oft kalt.",
+    "en": "It's often cold in old buildings in winter."
+   }
+  ]
+ },
+ {
+  "id": 1340,
+  "de": "der Neubau, -ten",
+  "lemma": "Neubau",
+  "en": "new building",
+  "ipa": "ˈnɔɪ̯ˌbaʊ̯",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Wohnung im Neubau hat eine Fußbodenheizung.",
+    "en": "The flat in the new building has underfloor heating."
+   },
+   {
+    "de": "Gegenüber entsteht gerade ein großer Neubau.",
+    "en": "A large new building is going up opposite."
+   }
+  ]
+ },
+ {
+  "id": 1341,
+  "de": "die Wohnungssuche",
+  "lemma": "Wohnungssuche",
+  "en": "flat-hunting",
+  "ipa": "ˈvoːnʊŋsˌzuːxə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Wohnungssuche in Berlin ist sehr schwierig.",
+    "en": "Flat-hunting in Berlin is very difficult."
+   },
+   {
+    "de": "Nach drei Monaten Wohnungssuche haben wir endlich etwas gefunden.",
+    "en": "After three months of flat-hunting we finally found something."
+   }
+  ]
+ },
+ {
+  "id": 1342,
+  "de": "die Anzeige, -n",
+  "lemma": "Anzeige",
+  "en": "advert; report (to police)",
+  "ipa": "ˈanˌtsaɪ̯ɡə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "media_tech",
+  "notes": "Anzeige erstatten = report a crime",
+  "examples": [
+   {
+    "de": "Ich habe die Wohnung über eine Anzeige im Internet gefunden.",
+    "en": "I found the flat through an advert online."
+   },
+   {
+    "de": "Wir haben den Diebstahl bei der Polizei angezeigt.",
+    "en": "We reported the theft to the police."
+   }
+  ]
+ },
+ {
+  "id": 1343,
+  "de": "die Besichtigung, -en",
+  "lemma": "Besichtigung",
+  "en": "viewing",
+  "ipa": "bəˈzɪçtɪɡʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Zur Besichtigung kamen über dreißig Interessenten.",
+    "en": "Over thirty interested people came to the viewing."
+   },
+   {
+    "de": "Wann können wir einen Termin zur Besichtigung machen?",
+    "en": "When can we make an appointment for a viewing?"
+   }
+  ]
+ },
+ {
+  "id": 1344,
+  "de": "der Quadratmeter, -",
+  "lemma": "Quadratmeter",
+  "en": "square metre",
+  "ipa": "kvaˈdʁaːtˌmeːtɐ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "Abk.: qm, m²",
+  "examples": [
+   {
+    "de": "Die Wohnung hat 65 Quadratmeter und drei Zimmer.",
+    "en": "The flat has 65 square metres and three rooms."
+   },
+   {
+    "de": "Der Preis pro Quadratmeter ist in München sehr hoch.",
+    "en": "The price per square metre is very high in Munich."
+   }
+  ]
+ },
+ {
+  "id": 1345,
+  "de": "möbliert",
+  "lemma": "möbliert",
+  "en": "furnished",
+  "ipa": "møˈbliːɐ̯t",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Das Zimmer ist möbliert und kostet 500 Euro warm.",
+    "en": "The room is furnished and costs 500 euros including utilities."
+   },
+   {
+    "de": "Für den Anfang suche ich eine möblierte Wohnung.",
+    "en": "To start with I'm looking for a furnished flat."
+   }
+  ]
+ },
+ {
+  "id": 1346,
+  "de": "renovieren",
+  "lemma": "renovieren",
+  "en": "to renovate, to redecorate",
+  "ipa": "ʁenoˈviːʁən",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Vor dem Auszug müssen wir die Wohnung renovieren.",
+    "en": "We have to redecorate the flat before moving out."
+   },
+   {
+    "de": "Das Bad wurde letztes Jahr komplett renoviert.",
+    "en": "The bathroom was completely renovated last year."
+   }
+  ]
+ },
+ {
+  "id": 1347,
+  "de": "streichen",
+  "lemma": "streichen",
+  "en": "to paint; to cancel",
+  "ipa": "ˈʃtʁaɪ̯çn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "housing",
+  "notes": "unregelmäßig; Perfekt: hat gestrichen",
+  "examples": [
+   {
+    "de": "Am Wochenende streichen wir das Kinderzimmer gelb.",
+    "en": "At the weekend we're painting the children's room yellow."
+   },
+   {
+    "de": "Der Flug nach Rom wurde gestrichen.",
+    "en": "The flight to Rome was cancelled."
+   }
+  ]
+ },
+ {
+  "id": 1348,
+  "de": "bauen",
+  "lemma": "bauen",
+  "en": "to build",
+  "ipa": "ˈbaʊ̯ən",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Meine Eltern haben das Haus selbst gebaut.",
+    "en": "My parents built the house themselves."
+   },
+   {
+    "de": "Die Stadt will mehr Sozialwohnungen bauen.",
+    "en": "The city wants to build more social housing."
+   }
+  ]
+ },
+ {
+  "id": 1349,
+  "de": "die Baustelle, -n",
+  "lemma": "Baustelle",
+  "en": "building site, roadworks",
+  "ipa": "ˈbaʊ̯ˌʃtɛlə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "travel_transport",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Wegen einer Baustelle ist die Straße gesperrt.",
+    "en": "The road is closed because of roadworks."
+   },
+   {
+    "de": "Vor unserem Haus ist seit Monaten eine Baustelle.",
+    "en": "There's been a building site in front of our house for months."
+   }
+  ]
+ },
+ {
+  "id": 1350,
+  "de": "die Umleitung, -en",
+  "lemma": "Umleitung",
+  "en": "diversion, detour",
+  "ipa": "ˈʊmˌlaɪ̯tʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "travel_transport",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Wegen der Baustelle fährt der Bus eine Umleitung.",
+    "en": "Because of the roadworks the bus is taking a diversion."
+   },
+   {
+    "de": "Folgen Sie bitte der Umleitung über die B27.",
+    "en": "Please follow the diversion via the B27."
+   }
+  ]
+ },
+ {
+  "id": 1351,
+  "de": "die Strecke, -n",
+  "lemma": "Strecke",
+  "en": "route, distance, line",
+  "ipa": "ˈʃtʁɛkə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "travel_transport",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Auf der Strecke zwischen Köln und Bonn gibt es Bauarbeiten.",
+    "en": "There are engineering works on the line between Cologne and Bonn."
+   },
+   {
+    "de": "Die Strecke ist ungefähr zehn Kilometer lang.",
+    "en": "The distance is about ten kilometres."
+   }
+  ]
+ },
+ {
+  "id": 1352,
+  "de": "der Kilometer, -",
+  "lemma": "Kilometer",
+  "en": "kilometre",
+  "ipa": "kiloˈmeːtɐ",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "travel_transport",
+  "notes": "Abk.: km",
+  "examples": [
+   {
+    "de": "Bis zur nächsten Stadt sind es zwanzig Kilometer.",
+    "en": "It's twenty kilometres to the next town."
+   },
+   {
+    "de": "Ich fahre jeden Tag vierzig Kilometer zur Arbeit.",
+    "en": "I drive forty kilometres to work every day."
+   }
+  ]
+ },
+ {
+  "id": 1353,
+  "de": "die Geschwindigkeit, -en",
+  "lemma": "Geschwindigkeit",
+  "en": "speed",
+  "ipa": "ɡəˈʃvɪndɪçkaɪ̯t",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "travel_transport",
+  "notes": "das Tempolimit",
+  "examples": [
+   {
+    "de": "In der Stadt ist die Geschwindigkeit auf 50 begrenzt.",
+    "en": "In town the speed is limited to 50."
+   },
+   {
+    "de": "Er wurde wegen zu hoher Geschwindigkeit geblitzt.",
+    "en": "He was caught by a speed camera for speeding."
+   }
+  ]
+ },
+ {
+  "id": 1354,
+  "de": "der Strafzettel, -",
+  "lemma": "Strafzettel",
+  "en": "parking ticket, fine",
+  "ipa": "ˈʃtʁaːfˌtsɛtl̩",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "travel_transport",
+  "notes": "ugs.; das Bußgeld",
+  "examples": [
+   {
+    "de": "Ich habe schon wieder einen Strafzettel bekommen.",
+    "en": "I've got a parking ticket again."
+   },
+   {
+    "de": "Für Falschparken kostet der Strafzettel 25 Euro.",
+    "en": "The ticket for illegal parking costs 25 euros."
+   }
+  ]
+ },
+ {
+  "id": 1355,
+  "de": "die Strafe, -n",
+  "lemma": "Strafe",
+  "en": "penalty, fine, punishment",
+  "ipa": "ˈʃtʁaːfə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "bureaucracy",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ohne Fahrschein müssen Sie 60 Euro Strafe zahlen.",
+    "en": "Without a ticket you have to pay a 60 euro fine."
+   },
+   {
+    "de": "Die Strafe für den Diebstahl war ziemlich hoch.",
+    "en": "The penalty for the theft was quite high."
+   }
+  ]
+ },
+ {
+  "id": 1356,
+  "de": "kontrollieren",
+  "lemma": "kontrollieren",
+  "en": "to check, to inspect",
+  "ipa": "kɔntʁɔˈliːʁən",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "travel_transport",
+  "notes": "die Kontrolle",
+  "examples": [
+   {
+    "de": "Im Zug wurden unsere Fahrkarten zweimal kontrolliert.",
+    "en": "Our tickets were checked twice on the train."
+   },
+   {
+    "de": "Bitte kontrollieren Sie Ihre Daten noch einmal.",
+    "en": "Please check your details again."
+   }
+  ]
+ },
+ {
+  "id": 1357,
+  "de": "die Fahrt, -en",
+  "lemma": "Fahrt",
+  "en": "journey, ride, trip",
+  "ipa": "faːɐ̯t",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "travel_transport",
+  "notes": "Gute Fahrt!",
+  "examples": [
+   {
+    "de": "Die Fahrt nach Berlin dauert vier Stunden.",
+    "en": "The journey to Berlin takes four hours."
+   },
+   {
+    "de": "Wir wünschen Ihnen eine gute Fahrt!",
+    "en": "We wish you a good journey!"
+   }
+  ]
+ },
+ {
+  "id": 1358,
+  "de": "unterwegs",
+  "lemma": "unterwegs",
+  "en": "on the way, out and about",
+  "ipa": "ʊntɐˈveːks",
+  "pos": "adv",
+  "level": "B1",
+  "topic": "travel_transport",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich bin gerade unterwegs, ich rufe dich später an.",
+    "en": "I'm out and about right now, I'll call you later."
+   },
+   {
+    "de": "Unterwegs haben wir eine Pause an einem See gemacht.",
+    "en": "On the way we took a break at a lake."
+   }
+  ]
+ },
+ {
+  "id": 1359,
+  "de": "losfahren",
+  "lemma": "losfahren",
+  "en": "to set off (driving)",
+  "ipa": "ˈloːsˌfaːʁən",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "travel_transport",
+  "notes": "trennbar, unregelmäßig; Perfekt: ist losgefahren",
+  "examples": [
+   {
+    "de": "Wann müssen wir losfahren, um pünktlich da zu sein?",
+    "en": "When do we have to leave to be there on time?"
+   },
+   {
+    "de": "Wir sind um sechs Uhr morgens losgefahren.",
+    "en": "We set off at six in the morning."
+   }
+  ]
+ },
+ {
+  "id": 1360,
+  "de": "der Rettungsdienst, -e",
+  "lemma": "Rettungsdienst",
+  "en": "ambulance service, emergency services",
+  "ipa": "ˈʁɛtʊŋsˌdiːnst",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "retten = to rescue",
+  "examples": [
+   {
+    "de": "Der Rettungsdienst war nach acht Minuten vor Ort.",
+    "en": "The ambulance service was on the scene after eight minutes."
+   },
+   {
+    "de": "Bei einem Herzinfarkt sofort den Rettungsdienst rufen.",
+    "en": "In case of a heart attack call the emergency services immediately."
+   }
+  ]
+ },
+ {
+  "id": 1361,
+  "de": "der Herzinfarkt, -e",
+  "lemma": "Herzinfarkt",
+  "en": "heart attack",
+  "ipa": "ˈhɛʁtsʔɪnˌfaʁkt",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Mein Onkel hatte letztes Jahr einen Herzinfarkt.",
+    "en": "My uncle had a heart attack last year."
+   },
+   {
+    "de": "Starke Schmerzen in der Brust können auf einen Herzinfarkt hinweisen.",
+    "en": "Severe chest pain can indicate a heart attack."
+   }
+  ]
+ },
+ {
+  "id": 1362,
+  "de": "der Schlaganfall, ¨-e",
+  "lemma": "Schlaganfall",
+  "en": "stroke",
+  "ipa": "ˈʃlaːkʔanˌfal",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Nach dem Schlaganfall musste sie wieder sprechen lernen.",
+    "en": "After the stroke she had to learn to speak again."
+   },
+   {
+    "de": "Bei Verdacht auf Schlaganfall zählt jede Minute.",
+    "en": "If a stroke is suspected every minute counts."
+   }
+  ]
+ },
+ {
+  "id": 1363,
+  "de": "bewusstlos",
+  "lemma": "bewusstlos",
+  "en": "unconscious",
+  "ipa": "bəˈvʊstˌloːs",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "das Bewusstsein verlieren",
+  "examples": [
+   {
+    "de": "Der Mann lag bewusstlos auf dem Boden.",
+    "en": "The man was lying unconscious on the floor."
+   },
+   {
+    "de": "Wenn jemand bewusstlos ist, bringen Sie ihn in die stabile Seitenlage.",
+    "en": "If someone is unconscious, put them in the recovery position."
+   }
+  ]
+ },
+ {
+  "id": 1364,
+  "de": "ohnmächtig",
+  "lemma": "ohnmächtig",
+  "en": "faint, unconscious",
+  "ipa": "ˈoːnˌmɛçtɪç",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "ohnmächtig werden = to faint",
+  "examples": [
+   {
+    "de": "Bei der Blutabnahme bin ich fast ohnmächtig geworden.",
+    "en": "I nearly fainted when they took my blood."
+   },
+   {
+    "de": "Sie wurde in der Hitze ohnmächtig.",
+    "en": "She fainted in the heat."
+   }
+  ]
+ },
+ {
+  "id": 1365,
+  "de": "der Krampf, ¨-e",
+  "lemma": "Krampf",
+  "en": "cramp",
+  "ipa": "kʁampf",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "Magenkrämpfe, Wadenkrampf",
+  "examples": [
+   {
+    "de": "Nachts bekomme ich oft einen Krampf in der Wade.",
+    "en": "At night I often get cramp in my calf."
+   },
+   {
+    "de": "Sie hat starke Krämpfe im Bauch.",
+    "en": "She has severe stomach cramps."
+   }
+  ]
+ },
+ {
+  "id": 1366,
+  "de": "die Schmerztablette, -n",
+  "lemma": "Schmerztablette",
+  "en": "painkiller",
+  "ipa": "ˈʃmɛʁtstaˌblɛtə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "auch: das Schmerzmittel",
+  "examples": [
+   {
+    "de": "Nehmen Sie nicht mehr als drei Schmerztabletten am Tag.",
+    "en": "Don't take more than three painkillers a day."
+   },
+   {
+    "de": "Die Schmerztablette hat leider nicht geholfen.",
+    "en": "Unfortunately the painkiller didn't help."
+   }
+  ]
+ },
+ {
+  "id": 1367,
+  "de": "das Antibiotikum, Antibiotika",
+  "lemma": "Antibiotikum",
+  "en": "antibiotic",
+  "ipa": "antiˈbi̯oːtikʊm",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Nehmen Sie das Antibiotikum bis zum Ende, auch wenn es Ihnen besser geht.",
+    "en": "Take the antibiotic to the end, even if you feel better."
+   },
+   {
+    "de": "Gegen Viren hilft ein Antibiotikum nicht.",
+    "en": "An antibiotic doesn't help against viruses."
+   }
+  ]
+ },
+ {
+  "id": 1368,
+  "de": "die Dosis, Dosen",
+  "lemma": "Dosis",
+  "en": "dose",
+  "ipa": "ˈdoːzɪs",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "dosieren",
+  "examples": [
+   {
+    "de": "Die Dosis wurde auf zwei Tabletten täglich erhöht.",
+    "en": "The dose was increased to two tablets a day."
+   },
+   {
+    "de": "Bitte überschreiten Sie nicht die empfohlene Dosis.",
+    "en": "Please don't exceed the recommended dose."
+   }
+  ]
+ },
+ {
+  "id": 1369,
+  "de": "der Beipackzettel, -",
+  "lemma": "Beipackzettel",
+  "en": "package leaflet",
+  "ipa": "ˈbaɪ̯pakˌtsɛtl̩",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "auch: die Packungsbeilage",
+  "examples": [
+   {
+    "de": "Lesen Sie vor der Einnahme den Beipackzettel.",
+    "en": "Read the package leaflet before taking the medicine."
+   },
+   {
+    "de": "Im Beipackzettel stehen alle möglichen Nebenwirkungen des Medikaments.",
+    "en": "All possible side effects of the medicine are listed in the package leaflet."
+   }
+  ]
+ },
+ {
+  "id": 1370,
+  "de": "rezeptfrei",
+  "lemma": "rezeptfrei",
+  "en": "over-the-counter, non-prescription",
+  "ipa": "ʁeˈtsɛptˌfʁaɪ̯",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "Gegenteil: verschreibungspflichtig",
+  "examples": [
+   {
+    "de": "Das Nasenspray ist rezeptfrei in der Apotheke erhältlich.",
+    "en": "The nasal spray is available over the counter at the pharmacy."
+   },
+   {
+    "de": "Auch rezeptfreie Medikamente können Nebenwirkungen haben.",
+    "en": "Over-the-counter medicines can also have side effects."
+   }
+  ]
+ },
+ {
+  "id": 1371,
+  "de": "das Fieberthermometer, -",
+  "lemma": "Fieberthermometer",
+  "en": "clinical thermometer",
+  "ipa": "ˈfiːbɐtɛʁmoˌmeːtɐ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "Fieber messen",
+  "examples": [
+   {
+    "de": "Wo ist das Fieberthermometer? Ich glaube, ich habe Fieber.",
+    "en": "Where's the thermometer? I think I have a temperature."
+   },
+   {
+    "de": "Das Fieberthermometer zeigt heute Morgen schon 38,5 Grad.",
+    "en": "The thermometer already shows 38.5 degrees this morning."
+   }
+  ]
+ },
+ {
+  "id": 1372,
+  "de": "messen",
+  "lemma": "messen",
+  "en": "to measure",
+  "ipa": "ˈmɛsn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "unregelmäßig: misst; Perfekt: hat gemessen",
+  "examples": [
+   {
+    "de": "Die Schwester misst Ihnen gleich den Blutdruck.",
+    "en": "The nurse will measure your blood pressure shortly."
+   },
+   {
+    "de": "Hast du bei dem Kleinen schon Fieber gemessen?",
+    "en": "Have you taken the little one's temperature yet?"
+   }
+  ]
+ },
+ {
+  "id": 1373,
+  "de": "der Puls",
+  "lemma": "Puls",
+  "en": "pulse",
+  "ipa": "pʊls",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ihr Puls ist etwas zu schnell.",
+    "en": "Your pulse is a bit too fast."
+   },
+   {
+    "de": "Nach dem Joggen messe ich immer meinen Puls.",
+    "en": "After jogging I always check my pulse."
+   }
+  ]
+ },
+ {
+  "id": 1374,
+  "de": "das Röntgen",
+  "lemma": "Röntgen",
+  "en": "X-ray (examination)",
+  "ipa": "ˈʁœntɡn̩",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "röntgen = to X-ray; das Röntgenbild",
+  "examples": [
+   {
+    "de": "Wir müssen den Arm röntgen, um sicher zu sein.",
+    "en": "We need to X-ray the arm to be sure."
+   },
+   {
+    "de": "Auf dem Röntgenbild sieht man keinen Bruch.",
+    "en": "You can't see a fracture on the X-ray."
+   }
+  ]
+ },
+ {
+  "id": 1375,
+  "de": "der Befund, -e",
+  "lemma": "Befund",
+  "en": "findings, test results",
+  "ipa": "bəˈfʊnt",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "ohne Befund = all clear",
+  "examples": [
+   {
+    "de": "Der Befund vom Labor ist zum Glück unauffällig.",
+    "en": "Fortunately the lab results are normal."
+   },
+   {
+    "de": "Die Ärztin bespricht den Befund nächste Woche mit Ihnen.",
+    "en": "The doctor will discuss the findings with you next week."
+   }
+  ]
+ },
+ {
+  "id": 1376,
+  "de": "die Diagnose, -n",
+  "lemma": "Diagnose",
+  "en": "diagnosis",
+  "ipa": "diaˈɡnoːzə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "diagnostizieren",
+  "examples": [
+   {
+    "de": "Die Diagnose lautet leider akute Bronchitis, Sie brauchen Ruhe.",
+    "en": "Unfortunately the diagnosis is acute bronchitis, you need rest."
+   },
+   {
+    "de": "Nach der Diagnose war ich erst mal geschockt.",
+    "en": "After the diagnosis I was shocked at first."
+   }
+  ]
+ },
+ {
+  "id": 1377,
+  "de": "die Behandlung, -en",
+  "lemma": "Behandlung",
+  "en": "treatment",
+  "ipa": "bəˈhandlʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "behandeln = to treat",
+  "examples": [
+   {
+    "de": "Die Behandlung dauert etwa sechs Wochen.",
+    "en": "The treatment takes about six weeks."
+   },
+   {
+    "de": "Die Kosten der Behandlung übernimmt die Krankenkasse.",
+    "en": "The health insurer covers the cost of the treatment."
+   }
+  ]
+ },
+ {
+  "id": 1378,
+  "de": "behandeln",
+  "lemma": "behandeln",
+  "en": "to treat",
+  "ipa": "bəˈhandl̩n",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Welcher Arzt hat Sie bisher behandelt?",
+    "en": "Which doctor has treated you so far?"
+   },
+   {
+    "de": "Die Entzündung muss sofort behandelt werden.",
+    "en": "The inflammation must be treated immediately."
+   }
+  ]
+ },
+ {
+  "id": 1379,
+  "de": "die Therapie, -n",
+  "lemma": "Therapie",
+  "en": "therapy",
+  "ipa": "teʁaˈpiː",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "die Physiotherapie",
+  "examples": [
+   {
+    "de": "Die Therapie hat mir sehr geholfen.",
+    "en": "The therapy helped me a lot."
+   },
+   {
+    "de": "Nach dem Unfall mache ich zweimal pro Woche Physiotherapie.",
+    "en": "After the accident I've been doing physiotherapy twice a week."
+   }
+  ]
+ },
+ {
+  "id": 1380,
+  "de": "heilen",
+  "lemma": "heilen",
+  "en": "to heal, to cure",
+  "ipa": "ˈhaɪ̯lən",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "die Heilung",
+  "examples": [
+   {
+    "de": "Die Wunde am Knie heilt zum Glück sehr gut.",
+    "en": "Fortunately the wound on the knee is healing very well."
+   },
+   {
+    "de": "Diese Krankheit kann man heute gut heilen.",
+    "en": "This disease can be cured well these days."
+   }
+  ]
+ },
+ {
+  "id": 1381,
+  "de": "sich übergeben",
+  "lemma": "übergeben",
+  "en": "to vomit",
+  "ipa": "zɪç yːbɐˈɡeːbn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "reflexiv, untrennbar, unregelmäßig; ugs.: brechen, kotzen",
+  "examples": [
+   {
+    "de": "Das Kind hat sich in der Nacht zweimal übergeben.",
+    "en": "The child was sick twice in the night."
+   },
+   {
+    "de": "Wenn Sie sich übergeben müssen, trinken Sie kleine Schlucke Tee.",
+    "en": "If you have to vomit, drink small sips of tea."
+   }
+  ]
+ },
+ {
+  "id": 1382,
+  "de": "der Schnitt, -e",
+  "lemma": "Schnitt",
+  "en": "cut",
+  "ipa": "ʃnɪt",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "im Schnitt = on average",
+  "examples": [
+   {
+    "de": "Der Schnitt am Finger ist ziemlich tief.",
+    "en": "The cut on the finger is quite deep."
+   },
+   {
+    "de": "Im Schnitt arbeite ich 42 Stunden pro Woche.",
+    "en": "On average I work 42 hours a week."
+   }
+  ]
+ },
+ {
+  "id": 1383,
+  "de": "verstaucht",
+  "lemma": "verstaucht",
+  "en": "sprained",
+  "ipa": "fɛɐ̯ˈʃtaʊ̯xt",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "sich den Fuß verstauchen",
+  "examples": [
+   {
+    "de": "Ich habe mir beim Joggen den Fuß verstaucht.",
+    "en": "I sprained my ankle jogging."
+   },
+   {
+    "de": "Das Handgelenk ist nur verstaucht, nicht gebrochen.",
+    "en": "The wrist is only sprained, not broken."
+   }
+  ]
+ },
+ {
+  "id": 1384,
+  "de": "geschwollen",
+  "lemma": "geschwollen",
+  "en": "swollen",
+  "ipa": "ɡəˈʃvɔlən",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "anschwellen",
+  "examples": [
+   {
+    "de": "Mein Knöchel ist nach dem Sturz stark geschwollen.",
+    "en": "My ankle is badly swollen after the fall."
+   },
+   {
+    "de": "Haben Sie geschwollene Beine am Abend?",
+    "en": "Do your legs swell up in the evening?"
+   }
+  ]
+ },
+ {
+  "id": 1385,
+  "de": "der Sturz, ¨-e",
+  "lemma": "Sturz",
+  "en": "fall",
+  "ipa": "ʃtʊʁts",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "stürzen = to fall",
+  "examples": [
+   {
+    "de": "Nach einem Sturz auf der Treppe ist meine Oma im Krankenhaus.",
+    "en": "After a fall on the stairs my grandma is in hospital."
+   },
+   {
+    "de": "Beim Sturz vom Fahrrad hat er sich den Arm gebrochen.",
+    "en": "He broke his arm falling off his bike."
+   }
+  ]
+ },
+ {
+  "id": 1386,
+  "de": "stürzen",
+  "lemma": "stürzen",
+  "en": "to fall, to crash",
+  "ipa": "ˈʃtʏʁtsn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "Perfekt: ist gestürzt",
+  "examples": [
+   {
+    "de": "Meine Mutter ist im Bad gestürzt.",
+    "en": "My mother fell in the bathroom."
+   },
+   {
+    "de": "Bei Glatteis sind viele Fußgänger gestürzt.",
+    "en": "Many pedestrians fell on the black ice."
+   }
+  ]
+ },
+ {
+  "id": 1387,
+  "de": "die Zahnschmerzen (Pl.)",
+  "lemma": "Zahnschmerzen",
+  "en": "toothache",
+  "ipa": "ˈtsaːnˌʃmɛʁtsn̩",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "health_medical",
+  "notes": "meist Plural: Zahnschmerzen",
+  "examples": [
+   {
+    "de": "Ich habe seit gestern starke Zahnschmerzen.",
+    "en": "I've had a bad toothache since yesterday."
+   },
+   {
+    "de": "Mit Zahnschmerzen kann ich nicht schlafen.",
+    "en": "I can't sleep with toothache."
+   }
+  ]
+ },
+ {
+  "id": 1388,
+  "de": "die Füllung, -en",
+  "lemma": "Füllung",
+  "en": "filling (dental)",
+  "ipa": "ˈfʏlʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "die Plombe (ugs.)",
+  "examples": [
+   {
+    "de": "Gestern ist mir beim Essen eine Füllung herausgefallen.",
+    "en": "Yesterday a filling fell out while I was eating."
+   },
+   {
+    "de": "Der Zahnarzt muss eine neue Füllung machen.",
+    "en": "The dentist has to do a new filling."
+   }
+  ]
+ },
+ {
+  "id": 1389,
+  "de": "die Zahnreinigung, -en",
+  "lemma": "Zahnreinigung",
+  "en": "dental cleaning",
+  "ipa": "ˈtsaːnˌʁaɪ̯nɪɡʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "professionelle Zahnreinigung (PZR)",
+  "examples": [
+   {
+    "de": "Die Zahnreinigung zahlt die Kasse nur zum Teil.",
+    "en": "The health insurer only partly pays for dental cleaning."
+   },
+   {
+    "de": "Ich mache einmal im Jahr eine professionelle Zahnreinigung.",
+    "en": "I have a professional dental cleaning once a year."
+   }
+  ]
+ },
+ {
+  "id": 1390,
+  "de": "das Zahnfleisch",
+  "lemma": "Zahnfleisch",
+  "en": "gums",
+  "ipa": "ˈtsaːnˌflaɪ̯ʃ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Mein Zahnfleisch ist entzündet und blutet.",
+    "en": "My gums are inflamed and bleeding."
+   },
+   {
+    "de": "Putzen Sie vorsichtig, damit Sie das Zahnfleisch nicht verletzen.",
+    "en": "Brush gently so you don't hurt your gums."
+   }
+  ]
+ },
+ {
+  "id": 1391,
+  "de": "die Psyche",
+  "lemma": "Psyche",
+  "en": "psyche, mental health",
+  "ipa": "ˈpsyːçə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "psychisch = mental, psychological",
+  "examples": [
+   {
+    "de": "Stress im Job wirkt sich auch auf die Psyche aus.",
+    "en": "Stress at work also affects mental health."
+   },
+   {
+    "de": "Psychische Krankheiten werden oft nicht ernst genommen.",
+    "en": "Mental illnesses are often not taken seriously."
+   }
+  ]
+ },
+ {
+  "id": 1392,
+  "de": "die Depression, -en",
+  "lemma": "Depression",
+  "en": "depression",
+  "ipa": "depʁɛˈsi̯oːn",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "depressiv",
+  "examples": [
+   {
+    "de": "Nach der Trennung hatte er eine Depression.",
+    "en": "After the break-up he had depression."
+   },
+   {
+    "de": "Depressionen sind heute mit Therapie und Medikamenten gut behandelbar.",
+    "en": "Today depression is very treatable with therapy and medication."
+   }
+  ]
+ },
+ {
+  "id": 1393,
+  "de": "erschöpft",
+  "lemma": "erschöpft",
+  "en": "exhausted",
+  "ipa": "ɛɐ̯ˈʃœpft",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Nach der Nachtschicht bin ich völlig erschöpft.",
+    "en": "After the night shift I'm completely exhausted."
+   },
+   {
+    "de": "Sie wirkt seit Wochen müde und erschöpft.",
+    "en": "She has seemed tired and exhausted for weeks."
+   }
+  ]
+ },
+ {
+  "id": 1394,
+  "de": "die Schlafstörung, -en",
+  "lemma": "Schlafstörung",
+  "en": "sleep disorder, insomnia",
+  "ipa": "ˈʃlaːfˌʃtøːʁʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "meist Plural",
+  "examples": [
+   {
+    "de": "Seit dem Stress im Job habe ich Schlafstörungen.",
+    "en": "Since the stress at work I've had trouble sleeping."
+   },
+   {
+    "de": "Gegen Schlafstörungen hilft oft ein fester Rhythmus.",
+    "en": "A regular routine often helps against insomnia."
+   }
+  ]
+ },
+ {
+  "id": 1395,
+  "de": "die Sucht, ¨-e",
+  "lemma": "Sucht",
+  "en": "addiction",
+  "ipa": "zʊxt",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "süchtig = addicted",
+  "examples": [
+   {
+    "de": "Spielsucht ist eine ernste Krankheit, die viele Familien zerstört.",
+    "en": "Gambling addiction is a serious illness that destroys many families."
+   },
+   {
+    "de": "Viele Jugendliche sind fast süchtig nach ihrem Handy.",
+    "en": "Many teenagers are almost addicted to their phones."
+   }
+  ]
+ },
+ {
+  "id": 1396,
+  "de": "der Alkohol",
+  "lemma": "Alkohol",
+  "en": "alcohol",
+  "ipa": "ˈalkohoːl",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Während der Behandlung sollten Sie keinen Alkohol trinken.",
+    "en": "You shouldn't drink alcohol during the treatment."
+   },
+   {
+    "de": "Auf der Party gibt es auch Getränke ohne Alkohol.",
+    "en": "There are also non-alcoholic drinks at the party."
+   }
+  ]
+ },
+ {
+  "id": 1397,
+  "de": "der Raucher, -",
+  "lemma": "Raucher",
+  "en": "smoker",
+  "ipa": "ˈʁaʊ̯xɐ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "Nichtraucher; mit dem Rauchen aufhören",
+  "examples": [
+   {
+    "de": "Sind Sie Raucher, oder haben Sie nie geraucht?",
+    "en": "Are you a smoker, or have you never smoked?"
+   },
+   {
+    "de": "Seit einem Jahr bin ich endlich Nichtraucher.",
+    "en": "I've finally been a non-smoker for a year."
+   }
+  ]
+ },
+ {
+  "id": 1398,
+  "de": "das Gewicht, -e",
+  "lemma": "Gewicht",
+  "en": "weight",
+  "ipa": "ɡəˈvɪçt",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "wiegen = to weigh",
+  "examples": [
+   {
+    "de": "Bitte geben Sie Ihre Größe und Ihr Gewicht an.",
+    "en": "Please state your height and weight."
+   },
+   {
+    "de": "Ich versuche, mein Gewicht zu halten.",
+    "en": "I'm trying to maintain my weight."
+   }
+  ]
+ },
+ {
+  "id": 1399,
+  "de": "wiegen",
+  "lemma": "wiegen",
+  "en": "to weigh",
+  "ipa": "ˈviːɡn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "unregelmäßig; Perfekt: hat gewogen",
+  "examples": [
+   {
+    "de": "Das Baby wiegt jetzt fünf Kilo.",
+    "en": "The baby now weighs five kilos."
+   },
+   {
+    "de": "Ich wiege mich jeden Morgen nach dem Aufstehen.",
+    "en": "I weigh myself every morning after getting up."
+   }
+  ]
+ },
+ {
+  "id": 1400,
+  "de": "das Gelenk, -e",
+  "lemma": "Gelenk",
+  "en": "joint",
+  "ipa": "ɡəˈlɛŋk",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "das Gelenk, -e; Handgelenk, Kniegelenk",
+  "examples": [
+   {
+    "de": "Bei kaltem Wetter tun mir die Gelenke weh.",
+    "en": "My joints hurt in cold weather."
+   },
+   {
+    "de": "Laut Ultraschall ist das Kniegelenk nur leicht entzündet.",
+    "en": "According to the ultrasound the knee joint is only slightly inflamed."
+   }
+  ]
+ },
+ {
+  "id": 1401,
+  "de": "die Wirbelsäule, -n",
+  "lemma": "Wirbelsäule",
+  "en": "spine",
+  "ipa": "ˈvɪʁbl̩ˌzɔɪ̯lə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Langes Sitzen ist schlecht für die Wirbelsäule.",
+    "en": "Sitting for long periods is bad for the spine."
+   },
+   {
+    "de": "Der Orthopäde hat meine Wirbelsäule untersucht.",
+    "en": "The orthopaedist examined my spine."
+   }
+  ]
+ },
+ {
+  "id": 1402,
+  "de": "der Nacken, -",
+  "lemma": "Nacken",
+  "en": "neck (back of)",
+  "ipa": "ˈnakn̩",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "Nackenschmerzen",
+  "examples": [
+   {
+    "de": "Vom vielen Sitzen am Computer habe ich einen steifen Nacken.",
+    "en": "From sitting at the computer so much I have a stiff neck."
+   },
+   {
+    "de": "Massieren Sie sanft den Nacken und die Schultern.",
+    "en": "Gently massage the neck and shoulders."
+   }
+  ]
+ },
+ {
+  "id": 1403,
+  "de": "die Stirn, -en",
+  "lemma": "Stirn",
+  "en": "forehead",
+  "ipa": "ʃtɪʁn",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Das Kind hat eine heiße Stirn, vielleicht hat es Fieber.",
+    "en": "The child has a hot forehead, maybe it has a fever."
+   },
+   {
+    "de": "Er hat sich die Stirn an der Tür gestoßen.",
+    "en": "He banged his forehead on the door."
+   }
+  ]
+ },
+ {
+  "id": 1404,
+  "de": "die Lippe, -n",
+  "lemma": "Lippe",
+  "en": "lip",
+  "ipa": "ˈlɪpə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Im Winter sind meine Lippen immer trocken.",
+    "en": "My lips are always dry in winter."
+   },
+   {
+    "de": "Sie hat sich auf die Lippe gebissen.",
+    "en": "She bit her lip."
+   }
+  ]
+ },
+ {
+  "id": 1405,
+  "de": "die Zunge, -n",
+  "lemma": "Zunge",
+  "en": "tongue",
+  "ipa": "ˈtsʊŋə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Strecken Sie bitte die Zunge heraus und sagen Sie „Aaa“.",
+    "en": "Please stick out your tongue and say \"Aah\"."
+   },
+   {
+    "de": "Ich habe mir an der heißen Suppe die Zunge verbrannt.",
+    "en": "I burnt my tongue on the hot soup."
+   }
+  ]
+ },
+ {
+  "id": 1406,
+  "de": "die Niere, -n",
+  "lemma": "Niere",
+  "en": "kidney",
+  "ipa": "ˈniːʁə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Er hat Probleme mit den Nieren und muss zur Dialyse.",
+    "en": "He has kidney problems and has to go for dialysis."
+   },
+   {
+    "de": "Viel trinken ist gut für die Nieren.",
+    "en": "Drinking a lot is good for the kidneys."
+   }
+  ]
+ },
+ {
+  "id": 1407,
+  "de": "die Leber, -n",
+  "lemma": "Leber",
+  "en": "liver",
+  "ipa": "ˈleːbɐ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Zu viel Alkohol schadet der Leber.",
+    "en": "Too much alcohol damages the liver."
+   },
+   {
+    "de": "Die Blutwerte für die Leber sind in Ordnung.",
+    "en": "The liver blood values are fine."
+   }
+  ]
+ },
+ {
+  "id": 1408,
+  "de": "das Gehirn, -e",
+  "lemma": "Gehirn",
+  "en": "brain",
+  "ipa": "ɡəˈhɪʁn",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Beim Lernen wird das Gehirn trainiert.",
+    "en": "Learning trains the brain."
+   },
+   {
+    "de": "Bei der Untersuchung wurde das Gehirn gescannt.",
+    "en": "The brain was scanned during the examination."
+   }
+  ]
+ },
+ {
+  "id": 1409,
+  "de": "die Blase, -n",
+  "lemma": "Blase",
+  "en": "blister; bladder; bubble",
+  "ipa": "ˈblaːzə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "die Blasenentzündung",
+  "examples": [
+   {
+    "de": "Von den neuen Schuhen habe ich Blasen an den Füßen.",
+    "en": "I've got blisters on my feet from the new shoes."
+   },
+   {
+    "de": "Eine Blasenentzündung ist bei Frauen häufig.",
+    "en": "A bladder infection is common in women."
+   }
+  ]
+ },
+ {
+  "id": 1410,
+  "de": "die Kur, -en",
+  "lemma": "Kur",
+  "en": "health cure, spa treatment",
+  "ipa": "kuːɐ̯",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "die Reha (Rehabilitation)",
+  "examples": [
+   {
+    "de": "Nach der Operation fährt sie für drei Wochen zur Kur.",
+    "en": "After the operation she's going to a health resort for three weeks."
+   },
+   {
+    "de": "Die Krankenkasse hat die Reha bewilligt.",
+    "en": "The health insurer has approved the rehab."
+   }
+  ]
+ },
+ {
+  "id": 1411,
+  "de": "das Altenheim, -e",
+  "lemma": "Altenheim",
+  "en": "old people's home",
+  "ipa": "ˈaltn̩ˌhaɪ̯m",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "auch: Pflegeheim, Seniorenheim",
+  "examples": [
+   {
+    "de": "Mein Opa lebt seit einem Jahr im Altenheim.",
+    "en": "My grandpa has been living in an old people's home for a year."
+   },
+   {
+    "de": "Im Altenheim arbeiten viele Pflegekräfte aus dem Ausland.",
+    "en": "Many care workers from abroad work in the old people's home."
+   }
+  ]
+ },
+ {
+  "id": 1412,
+  "de": "pflegen",
+  "lemma": "pflegen",
+  "en": "to care for, to nurse; to maintain",
+  "ipa": "ˈpfleːɡn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Meine Mutter pflegt seit Jahren ihren kranken Vater.",
+    "en": "My mother has been caring for her sick father for years."
+   },
+   {
+    "de": "Wir müssen unsere Freundschaft besser pflegen.",
+    "en": "We need to look after our friendship better."
+   }
+  ]
+ },
+ {
+  "id": 1413,
+  "de": "die Bewerbungsunterlagen (Pl.)",
+  "lemma": "Bewerbungsunterlagen",
+  "en": "application documents",
+  "ipa": "bəˈvɛʁbʊŋsˌʔʊntɐlaːɡn̩",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "work",
+  "notes": "Lebenslauf, Anschreiben, Zeugnisse",
+  "examples": [
+   {
+    "de": "Bitte schicken Sie Ihre vollständigen Bewerbungsunterlagen per E-Mail.",
+    "en": "Please send your complete application documents by email."
+   },
+   {
+    "de": "In den Bewerbungsunterlagen fehlt noch Ihr Arbeitszeugnis.",
+    "en": "Your reference is still missing from the application documents."
+   }
+  ]
+ },
+ {
+  "id": 1414,
+  "de": "das Anschreiben, -",
+  "lemma": "Anschreiben",
+  "en": "cover letter",
+  "ipa": "ˈanˌʃʁaɪ̯bn̩",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "work",
+  "notes": "auch: das Bewerbungsschreiben",
+  "examples": [
+   {
+    "de": "Im Anschreiben erklären Sie, warum Sie die Stelle wollen.",
+    "en": "In the cover letter you explain why you want the job."
+   },
+   {
+    "de": "Mein Anschreiben ist leider zu lang geworden.",
+    "en": "Unfortunately my cover letter has turned out too long."
+   }
+  ]
+ },
+ {
+  "id": 1415,
+  "de": "die Stellenanzeige, -n",
+  "lemma": "Stellenanzeige",
+  "en": "job advertisement",
+  "ipa": "ˈʃtɛlənˌʔantsaɪ̯ɡə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "work",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich habe die Stellenanzeige auf einem Jobportal gesehen.",
+    "en": "I saw the job advert on a job portal."
+   },
+   {
+    "de": "In der Stellenanzeige steht nichts über das Gehalt.",
+    "en": "The job advert says nothing about the salary."
+   }
+  ]
+ },
+ {
+  "id": 1416,
+  "de": "einstellen",
+  "lemma": "einstellen",
+  "en": "to hire; to adjust; to stop",
+  "ipa": "ˈaɪ̯nˌʃtɛlən",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "work",
+  "notes": "trennbar",
+  "examples": [
+   {
+    "de": "Die Firma will dieses Jahr zehn neue Mitarbeiter einstellen.",
+    "en": "The company wants to hire ten new employees this year."
+   },
+   {
+    "de": "Kannst du die Heizung bitte etwas wärmer einstellen?",
+    "en": "Can you set the heating a bit warmer, please?"
+   }
+  ]
+ },
+ {
+  "id": 1417,
+  "de": "entlassen",
+  "lemma": "entlassen",
+  "en": "to dismiss, to lay off; to discharge",
+  "ipa": "ɛntˈlasn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "work",
+  "notes": "untrennbar, unregelmäßig; die Entlassung",
+  "examples": [
+   {
+    "de": "Wegen der Krise wurden fünfzig Mitarbeiter entlassen.",
+    "en": "Because of the crisis fifty employees were laid off."
+   },
+   {
+    "de": "Morgen wird mein Vater aus dem Krankenhaus entlassen.",
+    "en": "My father is being discharged from hospital tomorrow."
+   }
+  ]
+ },
+ {
+  "id": 1418,
+  "de": "die Kündigungsfrist, -en",
+  "lemma": "Kündigungsfrist",
+  "en": "notice period",
+  "ipa": "ˈkʏndɪɡʊŋsˌfʁɪst",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "work",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Kündigungsfrist beträgt drei Monate zum Monatsende.",
+    "en": "The notice period is three months to the end of the month."
+   },
+   {
+    "de": "Während der Probezeit ist die Kündigungsfrist kürzer.",
+    "en": "During the probation period the notice period is shorter."
+   }
+  ]
+ },
+ {
+  "id": 1419,
+  "de": "brutto",
+  "lemma": "brutto",
+  "en": "gross (before tax)",
+  "ipa": "ˈbʁʊto",
+  "pos": "adv",
+  "level": "B1",
+  "topic": "work",
+  "notes": "Gegenteil: netto",
+  "examples": [
+   {
+    "de": "Ich verdiene 3200 Euro brutto im Monat.",
+    "en": "I earn 3,200 euros gross a month."
+   },
+   {
+    "de": "Wie viel bleibt von 3000 Euro brutto netto übrig?",
+    "en": "How much is left net from 3,000 euros gross?"
+   }
+  ]
+ },
+ {
+  "id": 1420,
+  "de": "netto",
+  "lemma": "netto",
+  "en": "net (after tax)",
+  "ipa": "ˈnɛto",
+  "pos": "adv",
+  "level": "B1",
+  "topic": "work",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Netto bekomme ich ungefähr 2100 Euro raus.",
+    "en": "Net I get about 2,100 euros."
+   },
+   {
+    "de": "Der Preis ist netto, die Mehrwertsteuer kommt noch dazu.",
+    "en": "The price is net, VAT is added on top."
+   }
+  ]
+ },
+ {
+  "id": 1421,
+  "de": "die Lohnabrechnung, -en",
+  "lemma": "Lohnabrechnung",
+  "en": "payslip",
+  "ipa": "ˈloːnʔapˌʁɛçnʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "work",
+  "notes": "auch: Gehaltsabrechnung",
+  "examples": [
+   {
+    "de": "Auf der Lohnabrechnung stehen alle Abzüge genau aufgelistet.",
+    "en": "All deductions are listed in detail on the payslip."
+   },
+   {
+    "de": "Für den Mietvertrag brauche ich die letzten drei Lohnabrechnungen.",
+    "en": "For the tenancy agreement I need my last three payslips."
+   }
+  ]
+ },
+ {
+  "id": 1422,
+  "de": "die Sozialversicherung, -en",
+  "lemma": "Sozialversicherung",
+  "en": "social security",
+  "ipa": "zoˈtsi̯aːlfɛɐ̯ˌzɪçəʁʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "bureaucracy",
+  "notes": "Kranken-, Renten-, Arbeitslosen-, Pflegeversicherung",
+  "examples": [
+   {
+    "de": "Die Beiträge zur Sozialversicherung zahlen Arbeitgeber und Arbeitnehmer gemeinsam.",
+    "en": "Employer and employee pay social security contributions together."
+   },
+   {
+    "de": "Für die Anmeldung brauchen Sie eine Sozialversicherungsnummer.",
+    "en": "You need a social security number for the registration."
+   }
+  ]
+ },
+ {
+  "id": 1423,
+  "de": "der Beitrag, ¨-e",
+  "lemma": "Beitrag",
+  "en": "contribution; article; fee",
+  "ipa": "ˈbaɪ̯ˌtʁaːk",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "bureaucracy",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Der Beitrag für den Sportverein kostet 15 Euro im Monat.",
+    "en": "The sports club fee is 15 euros a month."
+   },
+   {
+    "de": "Jeder kann einen kleinen Beitrag zum Umweltschutz leisten.",
+    "en": "Everyone can make a small contribution to protecting the environment."
+   }
+  ]
+ },
+ {
+  "id": 1424,
+  "de": "pendeln",
+  "lemma": "pendeln",
+  "en": "to commute",
+  "ipa": "ˈpɛndl̩n",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "travel_transport",
+  "notes": "der Pendler",
+  "examples": [
+   {
+    "de": "Ich pendle jeden Tag eine Stunde zur Arbeit.",
+    "en": "I commute an hour to work every day."
+   },
+   {
+    "de": "Viele Leute pendeln von Potsdam nach Berlin.",
+    "en": "Many people commute from Potsdam to Berlin."
+   }
+  ]
+ },
+ {
+  "id": 1425,
+  "de": "die Sitzung, -en",
+  "lemma": "Sitzung",
+  "en": "meeting, session",
+  "ipa": "ˈzɪtsʊŋ",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "work",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Sitzung dauerte länger als geplant.",
+    "en": "The meeting lasted longer than planned."
+   },
+   {
+    "de": "Das Protokoll der letzten Sitzung finden Sie im Anhang.",
+    "en": "You'll find the minutes of the last meeting attached."
+   }
+  ]
+ },
+ {
+  "id": 1426,
+  "de": "das Protokoll, -e",
+  "lemma": "Protokoll",
+  "en": "minutes, record",
+  "ipa": "pʁotoˈkɔl",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "work",
+  "notes": "Protokoll führen",
+  "examples": [
+   {
+    "de": "Wer schreibt heute in der Sitzung das Protokoll?",
+    "en": "Who's taking the minutes in the meeting today?"
+   },
+   {
+    "de": "Laut Protokoll wurde das schon im März beschlossen.",
+    "en": "According to the minutes that was already decided in March."
+   }
+  ]
+ },
+ {
+  "id": 1427,
+  "de": "die Tagesordnung, -en",
+  "lemma": "Tagesordnung",
+  "en": "agenda",
+  "ipa": "ˈtaːɡəsˌʔɔʁdnʊŋ",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "work",
+  "notes": "auf der Tagesordnung stehen",
+  "examples": [
+   {
+    "de": "Der nächste Punkt auf der Tagesordnung ist das Budget.",
+    "en": "The next item on the agenda is the budget."
+   },
+   {
+    "de": "Streit gehört bei uns leider zur Tagesordnung.",
+    "en": "Unfortunately arguments are an everyday occurrence for us."
+   }
+  ]
+ },
+ {
+  "id": 1428,
+  "de": "der Anhang, ¨-e",
+  "lemma": "Anhang",
+  "en": "attachment; appendix",
+  "ipa": "ˈanˌhaŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "media_tech",
+  "notes": "im Anhang = attached",
+  "examples": [
+   {
+    "de": "Im Anhang finden Sie meinen Lebenslauf.",
+    "en": "Please find my CV attached."
+   },
+   {
+    "de": "Du hast vergessen, den Anhang mitzuschicken.",
+    "en": "You forgot to send the attachment."
+   }
+  ]
+ },
+ {
+  "id": 1429,
+  "de": "weiterleiten",
+  "lemma": "weiterleiten",
+  "en": "to forward",
+  "ipa": "ˈvaɪ̯tɐˌlaɪ̯tn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "media_tech",
+  "notes": "trennbar",
+  "examples": [
+   {
+    "de": "Ich leite Ihnen die E-Mail von Herrn Klein weiter.",
+    "en": "I'll forward you Mr Klein's email."
+   },
+   {
+    "de": "Können Sie meine Anfrage an die zuständige Abteilung weiterleiten?",
+    "en": "Can you forward my enquiry to the relevant department?"
+   }
+  ]
+ },
+ {
+  "id": 1430,
+  "de": "die Anfrage, -n",
+  "lemma": "Anfrage",
+  "en": "enquiry, request",
+  "ipa": "ˈanˌfʁaːɡə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "work",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Vielen Dank für Ihre Anfrage, wir melden uns bald.",
+    "en": "Thank you for your enquiry, we'll be in touch soon."
+   },
+   {
+    "de": "Auf meine Anfrage habe ich noch keine Antwort bekommen.",
+    "en": "I haven't received a reply to my enquiry yet."
+   }
+  ]
+ },
+ {
+  "id": 1431,
+  "de": "das Unternehmen, -",
+  "lemma": "Unternehmen",
+  "en": "enterprise, company",
+  "ipa": "ʊntɐˈneːmən",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "work",
+  "notes": "der Unternehmer",
+  "examples": [
+   {
+    "de": "Das Unternehmen beschäftigt weltweit 2000 Menschen.",
+    "en": "The company employs 2,000 people worldwide."
+   },
+   {
+    "de": "Kleine Unternehmen leiden besonders unter den hohen Energiekosten.",
+    "en": "Small businesses are suffering particularly from the high energy costs."
+   }
+  ]
+ },
+ {
+  "id": 1432,
+  "de": "gründen",
+  "lemma": "gründen",
+  "en": "to found, to set up",
+  "ipa": "ˈɡʁʏndn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "work",
+  "notes": "die Gründung",
+  "examples": [
+   {
+    "de": "Meine Schwester hat letztes Jahr ihre eigene Firma gegründet.",
+    "en": "My sister founded her own company last year."
+   },
+   {
+    "de": "Der Fußballverein in unserem Dorf wurde 1950 gegründet.",
+    "en": "The football club in our village was founded in 1950."
+   }
+  ]
+ },
+ {
+  "id": 1433,
+  "de": "der Umsatz, ¨-e",
+  "lemma": "Umsatz",
+  "en": "turnover, sales",
+  "ipa": "ˈʊmˌzats",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "work",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Der Umsatz ist im letzten Quartal um zehn Prozent gestiegen.",
+    "en": "Turnover rose by ten percent in the last quarter."
+   },
+   {
+    "de": "Im Dezember machen die Geschäfte den größten Umsatz.",
+    "en": "Shops make their biggest sales in December."
+   }
+  ]
+ },
+ {
+  "id": 1434,
+  "de": "der Gewinn, -e",
+  "lemma": "Gewinn",
+  "en": "profit; prize",
+  "ipa": "ɡəˈvɪn",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "work",
+  "notes": "gewinnen",
+  "examples": [
+   {
+    "de": "Die Firma hat dieses Jahr keinen Gewinn gemacht.",
+    "en": "The company made no profit this year."
+   },
+   {
+    "de": "Der Hauptgewinn ist eine Reise nach Italien.",
+    "en": "The top prize is a trip to Italy."
+   }
+  ]
+ },
+ {
+  "id": 1435,
+  "de": "der Verlust, -e",
+  "lemma": "Verlust",
+  "en": "loss",
+  "ipa": "fɛɐ̯ˈlʊst",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "work",
+  "notes": "verlieren",
+  "examples": [
+   {
+    "de": "Das Geschäft macht seit Monaten Verluste.",
+    "en": "The business has been making losses for months."
+   },
+   {
+    "de": "Der Verlust ihres Mannes hat sie sehr getroffen.",
+    "en": "The loss of her husband hit her hard."
+   }
+  ]
+ },
+ {
+  "id": 1436,
+  "de": "die Branche, -n",
+  "lemma": "Branche",
+  "en": "sector, industry",
+  "ipa": "ˈbʁãːʃə",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "work",
+  "notes": "",
+  "examples": [
+   {
+    "de": "In welcher Branche haben Sie bisher gearbeitet?",
+    "en": "Which sector have you worked in so far?"
+   },
+   {
+    "de": "In der Pflegebranche fehlen tausende Fachkräfte.",
+    "en": "The care sector is short of thousands of skilled workers."
+   }
+  ]
+ },
+ {
+  "id": 1437,
+  "de": "die Anerkennung, -en",
+  "lemma": "Anerkennung",
+  "en": "recognition",
+  "ipa": "ˈanʔɛɐ̯ˌkɛnʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "bureaucracy",
+  "notes": "anerkennen",
+  "examples": [
+   {
+    "de": "Die Anerkennung meines Abschlusses hat sechs Monate gedauert.",
+    "en": "The recognition of my degree took six months."
+   },
+   {
+    "de": "Für ihre Arbeit bekommt sie viel zu wenig Anerkennung.",
+    "en": "She gets far too little recognition for her work."
+   }
+  ]
+ },
+ {
+  "id": 1438,
+  "de": "anerkennen",
+  "lemma": "anerkennen",
+  "en": "to recognise",
+  "ipa": "ˈanʔɛɐ̯ˌkɛnən",
+  "pos": "verb",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "trennbar, unregelmäßig",
+  "examples": [
+   {
+    "de": "Mein Diplom aus Syrien wurde in Deutschland anerkannt.",
+    "en": "My diploma from Syria was recognised in Germany."
+   },
+   {
+    "de": "Man muss anerkennen, dass er sich viel Mühe gegeben hat.",
+    "en": "You have to acknowledge that he made a lot of effort."
+   }
+  ]
+ },
+ {
+  "id": 1439,
+  "de": "die Beförderung, -en",
+  "lemma": "Beförderung",
+  "en": "promotion; transport",
+  "ipa": "bəˈfœʁdəʁʊŋ",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "work",
+  "notes": "befördert werden",
+  "examples": [
+   {
+    "de": "Nach zwei Jahren hat sie endlich eine Beförderung bekommen.",
+    "en": "After two years she finally got a promotion."
+   },
+   {
+    "de": "Die Beförderung von Hunden in der Bahn kostet extra.",
+    "en": "Taking dogs on the train costs extra."
+   }
+  ]
+ },
+ {
+  "id": 1440,
+  "de": "die Hochschule, -n",
+  "lemma": "Hochschule",
+  "en": "university, college",
+  "ipa": "ˈhoːxˌʃuːlə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "die Fachhochschule",
+  "examples": [
+   {
+    "de": "Er studiert an einer Hochschule für Technik.",
+    "en": "He's studying at a technical university."
+   },
+   {
+    "de": "Die Hochschule bietet auch Kurse auf Englisch an.",
+    "en": "The university also offers courses in English."
+   }
+  ]
+ },
+ {
+  "id": 1441,
+  "de": "das Semester, -",
+  "lemma": "Semester",
+  "en": "semester, term",
+  "ipa": "zeˈmɛstɐ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich bin jetzt im dritten Semester Informatik.",
+    "en": "I'm now in my third semester of computer science."
+   },
+   {
+    "de": "Das Wintersemester beginnt an den meisten Hochschulen im Oktober.",
+    "en": "The winter semester starts in October at most universities."
+   }
+  ]
+ },
+ {
+  "id": 1442,
+  "de": "die Vorlesung, -en",
+  "lemma": "Vorlesung",
+  "en": "lecture",
+  "ipa": "ˈfoːɐ̯ˌleːzʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Vorlesung fängt um Viertel nach zehn an.",
+    "en": "The lecture starts at quarter past ten."
+   },
+   {
+    "de": "Ich habe die Vorlesung verpasst, kannst du mir deine Notizen schicken?",
+    "en": "I missed the lecture, can you send me your notes?"
+   }
+  ]
+ },
+ {
+  "id": 1443,
+  "de": "die Grammatik",
+  "lemma": "Grammatik",
+  "en": "grammar",
+  "ipa": "ɡʁaˈmatɪk",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die deutsche Grammatik finde ich manchmal schwierig.",
+    "en": "I sometimes find German grammar difficult."
+   },
+   {
+    "de": "In diesem Kurs wiederholen wir die wichtigste Grammatik.",
+    "en": "In this course we revise the most important grammar."
+   }
+  ]
+ },
+ {
+  "id": 1444,
+  "de": "aussprechen",
+  "lemma": "aussprechen",
+  "en": "to pronounce; to express",
+  "ipa": "ˈaʊ̯sˌʃpʁɛçn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "education",
+  "notes": "trennbar, unregelmäßig",
+  "examples": [
+   {
+    "de": "Wie spricht man dieses Wort richtig aus?",
+    "en": "How do you pronounce this word correctly?"
+   },
+   {
+    "de": "Ich möchte Ihnen meinen herzlichen Dank aussprechen.",
+    "en": "I'd like to express my sincere thanks to you."
+   }
+  ]
+ },
+ {
+  "id": 1445,
+  "de": "der Wortschatz",
+  "lemma": "Wortschatz",
+  "en": "vocabulary",
+  "ipa": "ˈvɔʁtˌʃats",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Durch Lesen kann man seinen Wortschatz schnell erweitern.",
+    "en": "By reading you can expand your vocabulary quickly."
+   },
+   {
+    "de": "Mein Wortschatz reicht für den Alltag schon gut aus.",
+    "en": "My vocabulary is already good enough for everyday life."
+   }
+  ]
+ },
+ {
+  "id": 1446,
+  "de": "die Bedeutung, -en",
+  "lemma": "Bedeutung",
+  "en": "meaning; importance",
+  "ipa": "bəˈdɔɪ̯tʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "bedeuten",
+  "examples": [
+   {
+    "de": "Welche Bedeutung hat dieses Wort hier?",
+    "en": "What does this word mean here?"
+   },
+   {
+    "de": "Das Thema hat für uns große Bedeutung.",
+    "en": "The topic is of great importance to us."
+   }
+  ]
+ },
+ {
+  "id": 1447,
+  "de": "korrigieren",
+  "lemma": "korrigieren",
+  "en": "to correct",
+  "ipa": "kɔʁiˈɡiːʁən",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Kannst du bitte meinen Text korrigieren?",
+    "en": "Can you correct my text, please?"
+   },
+   {
+    "de": "Bitte korrigieren Sie mich, wenn ich etwas falsch sage.",
+    "en": "Please correct me if I say something wrong."
+   }
+  ]
+ },
+ {
+  "id": 1448,
+  "de": "die Übung, -en",
+  "lemma": "Übung",
+  "en": "exercise, practice",
+  "ipa": "ˈyːbʊŋ",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "education",
+  "notes": "Übung macht den Meister.",
+  "examples": [
+   {
+    "de": "Machen Sie bitte Übung drei auf Seite zwanzig.",
+    "en": "Please do exercise three on page twenty."
+   },
+   {
+    "de": "Übung macht den Meister, also sprich so viel wie möglich.",
+    "en": "Practice makes perfect, so speak as much as possible."
+   }
+  ]
+ },
+ {
+  "id": 1449,
+  "de": "die Erklärung, -en",
+  "lemma": "Erklärung",
+  "en": "explanation; declaration",
+  "ipa": "ɛɐ̯ˈklɛːʁʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Danke für die Erklärung, jetzt verstehe ich es.",
+    "en": "Thanks for the explanation, now I understand it."
+   },
+   {
+    "de": "Für sein Verhalten gibt es keine Erklärung.",
+    "en": "There's no explanation for his behaviour."
+   }
+  ]
+ },
+ {
+  "id": 1450,
+  "de": "die Meldung, -en",
+  "lemma": "Meldung",
+  "en": "report, notification",
+  "ipa": "ˈmɛldʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "media_tech",
+  "notes": "melden",
+  "examples": [
+   {
+    "de": "Nach neuesten Meldungen gab es bei dem Unfall keine Verletzten.",
+    "en": "According to the latest reports nobody was injured in the accident."
+   },
+   {
+    "de": "Auf dem Handy kam eine Meldung über ein Update.",
+    "en": "A notification about an update came up on the phone."
+   }
+  ]
+ },
+ {
+  "id": 1451,
+  "de": "aktuell",
+  "lemma": "aktuell",
+  "en": "current, up to date",
+  "ipa": "akˈtu̯ɛl",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "media_tech",
+  "notes": "false friend: actually = eigentlich",
+  "examples": [
+   {
+    "de": "Hier finden Sie die aktuellen Öffnungszeiten.",
+    "en": "Here you'll find the current opening hours."
+   },
+   {
+    "de": "Das Thema ist gerade sehr aktuell.",
+    "en": "The topic is very topical at the moment."
+   }
+  ]
+ },
+ {
+  "id": 1452,
+  "de": "das Ereignis, -se",
+  "lemma": "Ereignis",
+  "en": "event, occurrence",
+  "ipa": "ɛɐ̯ˈʔaɪ̯knɪs",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "media_tech",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Hochzeit war das wichtigste Ereignis des Jahres.",
+    "en": "The wedding was the most important event of the year."
+   },
+   {
+    "de": "Die Zeitung berichtet über die Ereignisse des Wochenendes.",
+    "en": "The newspaper reports on the weekend's events."
+   }
+  ]
+ },
+ {
+  "id": 1453,
+  "de": "geschehen",
+  "lemma": "geschehen",
+  "en": "to happen, to occur",
+  "ipa": "ɡəˈʃeːən",
+  "pos": "verb",
+  "level": "B2",
+  "topic": "daily_life",
+  "notes": "unregelmäßig; gehoben; Perfekt: ist geschehen",
+  "examples": [
+   {
+    "de": "Der Unfall geschah kurz nach Mitternacht.",
+    "en": "The accident happened shortly after midnight."
+   },
+   {
+    "de": "Was geschehen ist, kann man nicht mehr ändern.",
+    "en": "What has happened can't be changed."
+   }
+  ]
+ },
+ {
+  "id": 1454,
+  "de": "die Lage, -n",
+  "lemma": "Lage",
+  "en": "situation; location",
+  "ipa": "ˈlaːɡə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "daily_life",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Wohnung hat eine ruhige Lage am Stadtrand.",
+    "en": "The flat is in a quiet location on the edge of town."
+   },
+   {
+    "de": "Ich bin leider nicht in der Lage, Ihnen zu helfen.",
+    "en": "I'm unfortunately not in a position to help you."
+   }
+  ]
+ },
+ {
+  "id": 1455,
+  "de": "die Situation, -en",
+  "lemma": "Situation",
+  "en": "situation",
+  "ipa": "zituaˈtsi̯oːn",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "daily_life",
+  "notes": "",
+  "examples": [
+   {
+    "de": "In dieser Situation wusste ich nicht, was ich sagen sollte.",
+    "en": "In that situation I didn't know what to say."
+   },
+   {
+    "de": "Die Situation auf dem Wohnungsmarkt ist schwierig.",
+    "en": "The situation on the housing market is difficult."
+   }
+  ]
+ },
+ {
+  "id": 1456,
+  "de": "der Zustand, ¨-e",
+  "lemma": "Zustand",
+  "en": "condition, state",
+  "ipa": "ˈtsuːˌʃtant",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "daily_life",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Das Auto ist in einem sehr guten Zustand.",
+    "en": "The car is in very good condition."
+   },
+   {
+    "de": "Sein Zustand hat sich über Nacht verschlechtert.",
+    "en": "His condition deteriorated overnight."
+   }
+  ]
+ },
+ {
+  "id": 1457,
+  "de": "die Folge, -n",
+  "lemma": "Folge",
+  "en": "consequence; episode",
+  "ipa": "ˈfɔlɡə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "opinion_argument",
+  "notes": "zur Folge haben",
+  "examples": [
+   {
+    "de": "Rauchen kann schwere Folgen für die Gesundheit haben.",
+    "en": "Smoking can have serious consequences for your health."
+   },
+   {
+    "de": "Ich habe gestern drei Folgen der Serie geschaut.",
+    "en": "I watched three episodes of the series yesterday."
+   }
+  ]
+ },
+ {
+  "id": 1458,
+  "de": "die Ursache, -n",
+  "lemma": "Ursache",
+  "en": "cause",
+  "ipa": "ˈuːɐ̯ˌzaxə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "opinion_argument",
+  "notes": "Keine Ursache! = Don't mention it.",
+  "examples": [
+   {
+    "de": "Die Ursache für den Brand ist noch unklar.",
+    "en": "The cause of the fire is still unclear."
+   },
+   {
+    "de": "„Danke für die Hilfe!“ – „Keine Ursache.“",
+    "en": "\"Thanks for the help!\" – \"Don't mention it, really.\""
+   }
+  ]
+ },
+ {
+  "id": 1459,
+  "de": "die Wirkung, -en",
+  "lemma": "Wirkung",
+  "en": "effect",
+  "ipa": "ˈvɪʁkʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "wirken",
+  "examples": [
+   {
+    "de": "Die Tablette zeigt nach einer halben Stunde Wirkung.",
+    "en": "The tablet takes effect after half an hour."
+   },
+   {
+    "de": "Seine Worte hatten eine starke Wirkung auf mich.",
+    "en": "His words had a strong effect on me."
+   }
+  ]
+ },
+ {
+  "id": 1460,
+  "de": "der Standpunkt, -e",
+  "lemma": "Standpunkt",
+  "en": "point of view",
+  "ipa": "ˈʃtantˌpʊŋkt",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "opinion_argument",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Von meinem Standpunkt aus ist das eine gute Lösung.",
+    "en": "From my point of view that's a good solution."
+   },
+   {
+    "de": "Ich kann deinen Standpunkt verstehen, teile ihn aber nicht.",
+    "en": "I can understand your point of view, but I don't share it."
+   }
+  ]
+ },
+ {
+  "id": 1461,
+  "de": "die Ansicht, -en",
+  "lemma": "Ansicht",
+  "en": "view, opinion",
+  "ipa": "ˈanˌzɪçt",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "opinion_argument",
+  "notes": "der Ansicht sein, dass …",
+  "examples": [
+   {
+    "de": "Ich bin der Ansicht, dass Kinder mehr draußen spielen sollten.",
+    "en": "I'm of the opinion that children should play outside more."
+   },
+   {
+    "de": "Unsere Ansichten über Erziehung sind sehr verschieden.",
+    "en": "Our views on parenting are very different."
+   }
+  ]
+ },
+ {
+  "id": 1462,
+  "de": "überzeugen",
+  "lemma": "überzeugen",
+  "en": "to convince",
+  "ipa": "yːbɐˈtsɔɪ̯ɡn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "opinion_argument",
+  "notes": "untrennbar; überzeugt sein von",
+  "examples": [
+   {
+    "de": "Du hast mich überzeugt, ich komme mit.",
+    "en": "You've convinced me, I'll come along."
+   },
+   {
+    "de": "Ich bin fest davon überzeugt, dass wir das schaffen.",
+    "en": "I'm firmly convinced that we'll manage it."
+   }
+  ]
+ },
+ {
+  "id": 1463,
+  "de": "widersprechen",
+  "lemma": "widersprechen",
+  "en": "to contradict, to object",
+  "ipa": "viːdɐˈʃpʁɛçn̩",
+  "pos": "verb",
+  "level": "B2",
+  "topic": "opinion_argument",
+  "notes": "untrennbar, unregelmäßig; + Dativ; der Widerspruch",
+  "examples": [
+   {
+    "de": "Da muss ich Ihnen leider widersprechen.",
+    "en": "I'm afraid I have to disagree with you there."
+   },
+   {
+    "de": "Gegen den Bescheid können Sie innerhalb eines Monats widersprechen.",
+    "en": "You can object to the decision within one month."
+   }
+  ]
+ },
+ {
+  "id": 1464,
+  "de": "der Kompromiss, -e",
+  "lemma": "Kompromiss",
+  "en": "compromise",
+  "ipa": "kɔmpʁoˈmɪs",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "opinion_argument",
+  "notes": "einen Kompromiss finden/schließen",
+  "examples": [
+   {
+    "de": "Nach langer Diskussion haben wir einen Kompromiss gefunden.",
+    "en": "After a long discussion we found a compromise."
+   },
+   {
+    "de": "Ohne Kompromisse funktioniert auf Dauer keine Beziehung.",
+    "en": "No relationship works in the long run without compromises."
+   }
+  ]
+ },
+ {
+  "id": 1465,
+  "de": "die Diskussion, -en",
+  "lemma": "Diskussion",
+  "en": "discussion",
+  "ipa": "dɪskʊˈsi̯oːn",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "opinion_argument",
+  "notes": "diskutieren",
+  "examples": [
+   {
+    "de": "Die Diskussion über das Thema wurde sehr emotional.",
+    "en": "The discussion about the topic became very emotional."
+   },
+   {
+    "de": "Eine Gehaltserhöhung steht in diesem Jahr nicht zur Diskussion.",
+    "en": "A pay rise is not up for discussion this year."
+   }
+  ]
+ },
+ {
+  "id": 1466,
+  "de": "diskutieren",
+  "lemma": "diskutieren",
+  "en": "to discuss, to debate",
+  "ipa": "dɪskuˈtiːʁən",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "opinion_argument",
+  "notes": "diskutieren über + Akk",
+  "examples": [
+   {
+    "de": "Wir haben lange über Politik diskutiert.",
+    "en": "We had a long discussion about politics."
+   },
+   {
+    "de": "Darüber müssen wir nicht diskutieren, die Regel ist klar.",
+    "en": "We don't need to debate that, the rule is clear."
+   }
+  ]
+ },
+ {
+  "id": 1467,
+  "de": "die Kritik, -en",
+  "lemma": "Kritik",
+  "en": "criticism; review",
+  "ipa": "kʁiˈtiːk",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "opinion_argument",
+  "notes": "kritisieren",
+  "examples": [
+   {
+    "de": "Der Film hat sehr gute Kritiken bekommen.",
+    "en": "The film got very good reviews."
+   },
+   {
+    "de": "Mit Kritik kann er nicht gut umgehen.",
+    "en": "He can't handle criticism well."
+   }
+  ]
+ },
+ {
+  "id": 1468,
+  "de": "kritisieren",
+  "lemma": "kritisieren",
+  "en": "to criticise",
+  "ipa": "kʁitiˈziːʁən",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "opinion_argument",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Opposition kritisiert den Plan der Regierung scharf.",
+    "en": "The opposition is sharply criticising the government's plan."
+   },
+   {
+    "de": "Ich möchte dich nicht kritisieren, aber das war unfair.",
+    "en": "I don't want to criticise you, but that was unfair."
+   }
+  ]
+ },
+ {
+  "id": 1469,
+  "de": "der Streit, Streitigkeiten",
+  "lemma": "Streit",
+  "en": "argument, quarrel",
+  "ipa": "ʃtʁaɪ̯t",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "Streit haben mit",
+  "examples": [
+   {
+    "de": "Nach dem Streit haben wir zwei Tage nicht miteinander gesprochen.",
+    "en": "After the argument we didn't speak to each other for two days."
+   },
+   {
+    "de": "Es gibt oft Streit mit den Nachbarn wegen der Musik.",
+    "en": "There are often arguments with the neighbours about the music."
+   }
+  ]
+ },
+ {
+  "id": 1470,
+  "de": "eifersüchtig",
+  "lemma": "eifersüchtig",
+  "en": "jealous",
+  "ipa": "ˈaɪ̯fɐˌzʏçtɪç",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "eifersüchtig auf + Akk; die Eifersucht",
+  "examples": [
+   {
+    "de": "Er wird schnell eifersüchtig, wenn sie mit anderen Männern spricht.",
+    "en": "He quickly gets jealous when she talks to other men."
+   },
+   {
+    "de": "Mein Sohn ist ein bisschen eifersüchtig auf seine kleine Schwester.",
+    "en": "My son is a bit jealous of his little sister."
+   }
+  ]
+ },
+ {
+  "id": 1471,
+  "de": "verliebt",
+  "lemma": "verliebt",
+  "en": "in love",
+  "ipa": "fɛɐ̯ˈliːpt",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "verliebt in + Akk",
+  "examples": [
+   {
+    "de": "Die beiden sind total verliebt und wollen bald heiraten.",
+    "en": "The two of them are totally in love and want to get married soon."
+   },
+   {
+    "de": "Ich glaube, mein Bruder ist in seine Kollegin verliebt.",
+    "en": "I think my brother is in love with his colleague."
+   }
+  ]
+ },
+ {
+  "id": 1472,
+  "de": "sich verlieben",
+  "lemma": "verlieben",
+  "en": "to fall in love",
+  "ipa": "zɪç fɛɐ̯ˈliːbn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "reflexiv, untrennbar; sich verlieben in + Akk",
+  "examples": [
+   {
+    "de": "Wir haben uns im Urlaub in Spanien verliebt.",
+    "en": "We fell in love on holiday in Spain."
+   },
+   {
+    "de": "Sie hat sich sofort in die kleine Wohnung verliebt.",
+    "en": "She immediately fell in love with the little flat."
+   }
+  ]
+ },
+ {
+  "id": 1473,
+  "de": "die Scheidung, -en",
+  "lemma": "Scheidung",
+  "en": "divorce",
+  "ipa": "ˈʃaɪ̯dʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "sich scheiden lassen; geschieden",
+  "examples": [
+   {
+    "de": "Nach der Scheidung wohnen die Kinder bei der Mutter.",
+    "en": "After the divorce the children live with their mother."
+   },
+   {
+    "de": "Die Scheidung war für die ganze Familie sehr schwer.",
+    "en": "The divorce was very hard for the whole family."
+   }
+  ]
+ },
+ {
+  "id": 1474,
+  "de": "sich scheiden lassen",
+  "lemma": "scheiden lassen",
+  "en": "to get divorced",
+  "ipa": "zɪç ˈʃaɪ̯dn̩ ˌlasn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "reflexiv; geschieden sein",
+  "examples": [
+   {
+    "de": "Meine Eltern haben sich scheiden lassen, als ich zehn war.",
+    "en": "My parents got divorced when I was ten."
+   },
+   {
+    "de": "Sie wollen sich nach zwanzig Jahren Ehe scheiden lassen.",
+    "en": "They want to get divorced after twenty years of marriage."
+   }
+  ]
+ },
+ {
+  "id": 1475,
+  "de": "die Ehe, -n",
+  "lemma": "Ehe",
+  "en": "marriage",
+  "ipa": "ˈeːə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "der Ehemann, die Ehefrau",
+  "examples": [
+   {
+    "de": "Ihre Ehe hält schon über vierzig Jahre.",
+    "en": "Their marriage has already lasted over forty years."
+   },
+   {
+    "de": "In Deutschland ist die Ehe für alle seit 2017 erlaubt.",
+    "en": "In Germany same-sex marriage has been allowed since 2017."
+   }
+  ]
+ },
+ {
+  "id": 1476,
+  "de": "die Verwandten (Pl.)",
+  "lemma": "Verwandten",
+  "en": "relatives",
+  "ipa": "fɛɐ̯ˈvantn̩",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "adj. Deklination: ein Verwandter",
+  "examples": [
+   {
+    "de": "An Weihnachten besuchen wir alle Verwandten in Polen.",
+    "en": "At Christmas we visit all our relatives in Poland."
+   },
+   {
+    "de": "Haben Sie Verwandte, die schon in Deutschland leben?",
+    "en": "Do you have relatives who already live in Germany?"
+   }
+  ]
+ },
+ {
+  "id": 1477,
+  "de": "der Enkel, -",
+  "lemma": "Enkel",
+  "en": "grandson; grandchild",
+  "ipa": "ˈɛŋkl̩",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "die Enkelin; die Enkelkinder",
+  "examples": [
+   {
+    "de": "Meine Oma freut sich immer, wenn die Enkel zu Besuch kommen.",
+    "en": "My grandma is always happy when the grandchildren visit."
+   },
+   {
+    "de": "Am Wochenende passe ich auf meine Enkelin auf.",
+    "en": "At the weekend I'm looking after my granddaughter."
+   }
+  ]
+ },
+ {
+  "id": 1478,
+  "de": "die Freundschaft, -en",
+  "lemma": "Freundschaft",
+  "en": "friendship",
+  "ipa": "ˈfʁɔɪ̯ntʃaft",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Unsere Freundschaft hat schon in der Schule angefangen.",
+    "en": "Our friendship began back at school."
+   },
+   {
+    "de": "Eine echte Freundschaft hält auch schwere Zeiten aus.",
+    "en": "A real friendship can survive hard times."
+   }
+  ]
+ },
+ {
+  "id": 1479,
+  "de": "die Enttäuschung, -en",
+  "lemma": "Enttäuschung",
+  "en": "disappointment",
+  "ipa": "ɛntˈtɔɪ̯ʃʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Absage war eine große Enttäuschung für mich.",
+    "en": "The rejection was a big disappointment for me."
+   },
+   {
+    "de": "Zu meiner Enttäuschung war das Konzert schon ausverkauft.",
+    "en": "To my disappointment the concert was already sold out."
+   }
+  ]
+ },
+ {
+  "id": 1480,
+  "de": "die Überraschung, -en",
+  "lemma": "Überraschung",
+  "en": "surprise",
+  "ipa": "yːbɐˈʁaʃʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "überraschen",
+  "examples": [
+   {
+    "de": "Wir planen eine Überraschung für Papas Geburtstag.",
+    "en": "We're planning a surprise for Dad's birthday."
+   },
+   {
+    "de": "Zu unserer Überraschung war die Wohnung schon renoviert.",
+    "en": "To our surprise the flat had already been renovated."
+   }
+  ]
+ },
+ {
+  "id": 1481,
+  "de": "die Wut",
+  "lemma": "Wut",
+  "en": "anger, rage",
+  "ipa": "vuːt",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "wütend",
+  "examples": [
+   {
+    "de": "Vor Wut hat er die Tür zugeknallt.",
+    "en": "He slammed the door in anger."
+   },
+   {
+    "de": "Ich verstehe deine Wut, aber bitte bleib ruhig.",
+    "en": "I understand your anger, but please stay calm."
+   }
+  ]
+ },
+ {
+  "id": 1482,
+  "de": "die Hoffnung, -en",
+  "lemma": "Hoffnung",
+  "en": "hope",
+  "ipa": "ˈhɔfnʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "die Hoffnung aufgeben",
+  "examples": [
+   {
+    "de": "Die Ärzte machen uns wenig Hoffnung.",
+    "en": "The doctors don't give us much hope."
+   },
+   {
+    "de": "Ich habe die Hoffnung noch nicht aufgegeben, die Wohnung zu bekommen.",
+    "en": "I haven't given up hope of getting the flat."
+   }
+  ]
+ },
+ {
+  "id": 1483,
+  "de": "der Zweifel, -",
+  "lemma": "Zweifel",
+  "en": "doubt",
+  "ipa": "ˈtsvaɪ̯fl̩",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "opinion_argument",
+  "notes": "ohne Zweifel; zweifeln an + Dat",
+  "examples": [
+   {
+    "de": "Ohne Zweifel ist sie die beste Kandidatin für den Job.",
+    "en": "Without doubt she's the best candidate for the job."
+   },
+   {
+    "de": "Ich habe Zweifel, ob das die richtige Entscheidung war.",
+    "en": "I have doubts whether that was the right decision."
+   }
+  ]
+ },
+ {
+  "id": 1484,
+  "de": "die Erinnerung, -en",
+  "lemma": "Erinnerung",
+  "en": "memory; reminder",
+  "ipa": "ɛɐ̯ˈʔɪnəʁʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "sich erinnern an",
+  "examples": [
+   {
+    "de": "Ich habe schöne Erinnerungen an meine Kindheit in Tunesien.",
+    "en": "I have lovely memories of my childhood in Tunisia."
+   },
+   {
+    "de": "Die Praxis schickt eine Erinnerung per SMS vor dem Termin.",
+    "en": "The practice sends a reminder by text before the appointment."
+   }
+  ]
+ },
+ {
+  "id": 1485,
+  "de": "das Heimweh",
+  "lemma": "Heimweh",
+  "en": "homesickness",
+  "ipa": "ˈhaɪ̯mˌveː",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "Heimweh haben nach",
+  "examples": [
+   {
+    "de": "In den ersten Monaten hatte ich schreckliches Heimweh.",
+    "en": "In the first months I was terribly homesick."
+   },
+   {
+    "de": "Wenn ich Heimweh habe, koche ich das Essen meiner Mutter.",
+    "en": "When I'm homesick I cook my mother's food."
+   }
+  ]
+ },
+ {
+  "id": 1486,
+  "de": "die Gewohnheit, -en",
+  "lemma": "Gewohnheit",
+  "en": "habit",
+  "ipa": "ɡəˈvoːnhaɪ̯t",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "daily_life",
+  "notes": "aus Gewohnheit",
+  "examples": [
+   {
+    "de": "Aus Gewohnheit wache ich auch am Wochenende früh auf.",
+    "en": "Out of habit I wake up early even at weekends."
+   },
+   {
+    "de": "Schlechte Gewohnheiten kann man nur langsam ändern.",
+    "en": "Bad habits can only be changed slowly."
+   }
+  ]
+ },
+ {
+  "id": 1487,
+  "de": "die Kultur, -en",
+  "lemma": "Kultur",
+  "en": "culture",
+  "ipa": "kʊlˈtuːɐ̯",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "kulturell",
+  "examples": [
+   {
+    "de": "Ich interessiere mich sehr für die deutsche Kultur.",
+    "en": "I'm very interested in German culture."
+   },
+   {
+    "de": "In vielen Kulturen ist es unhöflich, beim Essen zu sprechen.",
+    "en": "In many cultures it's rude to talk while eating."
+   }
+  ]
+ },
+ {
+  "id": 1488,
+  "de": "die Tradition, -en",
+  "lemma": "Tradition",
+  "en": "tradition",
+  "ipa": "tʁadiˈtsi̯oːn",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "traditionell",
+  "examples": [
+   {
+    "de": "Der Adventskranz ist eine alte deutsche Tradition.",
+    "en": "The Advent wreath is an old German tradition."
+   },
+   {
+    "de": "Bei uns ist es Tradition, am Sonntag zusammen zu essen.",
+    "en": "In our family it's a tradition to eat together on Sundays."
+   }
+  ]
+ },
+ {
+  "id": 1489,
+  "de": "die Religion, -en",
+  "lemma": "Religion",
+  "en": "religion",
+  "ipa": "ʁeliˈɡi̯oːn",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "religiös",
+  "examples": [
+   {
+    "de": "In der Schule gibt es Unterricht über verschiedene Religionen.",
+    "en": "At school there are lessons about different religions."
+   },
+   {
+    "de": "Die Religion spielt in seinem Leben eine wichtige Rolle.",
+    "en": "Religion plays an important role in his life."
+   }
+  ]
+ },
+ {
+  "id": 1490,
+  "de": "die Integration",
+  "lemma": "Integration",
+  "en": "integration",
+  "ipa": "ɪnteɡʁaˈtsi̯oːn",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "bureaucracy",
+  "notes": "der Integrationskurs",
+  "examples": [
+   {
+    "de": "Der Integrationskurs besteht aus Sprachkurs und Orientierungskurs.",
+    "en": "The integration course consists of a language course and an orientation course."
+   },
+   {
+    "de": "Sprache ist der wichtigste Schlüssel zur Integration.",
+    "en": "Language is the most important key to integration."
+   }
+  ]
+ },
+ {
+  "id": 1491,
+  "de": "der Ausländer, -",
+  "lemma": "Ausländer",
+  "en": "foreigner",
+  "ipa": "ˈaʊ̯sˌlɛndɐ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "bureaucracy",
+  "notes": "ausländisch",
+  "examples": [
+   {
+    "de": "Als Ausländer braucht man für viele Dinge eine Aufenthaltserlaubnis.",
+    "en": "As a foreigner you need a residence permit for many things."
+   },
+   {
+    "de": "In unserem Viertel wohnen viele Ausländer aus aller Welt.",
+    "en": "Many foreigners from all over the world live in our area."
+   }
+  ]
+ },
+ {
+  "id": 1492,
+  "de": "der Flüchtling, -e",
+  "lemma": "Flüchtling",
+  "en": "refugee",
+  "ipa": "ˈflʏçtlɪŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "bureaucracy",
+  "notes": "auch: Geflüchtete(r)",
+  "examples": [
+   {
+    "de": "Viele Flüchtlinge lernen in Volkshochschulen Deutsch.",
+    "en": "Many refugees learn German at adult education centres."
+   },
+   {
+    "de": "Die Gemeinde hat Wohnungen für Flüchtlinge bereitgestellt.",
+    "en": "The municipality has provided flats for refugees."
+   }
+  ]
+ },
+ {
+  "id": 1493,
+  "de": "das Asyl",
+  "lemma": "Asyl",
+  "en": "asylum",
+  "ipa": "aˈzyːl",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "bureaucracy",
+  "notes": "Asyl beantragen; der Asylantrag",
+  "examples": [
+   {
+    "de": "Er hat vor drei Jahren in Deutschland Asyl beantragt.",
+    "en": "He applied for asylum in Germany three years ago."
+   },
+   {
+    "de": "Über den Asylantrag wurde noch nicht entschieden.",
+    "en": "No decision has yet been made on the asylum application."
+   }
+  ]
+ },
+ {
+  "id": 1494,
+  "de": "die Einbürgerung, -en",
+  "lemma": "Einbürgerung",
+  "en": "naturalisation",
+  "ipa": "ˈaɪ̯nˌbʏʁɡəʁʊŋ",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "sich einbürgern lassen; der Einbürgerungstest",
+  "examples": [
+   {
+    "de": "Für die Einbürgerung braucht man Deutschkenntnisse auf B1-Niveau.",
+    "en": "For naturalisation you need German at B1 level."
+   },
+   {
+    "de": "Den Einbürgerungstest habe ich ohne Fehler bestanden.",
+    "en": "I passed the citizenship test without any mistakes."
+   }
+  ]
+ },
+ {
+  "id": 1495,
+  "de": "dankbar",
+  "lemma": "dankbar",
+  "en": "grateful",
+  "ipa": "ˈdaŋkbaːɐ̯",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "dankbar sein für",
+  "examples": [
+   {
+    "de": "Ich bin dir sehr dankbar für deine Hilfe beim Umzug.",
+    "en": "I'm very grateful to you for your help with the move."
+   },
+   {
+    "de": "Wir wären Ihnen dankbar, wenn Sie bald antworten könnten.",
+    "en": "We would be grateful if you could reply soon."
+   }
+  ]
+ },
+ {
+  "id": 1496,
+  "de": "peinlich",
+  "lemma": "peinlich",
+  "en": "embarrassing",
+  "ipa": "ˈpaɪ̯nlɪç",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Es war mir total peinlich, dass ich ihren Namen vergessen hatte.",
+    "en": "I was totally embarrassed that I'd forgotten her name."
+   },
+   {
+    "de": "Mein Vater erzählt immer peinliche Geschichten über mich.",
+    "en": "My father always tells embarrassing stories about me."
+   }
+  ]
+ },
+ {
+  "id": 1497,
+  "de": "sich schämen",
+  "lemma": "schämen",
+  "en": "to be ashamed",
+  "ipa": "zɪç ˈʃɛːmən",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "reflexiv; sich schämen für",
+  "examples": [
+   {
+    "de": "Du musst dich nicht schämen, wenn du Fehler machst.",
+    "en": "You don't need to be ashamed when you make mistakes."
+   },
+   {
+    "de": "Er schämt sich für sein Verhalten auf der Party.",
+    "en": "He's ashamed of his behaviour at the party."
+   }
+  ]
+ },
+ {
+  "id": 1498,
+  "de": "trösten",
+  "lemma": "trösten",
+  "en": "to comfort, to console",
+  "ipa": "ˈtʁøːstn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "der Trost",
+  "examples": [
+   {
+    "de": "Die Mutter tröstet das weinende Kind.",
+    "en": "The mother comforts the crying child."
+   },
+   {
+    "de": "Nach der Trennung haben mich meine Freunde getröstet.",
+    "en": "After the break-up my friends comforted me."
+   }
+  ]
+ },
+ {
+  "id": 1499,
+  "de": "umarmen",
+  "lemma": "umarmen",
+  "en": "to hug",
+  "ipa": "ʊmˈʔaʁmən",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "untrennbar; die Umarmung",
+  "examples": [
+   {
+    "de": "Zur Begrüßung haben wir uns lange umarmt.",
+    "en": "We hugged for a long time when we met."
+   },
+   {
+    "de": "In Deutschland umarmt man Kollegen normalerweise nicht.",
+    "en": "In Germany you don't normally hug colleagues."
+   }
+  ]
+ },
+ {
+  "id": 1500,
+  "de": "das Missverständnis, -se",
+  "lemma": "Missverständnis",
+  "en": "misunderstanding",
+  "ipa": "ˈmɪsfɛɐ̯ˌʃtɛntnɪs",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "missverstehen",
+  "examples": [
+   {
+    "de": "Das war nur ein Missverständnis, ich habe es nicht so gemeint.",
+    "en": "That was just a misunderstanding, I didn't mean it like that."
+   },
+   {
+    "de": "Um Missverständnisse zu vermeiden, schreibe ich lieber eine E-Mail.",
+    "en": "To avoid misunderstandings I'd rather write an email."
+   }
+  ]
+ }
+]

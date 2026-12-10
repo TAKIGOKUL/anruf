@@ -1,0 +1,3236 @@
+[
+ {
+  "id": 1751,
+  "de": "behalten",
+  "lemma": "behalten",
+  "en": "to keep",
+  "ipa": "bəˈhaltn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "daily_life",
+  "notes": "untrennbar, unregelmäßig",
+  "examples": [
+   {
+    "de": "Das ist für Sie, das Wechselgeld können Sie behalten.",
+    "en": "That's for you, you can keep the change."
+   },
+   {
+    "de": "Ich kann mir Namen einfach nicht behalten.",
+    "en": "I just can't remember names."
+   }
+  ]
+ },
+ {
+  "id": 1752,
+  "de": "aufbewahren",
+  "lemma": "aufbewahren",
+  "en": "to keep, to store",
+  "ipa": "ˈaʊ̯fbəˌvaːʁən",
+  "pos": "verb",
+  "level": "B2",
+  "topic": "housing",
+  "notes": "trennbar",
+  "examples": [
+   {
+    "de": "Bewahren Sie Medikamente für Kinder unerreichbar auf.",
+    "en": "Keep medicines out of the reach of children."
+   },
+   {
+    "de": "Rechnungen sollte man zehn Jahre aufbewahren.",
+    "en": "You should keep invoices for ten years."
+   }
+  ]
+ },
+ {
+  "id": 1753,
+  "de": "verstecken",
+  "lemma": "verstecken",
+  "en": "to hide",
+  "ipa": "fɛɐ̯ˈʃtɛkn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "daily_life",
+  "notes": "sich verstecken",
+  "examples": [
+   {
+    "de": "Die Kinder haben sich hinter dem Sofa versteckt.",
+    "en": "The children hid behind the sofa."
+   },
+   {
+    "de": "Wo hast du die Geschenke versteckt?",
+    "en": "Where have you hidden the presents?"
+   }
+  ]
+ },
+ {
+  "id": 1754,
+  "de": "sich merken",
+  "lemma": "merken",
+  "en": "to remember, to note",
+  "ipa": "zɪç ˈmɛʁkn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "education",
+  "notes": "reflexiv (Dativ): sich etw. merken",
+  "examples": [
+   {
+    "de": "Diese Nummer kann ich mir einfach nicht merken.",
+    "en": "I just can't remember this number."
+   },
+   {
+    "de": "Merk dir bitte den Termin, ich habe keinen Kalender dabei.",
+    "en": "Please make a note of the date, I haven't got my calendar with me."
+   }
+  ]
+ },
+ {
+  "id": 1755,
+  "de": "bemerken",
+  "lemma": "bemerken",
+  "en": "to notice; to remark",
+  "ipa": "bəˈmɛʁkn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "daily_life",
+  "notes": "untrennbar",
+  "examples": [
+   {
+    "de": "Hast du bemerkt, dass er heute so still war?",
+    "en": "Did you notice he was so quiet today?"
+   },
+   {
+    "de": "Ich habe den Fehler erst zu Hause bemerkt.",
+    "en": "I only noticed the mistake at home."
+   }
+  ]
+ },
+ {
+  "id": 1756,
+  "de": "beobachten",
+  "lemma": "beobachten",
+  "en": "to observe, to watch",
+  "ipa": "bəˈʔoːbaxtn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "daily_life",
+  "notes": "die Beobachtung",
+  "examples": [
+   {
+    "de": "Vom Balkon aus beobachten wir oft die Vögel.",
+    "en": "We often watch the birds from the balcony."
+   },
+   {
+    "de": "Die Ärzte wollen den Patienten noch eine Nacht beobachten.",
+    "en": "The doctors want to keep the patient under observation for one more night."
+   }
+  ]
+ },
+ {
+  "id": 1757,
+  "de": "erkennen",
+  "lemma": "erkennen",
+  "en": "to recognise",
+  "ipa": "ɛɐ̯ˈkɛnən",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "daily_life",
+  "notes": "untrennbar, unregelmäßig",
+  "examples": [
+   {
+    "de": "Mit der neuen Frisur hätte ich dich fast nicht erkannt.",
+    "en": "With the new haircut I almost didn't recognise you."
+   },
+   {
+    "de": "Früh erkannt kann man die Krankheit gut behandeln.",
+    "en": "Detected early, the disease can be treated well."
+   }
+  ]
+ },
+ {
+  "id": 1758,
+  "de": "feststellen",
+  "lemma": "feststellen",
+  "en": "to establish, to find",
+  "ipa": "ˈfɛstˌʃtɛlən",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "daily_life",
+  "notes": "trennbar",
+  "examples": [
+   {
+    "de": "Der Arzt hat eine leichte Entzündung festgestellt.",
+    "en": "The doctor found a slight inflammation."
+   },
+   {
+    "de": "Zu Hause habe ich festgestellt, dass ein Knopf fehlt.",
+    "en": "At home I discovered that a button was missing."
+   }
+  ]
+ },
+ {
+  "id": 1759,
+  "de": "herausfinden",
+  "lemma": "herausfinden",
+  "en": "to find out",
+  "ipa": "hɛˈʁaʊ̯sˌfɪndn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "daily_life",
+  "notes": "trennbar, unregelmäßig",
+  "examples": [
+   {
+    "de": "Ich muss herausfinden, wann das Amt geöffnet hat.",
+    "en": "I need to find out when the office is open."
+   },
+   {
+    "de": "Hast du herausgefunden, wer das Paket angenommen hat?",
+    "en": "Have you found out who accepted the parcel?"
+   }
+  ]
+ },
+ {
+  "id": 1760,
+  "de": "entdecken",
+  "lemma": "entdecken",
+  "en": "to discover",
+  "ipa": "ɛntˈdɛkn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "daily_life",
+  "notes": "untrennbar; die Entdeckung",
+  "examples": [
+   {
+    "de": "Auf unserer Reise haben wir viele schöne Orte entdeckt.",
+    "en": "On our trip we discovered many beautiful places."
+   },
+   {
+    "de": "Ich habe einen Fleck auf meiner neuen Bluse entdeckt.",
+    "en": "I discovered a stain on my new blouse."
+   }
+  ]
+ },
+ {
+  "id": 1761,
+  "de": "erleben",
+  "lemma": "erleben",
+  "en": "to experience",
+  "ipa": "ɛɐ̯ˈleːbn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "untrennbar",
+  "examples": [
+   {
+    "de": "In Berlin habe ich viel Interessantes erlebt.",
+    "en": "I experienced lots of interesting things in Berlin."
+   },
+   {
+    "de": "So etwas habe ich noch nie erlebt!",
+    "en": "I've never experienced anything like it!"
+   }
+  ]
+ },
+ {
+  "id": 1762,
+  "de": "das Erlebnis, -se",
+  "lemma": "Erlebnis",
+  "en": "experience (event)",
+  "ipa": "ɛɐ̯ˈleːpnɪs",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Reise durch die Wüste war ein tolles Erlebnis.",
+    "en": "The trip through the desert was a great experience."
+   },
+   {
+    "de": "Der erste Schultag ist für Kinder ein großes Erlebnis.",
+    "en": "The first day of school is a big event for children."
+   }
+  ]
+ },
+ {
+  "id": 1763,
+  "de": "das Schulfach, ¨-er",
+  "lemma": "Schulfach",
+  "en": "school subject",
+  "ipa": "ˈʃuːlˌfax",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "education",
+  "notes": "Mathe, Deutsch, Englisch, Geschichte …",
+  "examples": [
+   {
+    "de": "Mein Lieblingsfach in der Schule war immer Geschichte.",
+    "en": "My favourite subject at school was always history."
+   },
+   {
+    "de": "Welche Schulfächer hattest du in deinem Heimatland?",
+    "en": "Which school subjects did you have in your home country?"
+   }
+  ]
+ },
+ {
+  "id": 1764,
+  "de": "die Mathematik",
+  "lemma": "Mathematik",
+  "en": "mathematics",
+  "ipa": "matemaˈtiːk",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "education",
+  "notes": "ugs.: Mathe",
+  "examples": [
+   {
+    "de": "In Mathe brauche ich dringend Nachhilfe.",
+    "en": "I urgently need tutoring in maths."
+   },
+   {
+    "de": "Mathematik war in der Schule nie meine Stärke.",
+    "en": "Mathematics was never my strong point at school."
+   }
+  ]
+ },
+ {
+  "id": 1765,
+  "de": "der Stundenplan, ¨-e",
+  "lemma": "Stundenplan",
+  "en": "timetable (school)",
+  "ipa": "ˈʃtʊndn̩ˌplaːn",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Laut Stundenplan haben wir montags sechs Stunden.",
+    "en": "According to the timetable we have six lessons on Mondays."
+   },
+   {
+    "de": "Der neue Stundenplan hängt im Flur aus.",
+    "en": "The new timetable is posted in the corridor."
+   }
+  ]
+ },
+ {
+  "id": 1766,
+  "de": "das Abitur",
+  "lemma": "Abitur",
+  "en": "A-levels, school-leaving exam",
+  "ipa": "abiˈtuːɐ̯",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "ugs.: das Abi",
+  "examples": [
+   {
+    "de": "Nach dem Abitur möchte sie Medizin studieren.",
+    "en": "After her A-levels she wants to study medicine."
+   },
+   {
+    "de": "Ohne Abitur kann man in Deutschland nicht an jeder Uni studieren.",
+    "en": "Without the Abitur you can't study at every university in Germany."
+   }
+  ]
+ },
+ {
+  "id": 1767,
+  "de": "das Gymnasium, Gymnasien",
+  "lemma": "Gymnasium",
+  "en": "grammar school (academic)",
+  "ipa": "ɡʏmˈnaːzi̯ʊm",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "false friend: gym = Fitnessstudio",
+  "examples": [
+   {
+    "de": "Unser Sohn geht ab Herbst aufs Gymnasium.",
+    "en": "Our son is going to grammar school from the autumn."
+   },
+   {
+    "de": "Auf dem Gymnasium lernt man meistens zwei Fremdsprachen.",
+    "en": "At grammar school you usually learn two foreign languages."
+   }
+  ]
+ },
+ {
+  "id": 1768,
+  "de": "die Grundschule, -n",
+  "lemma": "Grundschule",
+  "en": "primary school",
+  "ipa": "ˈɡʁʊntˌʃuːlə",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "In Deutschland dauert die Grundschule meistens vier Jahre.",
+    "en": "In Germany primary school usually lasts four years."
+   },
+   {
+    "de": "Die Grundschule ist nur fünf Minuten von uns entfernt.",
+    "en": "The primary school is only five minutes from us."
+   }
+  ]
+ },
+ {
+  "id": 1769,
+  "de": "die Kita, -s",
+  "lemma": "Kita",
+  "en": "daycare centre, nursery",
+  "ipa": "ˈkiːta",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "Kindertagesstätte",
+  "examples": [
+   {
+    "de": "Wir haben endlich einen Platz in der Kita bekommen.",
+    "en": "We've finally got a place at the nursery."
+   },
+   {
+    "de": "Die Kita schließt jeden Tag um halb fünf.",
+    "en": "The nursery closes at half past four every day."
+   }
+  ]
+ },
+ {
+  "id": 1770,
+  "de": "die Schulpflicht",
+  "lemma": "Schulpflicht",
+  "en": "compulsory schooling",
+  "ipa": "ˈʃuːlˌpflɪçt",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "In Deutschland gilt die Schulpflicht für alle Kinder ab sechs.",
+    "en": "In Germany schooling is compulsory for all children from age six."
+   },
+   {
+    "de": "Wegen der Schulpflicht darf man im Schuljahr nicht einfach Urlaub machen.",
+    "en": "Because of compulsory schooling you can't just go on holiday during term."
+   }
+  ]
+ },
+ {
+  "id": 1771,
+  "de": "die Klassenfahrt, -en",
+  "lemma": "Klassenfahrt",
+  "en": "school trip",
+  "ipa": "ˈklasn̩ˌfaːɐ̯t",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Klassenfahrt geht dieses Jahr nach Hamburg.",
+    "en": "This year's school trip is to Hamburg."
+   },
+   {
+    "de": "Die Eltern müssen die Klassenfahrt selbst bezahlen.",
+    "en": "Parents have to pay for the school trip themselves."
+   }
+  ]
+ },
+ {
+  "id": 1772,
+  "de": "der Kugelschreiber, -",
+  "lemma": "Kugelschreiber",
+  "en": "ballpoint pen",
+  "ipa": "ˈkuːɡl̩ˌʃʁaɪ̯bɐ",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "education",
+  "notes": "ugs.: der Kuli",
+  "examples": [
+   {
+    "de": "Darf ich mir kurz Ihren Kugelschreiber leihen?",
+    "en": "May I borrow your pen for a moment?"
+   },
+   {
+    "de": "Füllen Sie das Formular bitte mit Kugelschreiber aus.",
+    "en": "Please fill in the form in ballpoint pen."
+   }
+  ]
+ },
+ {
+  "id": 1773,
+  "de": "der Bleistift, -e",
+  "lemma": "Bleistift",
+  "en": "pencil",
+  "ipa": "ˈblaɪ̯ˌʃtɪft",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Schreiben Sie die Antworten erst mit Bleistift.",
+    "en": "Write the answers in pencil first."
+   },
+   {
+    "de": "Mein Sohn verliert jede Woche einen Bleistift.",
+    "en": "My son loses a pencil every week."
+   }
+  ]
+ },
+ {
+  "id": 1774,
+  "de": "das Heft, -e",
+  "lemma": "Heft",
+  "en": "exercise book",
+  "ipa": "hɛft",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Schreibt die neuen Wörter in euer Heft.",
+    "en": "Write the new words in your exercise books."
+   },
+   {
+    "de": "Für jedes Fach braucht das Kind ein eigenes Heft.",
+    "en": "The child needs a separate exercise book for each subject."
+   }
+  ]
+ },
+ {
+  "id": 1775,
+  "de": "die Volkshochschule, -n",
+  "lemma": "Volkshochschule",
+  "en": "adult education centre",
+  "ipa": "ˈfɔlkshoːxˌʃuːlə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "Abk.: VHS",
+  "examples": [
+   {
+    "de": "Ich mache einen Deutschkurs an der Volkshochschule.",
+    "en": "I'm doing a German course at the adult education centre."
+   },
+   {
+    "de": "Die Volkshochschule bietet auch Kochkurse und Yoga an.",
+    "en": "The adult education centre also offers cooking courses and yoga."
+   }
+  ]
+ },
+ {
+  "id": 1776,
+  "de": "das Niveau, -s",
+  "lemma": "Niveau",
+  "en": "level, standard",
+  "ipa": "niˈvoː",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Der Kurs ist auf dem Niveau B1.",
+    "en": "The course is at level B1 standard."
+   },
+   {
+    "de": "Das Niveau der Diskussion war leider sehr niedrig.",
+    "en": "Unfortunately the standard of the discussion was very low."
+   }
+  ]
+ },
+ {
+  "id": 1777,
+  "de": "das Zertifikat, -e",
+  "lemma": "Zertifikat",
+  "en": "certificate",
+  "ipa": "tsɛʁtifiˈkaːt",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Nach der Prüfung bekommen Sie ein offizielles Zertifikat.",
+    "en": "After the exam you receive an official certificate."
+   },
+   {
+    "de": "Für die Einbürgerung brauche ich das B1-Zertifikat.",
+    "en": "I need the B1 certificate for naturalisation."
+   }
+  ]
+ },
+ {
+  "id": 1778,
+  "de": "der Einstufungstest, -s",
+  "lemma": "Einstufungstest",
+  "en": "placement test",
+  "ipa": "ˈaɪ̯nʃtuːfʊŋsˌtɛst",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Vor dem Kurs machen alle einen Einstufungstest.",
+    "en": "Everyone takes a placement test before the course."
+   },
+   {
+    "de": "Der Einstufungstest dauert etwa eine Stunde.",
+    "en": "The placement test takes about an hour."
+   }
+  ]
+ },
+ {
+  "id": 1779,
+  "de": "die Klausur, -en",
+  "lemma": "Klausur",
+  "en": "written exam (university)",
+  "ipa": "klaʊ̯ˈzuːɐ̯",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Morgen schreiben wir eine Klausur in Statistik.",
+    "en": "Tomorrow we're sitting a statistics exam."
+   },
+   {
+    "de": "Die Ergebnisse der Klausur stehen online.",
+    "en": "The exam results are online."
+   }
+  ]
+ },
+ {
+  "id": 1780,
+  "de": "das Referat, -e",
+  "lemma": "Referat",
+  "en": "presentation, paper (oral)",
+  "ipa": "ʁefeˈʁaːt",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "ein Referat halten",
+  "examples": [
+   {
+    "de": "Nächste Woche muss ich ein Referat über Goethe halten.",
+    "en": "Next week I have to give a presentation on Goethe."
+   },
+   {
+    "de": "Das Referat sollte nicht länger als zwanzig Minuten dauern.",
+    "en": "The presentation should not be longer than twenty minutes."
+   }
+  ]
+ },
+ {
+  "id": 1781,
+  "de": "die Präsentation, -en",
+  "lemma": "Präsentation",
+  "en": "presentation",
+  "ipa": "pʁɛzɛntaˈtsi̯oːn",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "work",
+  "notes": "präsentieren",
+  "examples": [
+   {
+    "de": "Die Präsentation für den Kunden ist fast fertig.",
+    "en": "The presentation for the client is almost ready."
+   },
+   {
+    "de": "Bei meiner ersten Präsentation auf Deutsch war ich sehr nervös.",
+    "en": "I was very nervous during my first presentation in German."
+   }
+  ]
+ },
+ {
+  "id": 1782,
+  "de": "der Professor, -en",
+  "lemma": "Professor",
+  "en": "professor",
+  "ipa": "pʁoˈfɛsoːɐ̯",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Professorin hat meine Hausarbeit sehr gut bewertet.",
+    "en": "The professor gave my essay a very good mark."
+   },
+   {
+    "de": "Der Professor hat heute keine Sprechstunde.",
+    "en": "The professor has no office hours today."
+   }
+  ]
+ },
+ {
+  "id": 1783,
+  "de": "das Stipendium, Stipendien",
+  "lemma": "Stipendium",
+  "en": "scholarship",
+  "ipa": "ʃtiˈpɛndi̯ʊm",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Sie hat ein Stipendium für ein Jahr in den USA bekommen.",
+    "en": "She got a scholarship for a year in the USA."
+   },
+   {
+    "de": "Ohne Stipendium könnte ich mir das Studium nicht leisten.",
+    "en": "Without a scholarship I couldn't afford to study."
+   }
+  ]
+ },
+ {
+  "id": 1784,
+  "de": "die Mensa, Mensen",
+  "lemma": "Mensa",
+  "en": "university canteen",
+  "ipa": "ˈmɛnza",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "In der Mensa kostet ein Mittagessen nur drei Euro.",
+    "en": "A lunch only costs three euros in the university canteen."
+   },
+   {
+    "de": "Treffen wir uns um zwölf vor der Mensa?",
+    "en": "Shall we meet in front of the canteen at twelve?"
+   }
+  ]
+ },
+ {
+  "id": 1785,
+  "de": "die Bibliothek, -en",
+  "lemma": "Bibliothek",
+  "en": "library",
+  "ipa": "biblioˈteːk",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "education",
+  "notes": "die Bücherei",
+  "examples": [
+   {
+    "de": "In der Bibliothek kann man auch E-Books ausleihen.",
+    "en": "You can also borrow e-books from the library."
+   },
+   {
+    "de": "Ich lerne am liebsten in der Bibliothek, da ist es ruhig.",
+    "en": "I prefer studying in the library, it's quiet there."
+   }
+  ]
+ },
+ {
+  "id": 1786,
+  "de": "ausleihen",
+  "lemma": "ausleihen",
+  "en": "to borrow; to lend",
+  "ipa": "ˈaʊ̯sˌlaɪ̯ən",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "education",
+  "notes": "trennbar, unregelmäßig",
+  "examples": [
+   {
+    "de": "Kann ich mir dein Fahrrad fürs Wochenende ausleihen?",
+    "en": "Can I borrow your bike for the weekend?"
+   },
+   {
+    "de": "Die Bücher kann man vier Wochen ausleihen.",
+    "en": "You can borrow the books for four weeks."
+   }
+  ]
+ },
+ {
+  "id": 1787,
+  "de": "beibringen",
+  "lemma": "beibringen",
+  "en": "to teach",
+  "ipa": "ˈbaɪ̯ˌbʁɪŋən",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "education",
+  "notes": "trennbar, unregelmäßig; jdm. etw. beibringen",
+  "examples": [
+   {
+    "de": "Mein Opa hat mir das Schachspielen beigebracht.",
+    "en": "My grandpa taught me to play chess."
+   },
+   {
+    "de": "Kannst du mir ein paar Wörter auf Arabisch beibringen?",
+    "en": "Can you teach me a few words of Arabic?"
+   }
+  ]
+ },
+ {
+  "id": 1788,
+  "de": "unterrichten",
+  "lemma": "unterrichten",
+  "en": "to teach",
+  "ipa": "ʊntɐˈʁɪçtn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "education",
+  "notes": "untrennbar",
+  "examples": [
+   {
+    "de": "Sie unterrichtet seit zehn Jahren Deutsch als Fremdsprache.",
+    "en": "She's been teaching German as a foreign language for ten years."
+   },
+   {
+    "de": "Er unterrichtet Mathe und Physik an einem Gymnasium.",
+    "en": "He teaches maths and physics at a grammar school."
+   }
+  ]
+ },
+ {
+  "id": 1789,
+  "de": "die Nachhilfe",
+  "lemma": "Nachhilfe",
+  "en": "tutoring, extra lessons",
+  "ipa": "ˈnaːxˌhɪlfə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Unser Sohn bekommt zweimal pro Woche Nachhilfe in Englisch.",
+    "en": "Our son gets English tutoring twice a week."
+   },
+   {
+    "de": "Als Student habe ich Nachhilfe gegeben, um Geld zu verdienen.",
+    "en": "As a student I gave extra lessons to earn money."
+   }
+  ]
+ },
+ {
+  "id": 1790,
+  "de": "die Konzentration",
+  "lemma": "Konzentration",
+  "en": "concentration",
+  "ipa": "kɔntsɛntʁaˈtsi̯oːn",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Nach acht Stunden Arbeit lässt die Konzentration nach.",
+    "en": "After eight hours of work concentration fades."
+   },
+   {
+    "de": "Lärm stört meine Konzentration beim Lernen.",
+    "en": "Noise disturbs my concentration when I'm studying."
+   }
+  ]
+ },
+ {
+  "id": 1791,
+  "de": "das Gedächtnis, -se",
+  "lemma": "Gedächtnis",
+  "en": "memory (faculty)",
+  "ipa": "ɡəˈdɛçtnɪs",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich habe ein schlechtes Gedächtnis für Namen.",
+    "en": "I have a bad memory for names."
+   },
+   {
+    "de": "Mit dem Alter wird das Gedächtnis manchmal schwächer.",
+    "en": "Memory sometimes gets weaker with age."
+   }
+  ]
+ },
+ {
+  "id": 1792,
+  "de": "die Bildung",
+  "lemma": "Bildung",
+  "en": "education",
+  "ipa": "ˈbɪldʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "gebildet = educated",
+  "examples": [
+   {
+    "de": "Gute Bildung sollte für alle Kinder kostenlos sein.",
+    "en": "Good education should be free for all children."
+   },
+   {
+    "de": "Die Bundesländer sind für die Bildung zuständig.",
+    "en": "The federal states are responsible for education."
+   }
+  ]
+ },
+ {
+  "id": 1793,
+  "de": "auswendig",
+  "lemma": "auswendig",
+  "en": "by heart",
+  "ipa": "ˈaʊ̯sˌvɛndɪç",
+  "pos": "adv",
+  "level": "B1",
+  "topic": "education",
+  "notes": "auswendig lernen",
+  "examples": [
+   {
+    "de": "Das Gedicht mussten wir in der Schule auswendig lernen.",
+    "en": "We had to learn the poem by heart at school."
+   },
+   {
+    "de": "Ich kenne meine IBAN nicht auswendig.",
+    "en": "I don't know my IBAN by heart."
+   }
+  ]
+ },
+ {
+  "id": 1794,
+  "de": "der Aufsatz, ¨-e",
+  "lemma": "Aufsatz",
+  "en": "essay, composition",
+  "ipa": "ˈaʊ̯fˌzats",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "In der Prüfung muss man einen Aufsatz von 200 Wörtern schreiben.",
+    "en": "In the exam you have to write a 200-word essay."
+   },
+   {
+    "de": "Ihr Aufsatz über die Umwelt hat einen Preis gewonnen.",
+    "en": "Her essay on the environment won a prize."
+   }
+  ]
+ },
+ {
+  "id": 1795,
+  "de": "begabt",
+  "lemma": "begabt",
+  "en": "gifted, talented",
+  "ipa": "bəˈɡaːpt",
+  "pos": "adj",
+  "level": "B2",
+  "topic": "education",
+  "notes": "die Begabung",
+  "examples": [
+   {
+    "de": "Ihre Tochter ist musikalisch sehr begabt.",
+    "en": "Your daughter is very musically gifted."
+   },
+   {
+    "de": "Er ist ein begabter Koch, aber ein schlechter Geschäftsmann.",
+    "en": "He's a talented cook but a poor businessman."
+   }
+  ]
+ },
+ {
+  "id": 1796,
+  "de": "das Talent, -e",
+  "lemma": "Talent",
+  "en": "talent",
+  "ipa": "taˈlɛnt",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Du hast wirklich Talent zum Zeichnen.",
+    "en": "You really have a talent for drawing."
+   },
+   {
+    "de": "Der Verein fördert seit Jahren junge Talente aus der Region.",
+    "en": "The club has been promoting young talent from the region for years."
+   }
+  ]
+ },
+ {
+  "id": 1797,
+  "de": "die Fremdsprache, -n",
+  "lemma": "Fremdsprache",
+  "en": "foreign language",
+  "ipa": "ˈfʁɛmtˌʃpʁaːxə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Wie viele Fremdsprachen sprechen Sie außer Deutsch?",
+    "en": "How many foreign languages do you speak besides German?"
+   },
+   {
+    "de": "Deutsch als Fremdsprache ist an vielen Unis ein eigenes Fach.",
+    "en": "German as a foreign language is a separate subject at many universities."
+   }
+  ]
+ },
+ {
+  "id": 1798,
+  "de": "die Muttersprache, -n",
+  "lemma": "Muttersprache",
+  "en": "mother tongue",
+  "ipa": "ˈmʊtɐˌʃpʁaːxə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "der Muttersprachler",
+  "examples": [
+   {
+    "de": "Meine Muttersprache ist Arabisch, aber ich spreche auch Französisch.",
+    "en": "My mother tongue is Arabic, but I also speak French."
+   },
+   {
+    "de": "Am besten übt man mit Muttersprachlern.",
+    "en": "It's best to practise with native speakers."
+   }
+  ]
+ },
+ {
+  "id": 1799,
+  "de": "fließend",
+  "lemma": "fließend",
+  "en": "fluent(ly)",
+  "ipa": "ˈfliːsn̩t",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Nach fünf Jahren spricht sie fließend Deutsch.",
+    "en": "After five years she speaks fluent German."
+   },
+   {
+    "de": "In der Stellenanzeige werden fließende Englischkenntnisse verlangt.",
+    "en": "The job advert requires fluent English."
+   }
+  ]
+ },
+ {
+  "id": 1800,
+  "de": "die Kopfschmerzen (Pl.)",
+  "lemma": "Kopfschmerzen",
+  "en": "headache",
+  "ipa": "ˈkɔpfˌʃmɛʁtsn̩",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "health_medical",
+  "notes": "Halsschmerzen, Bauchschmerzen, Rückenschmerzen",
+  "examples": [
+   {
+    "de": "Ich habe seit heute Morgen starke Kopfschmerzen.",
+    "en": "I've had a bad headache since this morning."
+   },
+   {
+    "de": "Gegen Kopfschmerzen hilft mir oft ein Spaziergang an der frischen Luft.",
+    "en": "A walk in the fresh air often helps me with headaches."
+   }
+  ]
+ },
+ {
+  "id": 1801,
+  "de": "die Halsschmerzen (Pl.)",
+  "lemma": "Halsschmerzen",
+  "en": "sore throat",
+  "ipa": "ˈhalsˌʃmɛʁtsn̩",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Mit Halsschmerzen sollten Sie viel warmen Tee trinken.",
+    "en": "With a sore throat you should drink lots of warm tea."
+   },
+   {
+    "de": "Ich kann kaum sprechen, so schlimm sind meine Halsschmerzen.",
+    "en": "My sore throat is so bad I can hardly speak."
+   }
+  ]
+ },
+ {
+  "id": 1802,
+  "de": "die Bauchschmerzen (Pl.)",
+  "lemma": "Bauchschmerzen",
+  "en": "stomach ache",
+  "ipa": "ˈbaʊ̯xˌʃmɛʁtsn̩",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Das Kind hat nach dem Essen immer Bauchschmerzen.",
+    "en": "The child always gets stomach ache after eating."
+   },
+   {
+    "de": "Seit wann haben Sie diese Bauchschmerzen genau?",
+    "en": "Since when exactly have you had this stomach pain?"
+   }
+  ]
+ },
+ {
+  "id": 1803,
+  "de": "die Rückenschmerzen (Pl.)",
+  "lemma": "Rückenschmerzen",
+  "en": "backache",
+  "ipa": "ˈʁʏkn̩ˌʃmɛʁtsn̩",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Durch das viele Sitzen im Büro habe ich Rückenschmerzen.",
+    "en": "I have backache from sitting so much in the office."
+   },
+   {
+    "de": "Gegen Rückenschmerzen hat mir die Physiotherapie sehr geholfen.",
+    "en": "Physiotherapy really helped me with my backache."
+   }
+  ]
+ },
+ {
+  "id": 1804,
+  "de": "die Beschwerden (Pl.)",
+  "lemma": "Beschwerden",
+  "en": "complaints, symptoms (medical)",
+  "ipa": "bəˈʃveːɐ̯dn̩",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "Welche Beschwerden haben Sie?",
+  "examples": [
+   {
+    "de": "Welche Beschwerden haben Sie, und seit wann?",
+    "en": "What symptoms do you have, and since when?"
+   },
+   {
+    "de": "Die Beschwerden treten vor allem nachts auf.",
+    "en": "The symptoms occur mainly at night."
+   }
+  ]
+ },
+ {
+  "id": 1805,
+  "de": "das Symptom, -e",
+  "lemma": "Symptom",
+  "en": "symptom",
+  "ipa": "zʏmˈptoːm",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Fieber und Husten sind typische Symptome einer Grippe.",
+    "en": "Fever and cough are typical symptoms of flu."
+   },
+   {
+    "de": "Bei diesen Symptomen sollten Sie sofort zum Arzt gehen.",
+    "en": "With these symptoms you should see a doctor immediately."
+   }
+  ]
+ },
+ {
+  "id": 1806,
+  "de": "schwindlig",
+  "lemma": "schwindlig",
+  "en": "dizzy",
+  "ipa": "ˈʃvɪndlɪç",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "der Schwindel; mir ist schwindlig",
+  "examples": [
+   {
+    "de": "Mir ist schwindlig, ich muss mich kurz hinsetzen.",
+    "en": "I feel dizzy, I need to sit down for a moment."
+   },
+   {
+    "de": "Wenn ich schnell aufstehe, wird mir oft schwindlig.",
+    "en": "When I stand up quickly I often get dizzy."
+   }
+  ]
+ },
+ {
+  "id": 1807,
+  "de": "übel",
+  "lemma": "übel",
+  "en": "sick, nauseous; bad",
+  "ipa": "ˈyːbl̩",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "mir ist übel",
+  "examples": [
+   {
+    "de": "Mir ist seit dem Frühstück übel.",
+    "en": "I've felt sick since breakfast."
+   },
+   {
+    "de": "Nimm es mir nicht übel, aber ich bleibe heute zu Hause.",
+    "en": "Don't take it the wrong way, but I'm staying at home today."
+   }
+  ]
+ },
+ {
+  "id": 1808,
+  "de": "der Kreislauf, ¨-e",
+  "lemma": "Kreislauf",
+  "en": "circulation",
+  "ipa": "ˈkʁaɪ̯sˌlaʊ̯f",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "Kreislaufprobleme",
+  "examples": [
+   {
+    "de": "Bei der Hitze macht mein Kreislauf nicht mit.",
+    "en": "My circulation can't cope with this heat."
+   },
+   {
+    "de": "Sport ist gut für Herz und Kreislauf.",
+    "en": "Exercise is good for the heart and circulation."
+   }
+  ]
+ },
+ {
+  "id": 1809,
+  "de": "der Bluthochdruck",
+  "lemma": "Bluthochdruck",
+  "en": "high blood pressure",
+  "ipa": "ˈbluːtˌhoːxdʁʊk",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Mein Vater nimmt Tabletten gegen Bluthochdruck.",
+    "en": "My father takes tablets for high blood pressure."
+   },
+   {
+    "de": "Bluthochdruck merkt man oft lange Zeit nicht.",
+    "en": "You often don't notice high blood pressure for a long time."
+   }
+  ]
+ },
+ {
+  "id": 1810,
+  "de": "der Blutzucker",
+  "lemma": "Blutzucker",
+  "en": "blood sugar",
+  "ipa": "ˈbluːtˌtsʊkɐ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "den Blutzucker messen",
+  "examples": [
+   {
+    "de": "Diabetiker müssen regelmäßig ihren Blutzucker messen.",
+    "en": "Diabetics have to measure their blood sugar regularly."
+   },
+   {
+    "de": "Ihr Blutzucker ist heute etwas zu hoch.",
+    "en": "Your blood sugar is a bit too high today."
+   }
+  ]
+ },
+ {
+  "id": 1811,
+  "de": "die Blutabnahme, -n",
+  "lemma": "Blutabnahme",
+  "en": "blood test (taking blood)",
+  "ipa": "ˈbluːtʔapˌnaːmə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "Blut abnehmen",
+  "examples": [
+   {
+    "de": "Zur Blutabnahme müssen Sie nüchtern kommen.",
+    "en": "For the blood test you need to come without having eaten."
+   },
+   {
+    "de": "Die Blutabnahme dauert nur ein paar Minuten.",
+    "en": "Taking blood only takes a few minutes."
+   }
+  ]
+ },
+ {
+  "id": 1812,
+  "de": "nüchtern",
+  "lemma": "nüchtern",
+  "en": "on an empty stomach; sober",
+  "ipa": "ˈnʏçtɐn",
+  "pos": "adj",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Nehmen Sie die Tablette morgens nüchtern ein.",
+    "en": "Take the tablet in the morning on an empty stomach."
+   },
+   {
+    "de": "Er war nicht mehr nüchtern genug, um Auto zu fahren.",
+    "en": "He was no longer sober enough to drive."
+   }
+  ]
+ },
+ {
+  "id": 1813,
+  "de": "der Ultraschall",
+  "lemma": "Ultraschall",
+  "en": "ultrasound",
+  "ipa": "ˈʊltʁaˌʃal",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Beim Ultraschall konnten wir das Baby zum ersten Mal sehen.",
+    "en": "At the ultrasound we could see the baby for the first time."
+   },
+   {
+    "de": "Die Ärztin macht zur Sicherheit noch einen Ultraschall.",
+    "en": "The doctor is doing an ultrasound to be safe."
+   }
+  ]
+ },
+ {
+  "id": 1814,
+  "de": "die Narkose, -n",
+  "lemma": "Narkose",
+  "en": "anaesthetic",
+  "ipa": "naʁˈkoːzə",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "örtliche Betäubung = local anaesthetic",
+  "examples": [
+   {
+    "de": "Die Operation findet unter Vollnarkose statt.",
+    "en": "The operation takes place under general anaesthetic."
+   },
+   {
+    "de": "Nach der Narkose war ich noch stundenlang müde.",
+    "en": "After the anaesthetic I was tired for hours."
+   }
+  ]
+ },
+ {
+  "id": 1815,
+  "de": "der Eingriff, -e",
+  "lemma": "Eingriff",
+  "en": "procedure, intervention",
+  "ipa": "ˈaɪ̯nˌɡʁɪf",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "ein kleiner Eingriff",
+  "examples": [
+   {
+    "de": "Es ist nur ein kleiner Eingriff, Sie können am selben Tag nach Hause.",
+    "en": "It's only a minor procedure, you can go home the same day."
+   },
+   {
+    "de": "Der Eingriff ins Privatleben der Bürger wurde kritisiert.",
+    "en": "The intrusion into citizens' private lives was criticised."
+   }
+  ]
+ },
+ {
+  "id": 1816,
+  "de": "operieren",
+  "lemma": "operieren",
+  "en": "to operate",
+  "ipa": "opəˈʁiːʁən",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "operiert werden",
+  "examples": [
+   {
+    "de": "Mein Knie muss im Frühjahr operiert werden.",
+    "en": "My knee has to be operated on in the spring."
+   },
+   {
+    "de": "Der Chirurg hat schon tausende Patienten operiert.",
+    "en": "The surgeon has already operated on thousands of patients."
+   }
+  ]
+ },
+ {
+  "id": 1817,
+  "de": "die Unverträglichkeit, -en",
+  "lemma": "Unverträglichkeit",
+  "en": "intolerance (food)",
+  "ipa": "ˈʊnfɛɐ̯ˌtʁɛːklɪçkaɪ̯t",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "die Laktoseintoleranz",
+  "examples": [
+   {
+    "de": "Ich habe eine Unverträglichkeit gegen Laktose.",
+    "en": "I have a lactose intolerance."
+   },
+   {
+    "de": "Bei einer Unverträglichkeit sollten Sie das Medikament sofort absetzen.",
+    "en": "If you have an intolerance you should stop the medication immediately."
+   }
+  ]
+ },
+ {
+  "id": 1818,
+  "de": "das Asthma",
+  "lemma": "Asthma",
+  "en": "asthma",
+  "ipa": "ˈastma",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Mein Sohn hat Asthma und braucht immer sein Spray.",
+    "en": "My son has asthma and always needs his inhaler."
+   },
+   {
+    "de": "Bei Asthma ist Sport trotzdem oft möglich.",
+    "en": "With asthma exercise is often still possible."
+   }
+  ]
+ },
+ {
+  "id": 1819,
+  "de": "der Juckreiz",
+  "lemma": "Juckreiz",
+  "en": "itching",
+  "ipa": "ˈjʊkˌʁaɪ̯ts",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Salbe hilft gegen den Juckreiz.",
+    "en": "The ointment helps against the itching."
+   },
+   {
+    "de": "Der Juckreiz ist nachts besonders schlimm.",
+    "en": "The itching is particularly bad at night."
+   }
+  ]
+ },
+ {
+  "id": 1820,
+  "de": "entzündet",
+  "lemma": "entzündet",
+  "en": "inflamed",
+  "ipa": "ɛntˈtsʏndət",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "sich entzünden",
+  "examples": [
+   {
+    "de": "Die Wunde ist rot und entzündet.",
+    "en": "The wound is red and inflamed."
+   },
+   {
+    "de": "Meine Augen sind entzündet, ich brauche Tropfen.",
+    "en": "My eyes are inflamed, I need drops."
+   }
+  ]
+ },
+ {
+  "id": 1821,
+  "de": "die Infektion, -en",
+  "lemma": "Infektion",
+  "en": "infection",
+  "ipa": "ɪnfɛkˈtsi̯oːn",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "der Infekt",
+  "examples": [
+   {
+    "de": "Er hat eine schwere Infektion und liegt im Krankenhaus.",
+    "en": "He has a serious infection and is in hospital."
+   },
+   {
+    "de": "Waschen Sie sich oft die Hände, um Infektionen zu vermeiden.",
+    "en": "Wash your hands often to avoid infections."
+   }
+  ]
+ },
+ {
+  "id": 1822,
+  "de": "ansteckend",
+  "lemma": "ansteckend",
+  "en": "contagious",
+  "ipa": "ˈanˌʃtɛkn̩t",
+  "pos": "adj",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ist die Krankheit ansteckend, oder darf mein Kind in die Schule?",
+    "en": "Is the illness contagious, or can my child go to school?"
+   },
+   {
+    "de": "Ihr Lachen ist so ansteckend, dass alle mitlachen.",
+    "en": "Her laugh is so contagious that everyone joins in."
+   }
+  ]
+ },
+ {
+  "id": 1823,
+  "de": "sich anstecken",
+  "lemma": "anstecken",
+  "en": "to catch (an illness)",
+  "ipa": "zɪç ˈanˌʃtɛkn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "reflexiv, trennbar; sich anstecken bei",
+  "examples": [
+   {
+    "de": "Ich habe mich bei meinem Kollegen angesteckt.",
+    "en": "I caught it from my colleague."
+   },
+   {
+    "de": "Bleib zu Hause, damit sich niemand bei dir ansteckt.",
+    "en": "Stay at home so nobody catches it from you."
+   }
+  ]
+ },
+ {
+  "id": 1824,
+  "de": "das Virus, Viren",
+  "lemma": "Virus",
+  "en": "virus",
+  "ipa": "ˈviːʁʊs",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "ugs. auch: der Virus",
+  "examples": [
+   {
+    "de": "Gegen dieses Virus gibt es noch keinen Impfstoff.",
+    "en": "There's no vaccine against this virus yet."
+   },
+   {
+    "de": "Mein Computer hat sich einen Virus eingefangen.",
+    "en": "My computer has caught a virus."
+   }
+  ]
+ },
+ {
+  "id": 1825,
+  "de": "die Bakterie, -n",
+  "lemma": "Bakterie",
+  "en": "bacterium",
+  "ipa": "bakˈteːʁi̯ə",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "meist Plural",
+  "examples": [
+   {
+    "de": "Antibiotika wirken nur gegen Bakterien, nicht gegen Viren.",
+    "en": "Antibiotics only work against bacteria, not against viruses."
+   },
+   {
+    "de": "Auf dem Handy sind mehr Bakterien als auf einer Toilette.",
+    "en": "There are more bacteria on a phone than on a toilet seat."
+   }
+  ]
+ },
+ {
+  "id": 1826,
+  "de": "das Immunsystem, -e",
+  "lemma": "Immunsystem",
+  "en": "immune system",
+  "ipa": "ɪˈmuːnzʏsˌteːm",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "die Abwehrkräfte",
+  "examples": [
+   {
+    "de": "Viel Schlaf und gesundes Essen stärken das Immunsystem.",
+    "en": "Plenty of sleep and healthy food strengthen the immune system."
+   },
+   {
+    "de": "Ihr Immunsystem ist nach der Chemotherapie geschwächt.",
+    "en": "Her immune system is weakened after chemotherapy."
+   }
+  ]
+ },
+ {
+  "id": 1827,
+  "de": "chronisch",
+  "lemma": "chronisch",
+  "en": "chronic",
+  "ipa": "ˈkʁoːnɪʃ",
+  "pos": "adj",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "Gegenteil: akut",
+  "examples": [
+   {
+    "de": "Sie leidet an einer chronischen Krankheit.",
+    "en": "She suffers from a chronic illness."
+   },
+   {
+    "de": "Chronischer Stress macht auf Dauer krank.",
+    "en": "Chronic stress makes you ill in the long run."
+   }
+  ]
+ },
+ {
+  "id": 1828,
+  "de": "akut",
+  "lemma": "akut",
+  "en": "acute",
+  "ipa": "aˈkuːt",
+  "pos": "adj",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Bei akuten Schmerzen kommen Sie bitte sofort in die Praxis.",
+    "en": "With acute pain please come to the practice immediately."
+   },
+   {
+    "de": "Der Mangel an Lehrern ist akut.",
+    "en": "The shortage of teachers is acute."
+   }
+  ]
+ },
+ {
+  "id": 1829,
+  "de": "die Migräne",
+  "lemma": "Migräne",
+  "en": "migraine",
+  "ipa": "miˈɡʁɛːnə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Bei Migräne muss ich mich in ein dunkles Zimmer legen.",
+    "en": "With a migraine I have to lie down in a dark room."
+   },
+   {
+    "de": "Sie hat jeden Monat zwei, drei Tage Migräne.",
+    "en": "She has two or three days of migraine every month."
+   }
+  ]
+ },
+ {
+  "id": 1830,
+  "de": "die Verstopfung",
+  "lemma": "Verstopfung",
+  "en": "constipation",
+  "ipa": "fɛɐ̯ˈʃtɔpfʊŋ",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Das Medikament kann zu Verstopfung führen.",
+    "en": "The medicine can cause constipation."
+   },
+   {
+    "de": "Gegen Verstopfung hilft viel Wasser und Bewegung.",
+    "en": "Lots of water and exercise help against constipation."
+   }
+  ]
+ },
+ {
+  "id": 1831,
+  "de": "das Sodbrennen",
+  "lemma": "Sodbrennen",
+  "en": "heartburn",
+  "ipa": "ˈzoːtˌbʁɛnən",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Nach scharfem Essen habe ich oft Sodbrennen.",
+    "en": "After spicy food I often get heartburn."
+   },
+   {
+    "de": "Gegen Sodbrennen gibt es Tabletten in der Apotheke.",
+    "en": "There are tablets for heartburn at the pharmacy."
+   }
+  ]
+ },
+ {
+  "id": 1832,
+  "de": "das Rheuma",
+  "lemma": "Rheuma",
+  "en": "rheumatism",
+  "ipa": "ˈʁɔɪ̯ma",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Meine Oma hat Rheuma und kann schlecht laufen.",
+    "en": "My grandma has rheumatism and can't walk well."
+   },
+   {
+    "de": "Bei feuchtem Wetter tut ihr Rheuma mehr weh.",
+    "en": "Her rheumatism hurts more in damp weather."
+   }
+  ]
+ },
+ {
+  "id": 1833,
+  "de": "der Bandscheibenvorfall, ¨-e",
+  "lemma": "Bandscheibenvorfall",
+  "en": "slipped disc",
+  "ipa": "ˈbantʃaɪ̯bn̩ˌfoːɐ̯fal",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "die Bandscheibe",
+  "examples": [
+   {
+    "de": "Wegen eines Bandscheibenvorfalls war er zwei Monate krankgeschrieben.",
+    "en": "He was on sick leave for two months because of a slipped disc."
+   },
+   {
+    "de": "Nicht jeder Bandscheibenvorfall muss operiert werden.",
+    "en": "Not every slipped disc has to be operated on."
+   }
+  ]
+ },
+ {
+  "id": 1834,
+  "de": "die Schwangerschaft, -en",
+  "lemma": "Schwangerschaft",
+  "en": "pregnancy",
+  "ipa": "ˈʃvaŋɐʃaft",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "schwanger",
+  "examples": [
+   {
+    "de": "Während der Schwangerschaft sollte man keinen Alkohol trinken.",
+    "en": "You shouldn't drink alcohol during pregnancy."
+   },
+   {
+    "de": "Die zweite Schwangerschaft verlief zum Glück ohne Probleme.",
+    "en": "Fortunately the second pregnancy went without any problems."
+   }
+  ]
+ },
+ {
+  "id": 1835,
+  "de": "die Hebamme, -n",
+  "lemma": "Hebamme",
+  "en": "midwife",
+  "ipa": "ˈheːpˌʔamə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Hebamme kommt nach der Geburt jeden Tag zu uns nach Hause.",
+    "en": "The midwife visits us at home every day after the birth."
+   },
+   {
+    "de": "Es ist schwer, in der Stadt eine Hebamme zu finden.",
+    "en": "It's hard to find a midwife in the city."
+   }
+  ]
+ },
+ {
+  "id": 1836,
+  "de": "der Frauenarzt, ¨-e",
+  "lemma": "Frauenarzt",
+  "en": "gynaecologist",
+  "ipa": "ˈfʁaʊ̯ənˌʔaːɐ̯tst",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "die Frauenärztin; der Gynäkologe",
+  "examples": [
+   {
+    "de": "Ich habe nächste Woche einen Termin beim Frauenarzt.",
+    "en": "I've got an appointment with the gynaecologist next week."
+   },
+   {
+    "de": "Die Frauenärztin hat die Schwangerschaft bestätigt.",
+    "en": "The gynaecologist confirmed the pregnancy."
+   }
+  ]
+ },
+ {
+  "id": 1837,
+  "de": "der Kinderarzt, ¨-e",
+  "lemma": "Kinderarzt",
+  "en": "paediatrician",
+  "ipa": "ˈkɪndɐˌʔaːɐ̯tst",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "die U-Untersuchungen",
+  "examples": [
+   {
+    "de": "Mit dem Fieber gehen wir morgen früh zum Kinderarzt.",
+    "en": "We're going to the paediatrician with the fever tomorrow morning."
+   },
+   {
+    "de": "Der Kinderarzt nimmt leider keine neuen Patienten auf.",
+    "en": "Unfortunately the paediatrician isn't accepting new patients."
+   }
+  ]
+ },
+ {
+  "id": 1838,
+  "de": "der Augenarzt, ¨-e",
+  "lemma": "Augenarzt",
+  "en": "eye doctor, ophthalmologist",
+  "ipa": "ˈaʊ̯ɡn̩ˌʔaːɐ̯tst",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Beim Augenarzt muss man oft monatelang auf einen Termin warten.",
+    "en": "You often have to wait months for an appointment with the eye doctor."
+   },
+   {
+    "de": "Der Augenarzt hat mir eine neue Brille verschrieben.",
+    "en": "The eye doctor prescribed me new glasses."
+   }
+  ]
+ },
+ {
+  "id": 1839,
+  "de": "der Hautarzt, ¨-e",
+  "lemma": "Hautarzt",
+  "en": "dermatologist",
+  "ipa": "ˈhaʊ̯tˌʔaːɐ̯tst",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "der Dermatologe",
+  "examples": [
+   {
+    "de": "Mit dem Ausschlag solltest du zum Hautarzt gehen.",
+    "en": "You should see a dermatologist about the rash."
+   },
+   {
+    "de": "Der Hautarzt hat meine Muttermale untersucht.",
+    "en": "The dermatologist examined my moles."
+   }
+  ]
+ },
+ {
+  "id": 1840,
+  "de": "der Orthopäde, -n",
+  "lemma": "Orthopäde",
+  "en": "orthopaedist",
+  "ipa": "ɔʁtoˈpɛːdə",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "n-Deklination",
+  "examples": [
+   {
+    "de": "Der Orthopäde hat mir Einlagen für die Schuhe verschrieben.",
+    "en": "The orthopaedist prescribed me insoles for my shoes."
+   },
+   {
+    "de": "Mit den Knieschmerzen gehe ich zum Orthopäden.",
+    "en": "I'm going to the orthopaedist with my knee pain."
+   }
+  ]
+ },
+ {
+  "id": 1841,
+  "de": "der Psychotherapeut, -en",
+  "lemma": "Psychotherapeut",
+  "en": "psychotherapist",
+  "ipa": "psyçoteʁaˈpɔɪ̯t",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "n-Deklination; die Psychotherapie",
+  "examples": [
+   {
+    "de": "Auf einen Platz beim Psychotherapeuten wartet man oft Monate.",
+    "en": "You often wait months for a place with a psychotherapist."
+   },
+   {
+    "de": "Die Psychotherapeutin hilft mir, besser mit Stress umzugehen.",
+    "en": "The psychotherapist is helping me deal better with stress."
+   }
+  ]
+ },
+ {
+  "id": 1842,
+  "de": "der Physiotherapeut, -en",
+  "lemma": "Physiotherapeut",
+  "en": "physiotherapist",
+  "ipa": "fyzi̯oteʁaˈpɔɪ̯t",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "n-Deklination; ugs.: Physio",
+  "examples": [
+   {
+    "de": "Der Physiotherapeut zeigt mir Übungen für den Rücken.",
+    "en": "The physiotherapist shows me exercises for my back."
+   },
+   {
+    "de": "Meine Physiotherapeutin hat eine eigene Praxis.",
+    "en": "My physiotherapist has her own practice."
+   }
+  ]
+ },
+ {
+  "id": 1843,
+  "de": "die Pflegekraft, ¨-e",
+  "lemma": "Pflegekraft",
+  "en": "carer, nurse",
+  "ipa": "ˈpfleːɡəˌkʁaft",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "die Pflegefachkraft",
+  "examples": [
+   {
+    "de": "In deutschen Krankenhäusern und Heimen fehlen zehntausende Pflegekräfte.",
+    "en": "German hospitals and care homes are short of tens of thousands of care workers."
+   },
+   {
+    "de": "Eine Pflegekraft kommt jeden Morgen zu meiner Mutter.",
+    "en": "A carer comes to my mother every morning."
+   }
+  ]
+ },
+ {
+  "id": 1844,
+  "de": "pflegebedürftig",
+  "lemma": "pflegebedürftig",
+  "en": "in need of care",
+  "ipa": "ˈpfleːɡəbəˌdʏʁftɪç",
+  "pos": "adj",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "der Pflegegrad",
+  "examples": [
+   {
+    "de": "Seit dem Schlaganfall ist mein Vater pflegebedürftig.",
+    "en": "Since the stroke my father has needed care."
+   },
+   {
+    "de": "Immer mehr ältere Menschen sind pflegebedürftig.",
+    "en": "More and more older people need care."
+   }
+  ]
+ },
+ {
+  "id": 1845,
+  "de": "der Pflegegrad, -e",
+  "lemma": "Pflegegrad",
+  "en": "care level (assessment)",
+  "ipa": "ˈpfleːɡəˌɡʁaːt",
+  "pos": "noun",
+  "level": "C1",
+  "topic": "health_medical",
+  "notes": "Pflegegrad 1–5",
+  "examples": [
+   {
+    "de": "Meine Mutter hat Pflegegrad drei bekommen.",
+    "en": "My mother has been assessed at care level three."
+   },
+   {
+    "de": "Den Pflegegrad beantragt man bei der Pflegekasse.",
+    "en": "You apply for a care level at the long-term care insurance fund."
+   }
+  ]
+ },
+ {
+  "id": 1846,
+  "de": "stationär",
+  "lemma": "stationär",
+  "en": "inpatient",
+  "ipa": "ʃtatsi̯oˈnɛːɐ̯",
+  "pos": "adj",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "Gegenteil: ambulant",
+  "examples": [
+   {
+    "de": "Sie müssen für zwei Nächte stationär aufgenommen werden.",
+    "en": "You'll have to be admitted as an inpatient for two nights."
+   },
+   {
+    "de": "Die Behandlung ist stationär nicht nötig.",
+    "en": "Inpatient treatment is not necessary in this case."
+   }
+  ]
+ },
+ {
+  "id": 1847,
+  "de": "ambulant",
+  "lemma": "ambulant",
+  "en": "outpatient",
+  "ipa": "ambuˈlant",
+  "pos": "adj",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "ambulanter Pflegedienst",
+  "examples": [
+   {
+    "de": "Die kleine Operation wird ambulant gemacht.",
+    "en": "The minor operation is done as an outpatient procedure."
+   },
+   {
+    "de": "Ein ambulanter Pflegedienst kommt zweimal am Tag.",
+    "en": "A home care service comes twice a day."
+   }
+  ]
+ },
+ {
+  "id": 1848,
+  "de": "die Reha, -s",
+  "lemma": "Reha",
+  "en": "rehab",
+  "ipa": "ˈʁeːha",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "die Rehabilitation",
+  "examples": [
+   {
+    "de": "Nach dem Herzinfarkt war er drei Wochen in der Reha.",
+    "en": "After the heart attack he spent three weeks in rehab."
+   },
+   {
+    "de": "Den Antrag auf Reha stellt man bei der Rentenversicherung.",
+    "en": "You apply for rehab through the pension insurance."
+   }
+  ]
+ },
+ {
+  "id": 1849,
+  "de": "die Patientenverfügung, -en",
+  "lemma": "Patientenverfügung",
+  "en": "living will",
+  "ipa": "paˈtsi̯ɛntn̩fɛɐ̯ˌfyːɡʊŋ",
+  "pos": "noun",
+  "level": "C1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "In der Patientenverfügung steht, welche Behandlungen sie ablehnt.",
+    "en": "Her living will states which treatments she refuses."
+   },
+   {
+    "de": "Jeder Erwachsene sollte über eine Patientenverfügung nachdenken.",
+    "en": "Every adult should think about a living will."
+   }
+  ]
+ },
+ {
+  "id": 1850,
+  "de": "die Organspende, -n",
+  "lemma": "Organspende",
+  "en": "organ donation",
+  "ipa": "ɔʁˈɡaːnˌʃpɛndə",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "der Organspendeausweis",
+  "examples": [
+   {
+    "de": "Ich habe einen Ausweis für die Organspende in meinem Portemonnaie.",
+    "en": "I have an organ donor card in my wallet."
+   },
+   {
+    "de": "Über Organspende wird in Deutschland viel diskutiert.",
+    "en": "Organ donation is much debated in Germany."
+   }
+  ]
+ },
+ {
+  "id": 1851,
+  "de": "die Blutspende, -n",
+  "lemma": "Blutspende",
+  "en": "blood donation",
+  "ipa": "ˈbluːtˌʃpɛndə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "Blut spenden",
+  "examples": [
+   {
+    "de": "Ich gehe zweimal im Jahr zur Blutspende.",
+    "en": "I go to give blood twice a year."
+   },
+   {
+    "de": "Im Sommer werden Blutspenden besonders dringend gebraucht.",
+    "en": "Blood donations are especially urgently needed in summer."
+   }
+  ]
+ },
+ {
+  "id": 1852,
+  "de": "die Krankenversicherung, -en",
+  "lemma": "Krankenversicherung",
+  "en": "health insurance",
+  "ipa": "ˈkʁaŋkn̩fɛɐ̯ˌzɪçəʁʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "gesetzlich / privat versichert",
+  "examples": [
+   {
+    "de": "In Deutschland ist eine Krankenversicherung Pflicht.",
+    "en": "In Germany health insurance is compulsory."
+   },
+   {
+    "de": "Sind Sie gesetzlich oder privat krankenversichert?",
+    "en": "Do you have statutory or private health insurance?"
+   }
+  ]
+ },
+ {
+  "id": 1853,
+  "de": "das Arzneimittel, -",
+  "lemma": "Arzneimittel",
+  "en": "medicine, drug",
+  "ipa": "ˈaʁtsnaɪ̯ˌmɪtl̩",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "formell für Medikament",
+  "examples": [
+   {
+    "de": "Arzneimittel dürfen nur in Apotheken verkauft werden.",
+    "en": "Medicinal products may only be sold in pharmacies."
+   },
+   {
+    "de": "Bewahren Sie Arzneimittel kühl und trocken auf.",
+    "en": "Store medicines in a cool, dry place."
+   }
+  ]
+ },
+ {
+  "id": 1854,
+  "de": "das Übergewicht",
+  "lemma": "Übergewicht",
+  "en": "excess weight, obesity",
+  "ipa": "ˈyːbɐɡəˌvɪçt",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "Gegenteil: Untergewicht",
+  "examples": [
+   {
+    "de": "Übergewicht erhöht das Risiko für Diabetes.",
+    "en": "Being overweight increases the risk of diabetes."
+   },
+   {
+    "de": "Fast jedes fünfte Kind hat Übergewicht.",
+    "en": "Almost one in five children is overweight."
+   }
+  ]
+ },
+ {
+  "id": 1855,
+  "de": "die Vorsorgeuntersuchung, -en",
+  "lemma": "Vorsorgeuntersuchung",
+  "en": "check-up, screening",
+  "ipa": "ˈfoːɐ̯zɔʁɡəʔʊntɐˌzuːxʊŋ",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "health_medical",
+  "notes": "die Vorsorge",
+  "examples": [
+   {
+    "de": "Ab 35 zahlt die Kasse alle drei Jahre eine Vorsorgeuntersuchung.",
+    "en": "From age 35 the health insurer pays for a check-up every three years."
+   },
+   {
+    "de": "Bei der Vorsorgeuntersuchung wurde zum Glück nichts gefunden.",
+    "en": "Fortunately nothing was found at the screening."
+   }
+  ]
+ },
+ {
+  "id": 1856,
+  "de": "der Impfpass, ¨-e",
+  "lemma": "Impfpass",
+  "en": "vaccination record",
+  "ipa": "ˈɪmpfˌpas",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Bringen Sie bitte Ihren Impfpass zum Termin mit.",
+    "en": "Please bring your vaccination record to the appointment."
+   },
+   {
+    "de": "Im Impfpass steht, dass die Tetanusimpfung fällig ist.",
+    "en": "The vaccination record says the tetanus jab is due."
+   }
+  ]
+ },
+ {
+  "id": 1857,
+  "de": "die Krankschreibung, -en",
+  "lemma": "Krankschreibung",
+  "en": "sick note",
+  "ipa": "ˈkʁaŋkˌʃʁaɪ̯bʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "health_medical",
+  "notes": "die AU (Arbeitsunfähigkeitsbescheinigung)",
+  "examples": [
+   {
+    "de": "Die Krankschreibung wird heute elektronisch an die Krankenkasse geschickt.",
+    "en": "Nowadays the sick note is sent electronically to the health insurer."
+   },
+   {
+    "de": "Ab dem dritten Tag brauchen Sie eine Krankschreibung.",
+    "en": "From the third day you need a sick note."
+   }
+  ]
+ },
+ {
+  "id": 1858,
+  "de": "der Bescheid, -e",
+  "lemma": "Bescheid",
+  "en": "official notice, decision",
+  "ipa": "bəˈʃaɪ̯t",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "Bescheid sagen/geben = to let know",
+  "examples": [
+   {
+    "de": "Den Bescheid über das Wohngeld bekommen Sie per Post.",
+    "en": "You'll receive the housing benefit decision by post."
+   },
+   {
+    "de": "Sag mir bitte Bescheid, wenn du zu Hause bist.",
+    "en": "Please let me know when you're home."
+   }
+  ]
+ },
+ {
+  "id": 1859,
+  "de": "der Widerspruch, ¨-e",
+  "lemma": "Widerspruch",
+  "en": "objection, appeal; contradiction",
+  "ipa": "ˈviːdɐˌʃpʁʊx",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "Widerspruch einlegen",
+  "examples": [
+   {
+    "de": "Gegen den Bescheid können Sie innerhalb eines Monats Widerspruch einlegen.",
+    "en": "You can lodge an objection to the decision within one month."
+   },
+   {
+    "de": "In seiner Aussage gibt es mehrere Widersprüche.",
+    "en": "There are several contradictions in his statement."
+   }
+  ]
+ },
+ {
+  "id": 1860,
+  "de": "der Nachweis, -e",
+  "lemma": "Nachweis",
+  "en": "proof, evidence",
+  "ipa": "ˈnaːxˌvaɪ̯s",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "nachweisen",
+  "examples": [
+   {
+    "de": "Als Nachweis brauchen wir eine Kopie Ihres Mietvertrags.",
+    "en": "As proof we need a copy of your tenancy agreement."
+   },
+   {
+    "de": "Für die Ermäßigung ist ein Nachweis über das Einkommen nötig.",
+    "en": "Proof of income is needed for the reduction."
+   }
+  ]
+ },
+ {
+  "id": 1861,
+  "de": "nachweisen",
+  "lemma": "nachweisen",
+  "en": "to prove",
+  "ipa": "ˈnaːxˌvaɪ̯zn̩",
+  "pos": "verb",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "trennbar, unregelmäßig",
+  "examples": [
+   {
+    "de": "Sie müssen nachweisen, dass Sie genug Geld verdienen.",
+    "en": "You have to prove that you earn enough money."
+   },
+   {
+    "de": "Man konnte ihm den Betrug nicht nachweisen.",
+    "en": "They couldn't prove the fraud against him."
+   }
+  ]
+ },
+ {
+  "id": 1862,
+  "de": "die Meldebescheinigung, -en",
+  "lemma": "Meldebescheinigung",
+  "en": "certificate of registration",
+  "ipa": "ˈmɛldəbəˌʃaɪ̯nɪɡʊŋ",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Nach der Anmeldung bekommen Sie sofort eine Meldebescheinigung.",
+    "en": "After registering you immediately receive a certificate of registration."
+   },
+   {
+    "de": "Die Bank wollte meine Meldebescheinigung sehen.",
+    "en": "The bank wanted to see my certificate of registration."
+   }
+  ]
+ },
+ {
+  "id": 1863,
+  "de": "der Wohnsitz, -e",
+  "lemma": "Wohnsitz",
+  "en": "place of residence",
+  "ipa": "ˈvoːnˌzɪts",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "der Hauptwohnsitz",
+  "examples": [
+   {
+    "de": "Ihr Hauptwohnsitz muss in dieser Stadt sein.",
+    "en": "Your main residence must be in this city."
+   },
+   {
+    "de": "Bitte geben Sie Ihren aktuellen Wohnsitz an.",
+    "en": "Please state your current place of residence."
+   }
+  ]
+ },
+ {
+  "id": 1864,
+  "de": "ummelden",
+  "lemma": "ummelden",
+  "en": "to re-register (new address)",
+  "ipa": "ˈʊmˌmɛldn̩",
+  "pos": "verb",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "trennbar; sich ummelden",
+  "examples": [
+   {
+    "de": "Nach dem Umzug müssen Sie sich innerhalb von zwei Wochen ummelden.",
+    "en": "After moving you must re-register within two weeks."
+   },
+   {
+    "de": "Ich muss auch das Auto auf die neue Adresse ummelden.",
+    "en": "I also have to register the car at the new address."
+   }
+  ]
+ },
+ {
+  "id": 1865,
+  "de": "abmelden",
+  "lemma": "abmelden",
+  "en": "to deregister, to cancel",
+  "ipa": "ˈapˌmɛldn̩",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "bureaucracy",
+  "notes": "trennbar; sich abmelden",
+  "examples": [
+   {
+    "de": "Vor der Ausreise sollten Sie sich beim Bürgeramt abmelden.",
+    "en": "Before leaving the country you should deregister at the citizens' office."
+   },
+   {
+    "de": "Ich habe mein Kind vom Schwimmkurs abgemeldet.",
+    "en": "I've taken my child off the swimming course."
+   }
+  ]
+ },
+ {
+  "id": 1866,
+  "de": "der Aufenthaltstitel, -",
+  "lemma": "Aufenthaltstitel",
+  "en": "residence title",
+  "ipa": "ˈaʊ̯fʔɛnthaltsˌtiːtl̩",
+  "pos": "noun",
+  "level": "C1",
+  "topic": "bureaucracy",
+  "notes": "Oberbegriff für Visa, Aufenthaltserlaubnis usw.",
+  "examples": [
+   {
+    "de": "Ihr Aufenthaltstitel erlaubt Ihnen auch zu arbeiten.",
+    "en": "Your residence title also permits you to work."
+   },
+   {
+    "de": "Der elektronische Aufenthaltstitel ist eine Karte im Scheckkartenformat.",
+    "en": "The electronic residence title is a card the size of a bank card."
+   }
+  ]
+ },
+ {
+  "id": 1867,
+  "de": "die Niederlassungserlaubnis, -se",
+  "lemma": "Niederlassungserlaubnis",
+  "en": "permanent residence permit",
+  "ipa": "ˈniːdɐlasʊŋsʔɛɐ̯ˌlaʊ̯pnɪs",
+  "pos": "noun",
+  "level": "C1",
+  "topic": "bureaucracy",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Nach fünf Jahren kann man eine Niederlassungserlaubnis beantragen.",
+    "en": "After five years you can apply for a permanent residence permit."
+   },
+   {
+    "de": "Mit der Niederlassungserlaubnis muss ich nicht mehr verlängern.",
+    "en": "With the permanent residence permit I don't have to renew any more."
+   }
+  ]
+ },
+ {
+  "id": 1868,
+  "de": "die Arbeitserlaubnis, -se",
+  "lemma": "Arbeitserlaubnis",
+  "en": "work permit",
+  "ipa": "ˈaʁbaɪ̯tsʔɛɐ̯ˌlaʊ̯pnɪs",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ohne Arbeitserlaubnis darf er in Deutschland nicht arbeiten.",
+    "en": "Without a work permit he isn't allowed to work in Germany."
+   },
+   {
+    "de": "Die Arbeitserlaubnis ist an diesen Arbeitgeber gebunden.",
+    "en": "The work permit is tied to this employer."
+   }
+  ]
+ },
+ {
+  "id": 1869,
+  "de": "der Sachbearbeiter, -",
+  "lemma": "Sachbearbeiter",
+  "en": "caseworker, clerk",
+  "ipa": "ˈzaxbəˌʔaʁbaɪ̯tɐ",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Meine Sachbearbeiterin beim Jobcenter ist sehr freundlich.",
+    "en": "My caseworker at the job centre is very friendly."
+   },
+   {
+    "de": "Der zuständige Sachbearbeiter ist heute nicht im Haus.",
+    "en": "The responsible clerk is not in the office today."
+   }
+  ]
+ },
+ {
+  "id": 1870,
+  "de": "bearbeiten",
+  "lemma": "bearbeiten",
+  "en": "to process, to edit",
+  "ipa": "bəˈʔaʁbaɪ̯tn̩",
+  "pos": "verb",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "untrennbar; die Bearbeitung",
+  "examples": [
+   {
+    "de": "Ihr Antrag wird gerade bearbeitet.",
+    "en": "Your application is currently being processed."
+   },
+   {
+    "de": "Die Bearbeitung dauert in der Regel sechs bis acht Wochen.",
+    "en": "Processing usually takes six to eight weeks."
+   }
+  ]
+ },
+ {
+  "id": 1871,
+  "de": "die Vollmacht, -en",
+  "lemma": "Vollmacht",
+  "en": "power of attorney, authorisation",
+  "ipa": "ˈfɔlˌmaxt",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "bevollmächtigen",
+  "examples": [
+   {
+    "de": "Mit dieser Vollmacht kann mein Sohn die Sachen für mich abholen.",
+    "en": "With this authorisation my son can collect the items for me."
+   },
+   {
+    "de": "Für meine Mutter habe ich eine Vollmacht bei der Bank.",
+    "en": "I have power of attorney for my mother at the bank."
+   }
+  ]
+ },
+ {
+  "id": 1872,
+  "de": "einreichen",
+  "lemma": "einreichen",
+  "en": "to submit",
+  "ipa": "ˈaɪ̯nˌʁaɪ̯çn̩",
+  "pos": "verb",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "trennbar",
+  "examples": [
+   {
+    "de": "Bitte reichen Sie die fehlenden Unterlagen bis zum 15. ein.",
+    "en": "Please submit the missing documents by the 15th."
+   },
+   {
+    "de": "Ich habe die Rechnung bei der Krankenkasse eingereicht.",
+    "en": "I submitted the bill to my health insurer."
+   }
+  ]
+ },
+ {
+  "id": 1873,
+  "de": "vorlegen",
+  "lemma": "vorlegen",
+  "en": "to present, to produce",
+  "ipa": "ˈfoːɐ̯ˌleːɡn̩",
+  "pos": "verb",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "trennbar",
+  "examples": [
+   {
+    "de": "Bitte legen Sie Ihren Ausweis im Original vor.",
+    "en": "Please present your original ID."
+   },
+   {
+    "de": "Der Chef hat uns einen neuen Plan vorgelegt.",
+    "en": "The boss presented us with a new plan."
+   }
+  ]
+ },
+ {
+  "id": 1874,
+  "de": "der Rundfunkbeitrag",
+  "lemma": "Rundfunkbeitrag",
+  "en": "broadcasting licence fee",
+  "ipa": "ˈʁʊntfʊŋkˌbaɪ̯tʁaːk",
+  "pos": "noun",
+  "level": "C1",
+  "topic": "bureaucracy",
+  "notes": "ugs.: die GEZ",
+  "examples": [
+   {
+    "de": "Den Rundfunkbeitrag muss jeder Haushalt zahlen.",
+    "en": "Every household has to pay the broadcasting fee."
+   },
+   {
+    "de": "Studenten mit BAföG können sich vom Rundfunkbeitrag befreien lassen.",
+    "en": "Students on BAföG can be exempted from the broadcasting fee."
+   }
+  ]
+ },
+ {
+  "id": 1875,
+  "de": "die Steuererklärung, -en",
+  "lemma": "Steuererklärung",
+  "en": "tax return",
+  "ipa": "ˈʃtɔɪ̯ɐʔɛɐ̯ˌklɛːʁʊŋ",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Mit der Steuererklärung bekomme ich oft Geld zurück.",
+    "en": "With my tax return I often get money back."
+   },
+   {
+    "de": "Die Steuererklärung mache ich jedes Jahr online.",
+    "en": "I do my tax return online every year."
+   }
+  ]
+ },
+ {
+  "id": 1876,
+  "de": "die Steuer-ID, -s",
+  "lemma": "Steuer-ID",
+  "en": "tax identification number",
+  "ipa": "ˈʃtɔɪ̯ɐʔaɪ̯ˌdiː",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "die Steueridentifikationsnummer",
+  "examples": [
+   {
+    "de": "Für den neuen Job braucht der Arbeitgeber Ihre Steuer-ID.",
+    "en": "Your new employer needs your tax ID."
+   },
+   {
+    "de": "Die Steuer-ID wird nach der Anmeldung automatisch per Post geschickt.",
+    "en": "The tax ID is sent automatically by post after you register."
+   }
+  ]
+ },
+ {
+  "id": 1877,
+  "de": "die Haftpflichtversicherung, -en",
+  "lemma": "Haftpflichtversicherung",
+  "en": "liability insurance",
+  "ipa": "ˈhaftpflɪçtfɛɐ̯ˌzɪçəʁʊŋ",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Eine private Haftpflichtversicherung ist in Deutschland sehr wichtig.",
+    "en": "Private liability insurance is very important in Germany."
+   },
+   {
+    "de": "Die Haftpflichtversicherung zahlt den Schaden an der Brille deines Freundes.",
+    "en": "The liability insurance pays for the damage to your friend's glasses."
+   }
+  ]
+ },
+ {
+  "id": 1878,
+  "de": "die Hausratversicherung, -en",
+  "lemma": "Hausratversicherung",
+  "en": "home contents insurance",
+  "ipa": "ˈhaʊ̯sʁaːtfɛɐ̯ˌzɪçəʁʊŋ",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Nach dem Einbruch hat die Hausratversicherung den Laptop ersetzt.",
+    "en": "After the burglary the contents insurance replaced the laptop."
+   },
+   {
+    "de": "Brauche ich als Mieter eine Hausratversicherung?",
+    "en": "Do I need contents insurance as a tenant?"
+   }
+  ]
+ },
+ {
+  "id": 1879,
+  "de": "die Laufzeit, -en",
+  "lemma": "Laufzeit",
+  "en": "term, duration (contract)",
+  "ipa": "ˈlaʊ̯fˌtsaɪ̯t",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "shopping_money",
+  "notes": "die Vertragslaufzeit",
+  "examples": [
+   {
+    "de": "Der Handyvertrag hat eine Laufzeit von 24 Monaten.",
+    "en": "The mobile contract has a term of 24 months."
+   },
+   {
+    "de": "Nach Ende der Laufzeit kann man monatlich kündigen.",
+    "en": "After the end of the term you can cancel monthly."
+   }
+  ]
+ },
+ {
+  "id": 1880,
+  "de": "der Rechtsanwalt, ¨-e",
+  "lemma": "Rechtsanwalt",
+  "en": "lawyer, solicitor",
+  "ipa": "ˈʁɛçtsˌʔanvalt",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "bureaucracy",
+  "notes": "die Rechtsanwältin; ugs.: der Anwalt",
+  "examples": [
+   {
+    "de": "Wegen der Kündigung habe ich mir einen Rechtsanwalt genommen.",
+    "en": "Because of the dismissal I hired a lawyer."
+   },
+   {
+    "de": "Mein Rechtsanwalt rät mir, den Vertrag nicht zu unterschreiben.",
+    "en": "My lawyer advises me not to sign the contract."
+   }
+  ]
+ },
+ {
+  "id": 1881,
+  "de": "die Klage, -n",
+  "lemma": "Klage",
+  "en": "lawsuit, complaint",
+  "ipa": "ˈklaːɡə",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "klagen; Klage erheben",
+  "examples": [
+   {
+    "de": "Der Mieter hat Klage gegen den Vermieter erhoben.",
+    "en": "The tenant has filed a lawsuit against the landlord."
+   },
+   {
+    "de": "Die Klage wurde vom Gericht abgewiesen.",
+    "en": "The lawsuit was dismissed by the court."
+   }
+  ]
+ },
+ {
+  "id": 1882,
+  "de": "klagen",
+  "lemma": "klagen",
+  "en": "to sue; to complain",
+  "ipa": "ˈklaːɡn̩",
+  "pos": "verb",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "klagen über = complain about",
+  "examples": [
+   {
+    "de": "Wenn er nicht zahlt, werden wir klagen.",
+    "en": "If he doesn't pay we'll sue."
+   },
+   {
+    "de": "Viele Patienten klagen über lange Wartezeiten.",
+    "en": "Many patients complain about long waiting times."
+   }
+  ]
+ },
+ {
+  "id": 1883,
+  "de": "das Urteil, -e",
+  "lemma": "Urteil",
+  "en": "verdict, judgement",
+  "ipa": "ˈʊʁtaɪ̯l",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "urteilen; das Vorurteil",
+  "examples": [
+   {
+    "de": "Das Urteil wird nächste Woche verkündet.",
+    "en": "The verdict will be announced next week."
+   },
+   {
+    "de": "Man sollte sich erst ein Urteil bilden, wenn man alle Fakten kennt.",
+    "en": "You should only form a judgement once you know all the facts."
+   }
+  ]
+ },
+ {
+  "id": 1884,
+  "de": "der Zeuge, -n",
+  "lemma": "Zeuge",
+  "en": "witness",
+  "ipa": "ˈtsɔɪ̯ɡə",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "n-Deklination; die Zeugin",
+  "examples": [
+   {
+    "de": "Gibt es Zeugen für den Unfall?",
+    "en": "Are there any witnesses to the accident?"
+   },
+   {
+    "de": "Die Zeugin hat den Täter genau beschrieben.",
+    "en": "The witness described the offender precisely."
+   }
+  ]
+ },
+ {
+  "id": 1885,
+  "de": "der Diebstahl, ¨-e",
+  "lemma": "Diebstahl",
+  "en": "theft",
+  "ipa": "ˈdiːpˌʃtaːl",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "bureaucracy",
+  "notes": "der Dieb",
+  "examples": [
+   {
+    "de": "Den Diebstahl meines Fahrrads habe ich bei der Polizei gemeldet.",
+    "en": "I reported the theft of my bike to the police."
+   },
+   {
+    "de": "Die Versicherung zahlt bei Diebstahl nur den Zeitwert.",
+    "en": "In case of theft the insurance only pays the current value."
+   }
+  ]
+ },
+ {
+  "id": 1886,
+  "de": "stehlen",
+  "lemma": "stehlen",
+  "en": "to steal",
+  "ipa": "ˈʃteːlən",
+  "pos": "verb",
+  "level": "B1",
+  "topic": "bureaucracy",
+  "notes": "unregelmäßig: stiehlt, stahl, hat gestohlen",
+  "examples": [
+   {
+    "de": "Mir wurde in der U-Bahn das Handy gestohlen.",
+    "en": "My phone was stolen on the underground."
+   },
+   {
+    "de": "Er hat Geld aus der Kasse gestohlen.",
+    "en": "He stole money from the till."
+   }
+  ]
+ },
+ {
+  "id": 1887,
+  "de": "der Einbruch, ¨-e",
+  "lemma": "Einbruch",
+  "en": "burglary, break-in",
+  "ipa": "ˈaɪ̯nˌbʁʊx",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "bureaucracy",
+  "notes": "einbrechen",
+  "examples": [
+   {
+    "de": "Während unseres Urlaubs gab es einen Einbruch in unsere Wohnung.",
+    "en": "There was a break-in at our flat while we were on holiday."
+   },
+   {
+    "de": "Bei dem Einbruch wurde Schmuck gestohlen.",
+    "en": "Jewellery was stolen in the burglary."
+   }
+  ]
+ },
+ {
+  "id": 1888,
+  "de": "der Betrug",
+  "lemma": "Betrug",
+  "en": "fraud, scam",
+  "ipa": "bəˈtʁuːk",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "betrügen; der Betrüger",
+  "examples": [
+   {
+    "de": "Vorsicht vor Betrug am Telefon!",
+    "en": "Beware of telephone scams, please!"
+   },
+   {
+    "de": "Er wurde wegen Betrugs zu zwei Jahren verurteilt.",
+    "en": "He was sentenced to two years for fraud."
+   }
+  ]
+ },
+ {
+  "id": 1889,
+  "de": "betrügen",
+  "lemma": "betrügen",
+  "en": "to cheat, to defraud",
+  "ipa": "bəˈtʁyːɡn̩",
+  "pos": "verb",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "untrennbar, unregelmäßig",
+  "examples": [
+   {
+    "de": "Er hat seine Frau jahrelang betrogen.",
+    "en": "He cheated on his wife for years."
+   },
+   {
+    "de": "Ältere Menschen werden am Telefon oft betrogen.",
+    "en": "Older people are often defrauded over the phone."
+   }
+  ]
+ },
+ {
+  "id": 1890,
+  "de": "das Verbrechen, -",
+  "lemma": "Verbrechen",
+  "en": "crime",
+  "ipa": "fɛɐ̯ˈbʁɛçn̩",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "der Verbrecher",
+  "examples": [
+   {
+    "de": "Die Polizei konnte das Verbrechen schnell aufklären.",
+    "en": "The police were able to solve the crime quickly."
+   },
+   {
+    "de": "In dieser Gegend gibt es kaum Verbrechen.",
+    "en": "There's hardly any crime in this area."
+   }
+  ]
+ },
+ {
+  "id": 1891,
+  "de": "der Täter, -",
+  "lemma": "Täter",
+  "en": "perpetrator, offender",
+  "ipa": "ˈtɛːtɐ",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Der Täter ist noch auf der Flucht.",
+    "en": "The perpetrator is still on the run."
+   },
+   {
+    "de": "Die Polizei sucht Zeugen, die den Täter gesehen haben.",
+    "en": "The police are looking for witnesses who saw the offender."
+   }
+  ]
+ },
+ {
+  "id": 1892,
+  "de": "das Opfer, -",
+  "lemma": "Opfer",
+  "en": "victim; sacrifice",
+  "ipa": "ˈɔpfɐ",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Opfer des Unfalls wurden ins Krankenhaus gebracht.",
+    "en": "The victims of the accident were taken to hospital."
+   },
+   {
+    "de": "Für ihre Kinder hat sie viele Opfer gebracht.",
+    "en": "She made many sacrifices for her children."
+   }
+  ]
+ },
+ {
+  "id": 1893,
+  "de": "der Verdacht",
+  "lemma": "Verdacht",
+  "en": "suspicion",
+  "ipa": "fɛɐ̯ˈdaxt",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "verdächtig; unter Verdacht stehen",
+  "examples": [
+   {
+    "de": "Der Nachbar steht unter Verdacht, das Auto beschädigt zu haben.",
+    "en": "The neighbour is suspected of having damaged the car."
+   },
+   {
+    "de": "Die Ärztin hat den Verdacht auf eine Lungenentzündung.",
+    "en": "The doctor suspects pneumonia."
+   }
+  ]
+ },
+ {
+  "id": 1894,
+  "de": "schuldig",
+  "lemma": "schuldig",
+  "en": "guilty",
+  "ipa": "ˈʃʊldɪç",
+  "pos": "adj",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "die Schuld; Gegenteil: unschuldig",
+  "examples": [
+   {
+    "de": "Das Gericht hat den Mann für schuldig erklärt.",
+    "en": "The court found the man guilty."
+   },
+   {
+    "de": "Was bin ich Ihnen schuldig?",
+    "en": "What do I owe you for that?"
+   }
+  ]
+ },
+ {
+  "id": 1895,
+  "de": "die Schuld",
+  "lemma": "Schuld",
+  "en": "guilt, fault",
+  "ipa": "ʃʊlt",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "social_feelings",
+  "notes": "die Schulden = debts",
+  "examples": [
+   {
+    "de": "Es ist nicht deine Schuld, dass der Zug Verspätung hatte.",
+    "en": "It's not your fault that the train was late."
+   },
+   {
+    "de": "Er gibt immer anderen die Schuld.",
+    "en": "He always blames other people."
+   }
+  ]
+ },
+ {
+  "id": 1896,
+  "de": "die Genehmigung, -en",
+  "lemma": "Genehmigung",
+  "en": "permit, approval",
+  "ipa": "ɡəˈneːmɪɡʊŋ",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Für den Umbau brauchen Sie eine Genehmigung der Stadt.",
+    "en": "You need a permit from the city for the conversion."
+   },
+   {
+    "de": "Die Genehmigung für das Straßenfest liegt noch nicht vor.",
+    "en": "We don't have approval for the street party yet."
+   }
+  ]
+ },
+ {
+  "id": 1897,
+  "de": "bewilligen",
+  "lemma": "bewilligen",
+  "en": "to approve, to grant",
+  "ipa": "bəˈvɪlɪɡn̩",
+  "pos": "verb",
+  "level": "C1",
+  "topic": "bureaucracy",
+  "notes": "untrennbar",
+  "examples": [
+   {
+    "de": "Die Krankenkasse hat die Kur endlich bewilligt.",
+    "en": "The health insurer has finally approved the health cure."
+   },
+   {
+    "de": "Der Antrag auf Elternzeit wurde ohne Probleme bewilligt.",
+    "en": "The application for parental leave was granted without any problems."
+   }
+  ]
+ },
+ {
+  "id": 1898,
+  "de": "das Aktenzeichen, -",
+  "lemma": "Aktenzeichen",
+  "en": "file reference number",
+  "ipa": "ˈaktn̩ˌtsaɪ̯çn̩",
+  "pos": "noun",
+  "level": "C1",
+  "topic": "bureaucracy",
+  "notes": "Abk.: Az.",
+  "examples": [
+   {
+    "de": "Bitte geben Sie bei allen Schreiben das Aktenzeichen an.",
+    "en": "Please quote the file reference in all correspondence."
+   },
+   {
+    "de": "Ich finde das Aktenzeichen oben rechts auf dem Brief.",
+    "en": "I can find the reference number at the top right of the letter."
+   }
+  ]
+ },
+ {
+  "id": 1899,
+  "de": "die Akte, -n",
+  "lemma": "Akte",
+  "en": "file, record",
+  "ipa": "ˈaktə",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "bureaucracy",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ihre Akte liegt beim Sachbearbeiter.",
+    "en": "Your file is with the caseworker."
+   },
+   {
+    "de": "In der Akte fehlen noch zwei Dokumente.",
+    "en": "Two documents are still missing from the file."
+   }
+  ]
+ },
+ {
+  "id": 1900,
+  "de": "das Original, -e",
+  "lemma": "Original",
+  "en": "original",
+  "ipa": "oʁiɡiˈnaːl",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "bureaucracy",
+  "notes": "im Original",
+  "examples": [
+   {
+    "de": "Bitte bringen Sie alle Dokumente im Original und als Kopie mit.",
+    "en": "Please bring all documents in the original and as a copy."
+   },
+   {
+    "de": "Den Film habe ich im Original mit Untertiteln gesehen.",
+    "en": "I watched the film in the original language with subtitles."
+   }
+  ]
+ },
+ {
+  "id": 1901,
+  "de": "die Übersetzung, -en",
+  "lemma": "Übersetzung",
+  "en": "translation",
+  "ipa": "yːbɐˈzɛtsʊŋ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "education",
+  "notes": "übersetzen",
+  "examples": [
+   {
+    "de": "Die Geburtsurkunde braucht eine beglaubigte Übersetzung.",
+    "en": "The birth certificate needs a certified translation."
+   },
+   {
+    "de": "Die deutsche Übersetzung des Buches ist sehr gut.",
+    "en": "The German translation of the book is very good."
+   }
+  ]
+ },
+ {
+  "id": 1902,
+  "de": "die Mahnung, -en",
+  "lemma": "Mahnung",
+  "en": "reminder (payment), dunning letter",
+  "ipa": "ˈmaːnʊŋ",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "shopping_money",
+  "notes": "mahnen; die Mahngebühr",
+  "examples": [
+   {
+    "de": "Ich habe eine Mahnung bekommen, weil ich die Rechnung vergessen habe.",
+    "en": "I got a reminder because I forgot the bill."
+   },
+   {
+    "de": "Nach der zweiten Mahnung kommen Mahngebühren dazu.",
+    "en": "After the second reminder late fees are added."
+   }
+  ]
+ },
+ {
+  "id": 1903,
+  "de": "die Rückerstattung, -en",
+  "lemma": "Rückerstattung",
+  "en": "refund",
+  "ipa": "ˈʁʏkʔɛɐ̯ˌʃtatʊŋ",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "shopping_money",
+  "notes": "zurückerstatten",
+  "examples": [
+   {
+    "de": "Die Rückerstattung dauert bis zu 14 Tage.",
+    "en": "The refund takes up to 14 days."
+   },
+   {
+    "de": "Ich warte immer noch auf die Rückerstattung für den ausgefallenen Flug.",
+    "en": "I'm still waiting for the refund for the cancelled flight."
+   }
+  ]
+ },
+ {
+  "id": 1904,
+  "de": "die Rate, -n",
+  "lemma": "Rate",
+  "en": "instalment",
+  "ipa": "ˈʁaːtə",
+  "pos": "noun",
+  "level": "B2",
+  "topic": "shopping_money",
+  "notes": "in Raten zahlen; die Ratenzahlung",
+  "examples": [
+   {
+    "de": "Den Fernseher habe ich in zwölf Raten bezahlt.",
+    "en": "I paid for the TV in twelve instalments."
+   },
+   {
+    "de": "Können wir die Summe in monatlichen Raten zahlen?",
+    "en": "Can we pay the sum in monthly instalments?"
+   }
+  ]
+ }
+]
