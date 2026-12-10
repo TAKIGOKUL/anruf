@@ -1,0 +1,5252 @@
+[
+ {
+  "id": 251,
+  "de": "woher",
+  "lemma": "woher",
+  "en": "where from",
+  "ipa": "voˈheːɐ̯",
+  "pos": "adv",
+  "level": "A1",
+  "topic": "function_words",
+  "notes": "Fragewort",
+  "examples": [
+   {
+    "de": "Woher kommst du? Dein Akzent klingt interessant.",
+    "en": "Where are you from? Your accent sounds interesting."
+   },
+   {
+    "de": "Woher weißt du das? Hat dir jemand davon erzählt?",
+    "en": "How do you know that? Did someone tell you?"
+   }
+  ]
+ },
+ {
+  "id": 252,
+  "de": "wohin",
+  "lemma": "wohin",
+  "en": "where to",
+  "ipa": "voˈhɪn",
+  "pos": "adv",
+  "level": "A1",
+  "topic": "function_words",
+  "notes": "Fragewort",
+  "examples": [
+   {
+    "de": "Wohin fährt dieser Bus, zum Zentrum oder zum Bahnhof?",
+    "en": "Where does this bus go, to the centre or the station?"
+   },
+   {
+    "de": "Wohin fahrt ihr in den Urlaub?",
+    "en": "Where are you going on holiday?"
+   }
+  ]
+ },
+ {
+  "id": 253,
+  "de": "wie viel",
+  "lemma": "wie viel",
+  "en": "how much",
+  "ipa": "viː ˈfiːl",
+  "pos": "adv",
+  "level": "A1",
+  "topic": "shopping_money",
+  "notes": "wie viele + Plural",
+  "examples": [
+   {
+    "de": "Wie viel kostet das Ticket für einen Tag?",
+    "en": "How much is the ticket for one day?"
+   },
+   {
+    "de": "Wie viele Tabletten soll ich nehmen?",
+    "en": "How many tablets should I take?"
+   }
+  ]
+ },
+ {
+  "id": 254,
+  "de": "eins",
+  "lemma": "eins",
+  "en": "one",
+  "ipa": "aɪ̯ns",
+  "pos": "num",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "Zahl; beim Zählen: eins; vor Nomen: ein/eine",
+  "examples": [
+   {
+    "de": "Es ist ein Uhr, also eins.",
+    "en": "It's one o'clock."
+   },
+   {
+    "de": "Wir haben das Hotelzimmer Nummer eins im Erdgeschoss.",
+    "en": "We have hotel room number one on the ground floor."
+   }
+  ]
+ },
+ {
+  "id": 255,
+  "de": "zwei",
+  "lemma": "zwei",
+  "en": "two",
+  "ipa": "tsvaɪ̯",
+  "pos": "num",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "am Telefon oft \"zwo\"",
+  "examples": [
+   {
+    "de": "Zwei Kaffee und zwei Stück Kuchen, bitte.",
+    "en": "Two coffees and two pieces of cake, please."
+   },
+   {
+    "de": "Ich habe zwei Kinder im Alter von drei und fünf.",
+    "en": "I have two children aged three and five."
+   }
+  ]
+ },
+ {
+  "id": 256,
+  "de": "drei",
+  "lemma": "drei",
+  "en": "three",
+  "ipa": "dʁaɪ̯",
+  "pos": "num",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Wir wohnen im dritten Stock, also drei Treppen hoch.",
+    "en": "We live on the third floor, three flights up."
+   },
+   {
+    "de": "Nehmen Sie die Tabletten drei Mal am Tag.",
+    "en": "Take the tablets three times a day."
+   }
+  ]
+ },
+ {
+  "id": 257,
+  "de": "vier",
+  "lemma": "vier",
+  "en": "four",
+  "ipa": "fiːɐ̯",
+  "pos": "num",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Einen Tisch für vier Personen, bitte.",
+    "en": "A table for four, please."
+   },
+   {
+    "de": "Der Intensivkurs dauert vier Wochen und ist jeden Vormittag.",
+    "en": "The intensive course lasts four weeks and is every morning."
+   }
+  ]
+ },
+ {
+  "id": 258,
+  "de": "fünf",
+  "lemma": "fünf",
+  "en": "five",
+  "ipa": "fʏnf",
+  "pos": "num",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Der Bus kommt in fünf Minuten.",
+    "en": "The bus comes in five minutes."
+   },
+   {
+    "de": "Ich arbeite fünf Tage die Woche.",
+    "en": "I work five days a week."
+   }
+  ]
+ },
+ {
+  "id": 259,
+  "de": "sechs",
+  "lemma": "sechs",
+  "en": "six",
+  "ipa": "zɛks",
+  "pos": "num",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Der Laden an der Ecke schließt schon um sechs.",
+    "en": "The shop on the corner already closes at six."
+   },
+   {
+    "de": "Wir sind sechs Personen, haben Sie einen großen Tisch?",
+    "en": "There are six of us, do you have a big table?"
+   }
+  ]
+ },
+ {
+  "id": 260,
+  "de": "sieben",
+  "lemma": "sieben",
+  "en": "seven",
+  "ipa": "ˈziːbn̩",
+  "pos": "num",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Mein Sohn ist sieben Jahre alt.",
+    "en": "My son is seven years old."
+   },
+   {
+    "de": "Mein Wecker klingelt jeden Morgen um sieben.",
+    "en": "My alarm goes off every morning at seven."
+   }
+  ]
+ },
+ {
+  "id": 261,
+  "de": "acht",
+  "lemma": "acht",
+  "en": "eight",
+  "ipa": "axt",
+  "pos": "num",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich schlafe normalerweise acht Stunden pro Nacht.",
+    "en": "I normally sleep eight hours a night."
+   },
+   {
+    "de": "Der Unterricht beginnt morgen schon um acht.",
+    "en": "Class starts at eight tomorrow."
+   }
+  ]
+ },
+ {
+  "id": 262,
+  "de": "neun",
+  "lemma": "neun",
+  "en": "nine",
+  "ipa": "nɔɪ̯n",
+  "pos": "num",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Praxis öffnet um neun Uhr.",
+    "en": "The surgery opens at nine."
+   },
+   {
+    "de": "Das kostet zusammen neun Euro fünfzig.",
+    "en": "That comes to nine euros fifty together."
+   }
+  ]
+ },
+ {
+  "id": 263,
+  "de": "zehn",
+  "lemma": "zehn",
+  "en": "ten",
+  "ipa": "tseːn",
+  "pos": "num",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich bin in zehn Minuten da.",
+    "en": "I'll be there in ten minutes."
+   },
+   {
+    "de": "Wir kennen uns seit zehn Jahren.",
+    "en": "We've known each other for ten years."
+   }
+  ]
+ },
+ {
+  "id": 264,
+  "de": "hundert",
+  "lemma": "hundert",
+  "en": "hundred",
+  "ipa": "ˈhʊndɐt",
+  "pos": "num",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Jacke hat über hundert Euro gekostet.",
+    "en": "The jacket cost over a hundred euros."
+   },
+   {
+    "de": "Auf der Autobahn fahre ich meistens hundertzwanzig.",
+    "en": "On the motorway I usually drive at 120."
+   }
+  ]
+ },
+ {
+  "id": 265,
+  "de": "tausend",
+  "lemma": "tausend",
+  "en": "thousand",
+  "ipa": "ˈtaʊ̯zn̩t",
+  "pos": "num",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Das gebrauchte Auto kostet fünftausend Euro.",
+    "en": "The used car costs five thousand euros."
+   },
+   {
+    "de": "Tausend Dank für deine Hilfe beim Umzug!",
+    "en": "A thousand thanks for your help with the move!"
+   }
+  ]
+ },
+ {
+  "id": 266,
+  "de": "erste",
+  "lemma": "erste",
+  "en": "first",
+  "ipa": "ˈeːɐ̯stə",
+  "pos": "adj",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "Ordinalzahl: der erste, zweite, dritte",
+  "examples": [
+   {
+    "de": "Das ist mein erster Tag im neuen Job.",
+    "en": "It's my first day at the new job."
+   },
+   {
+    "de": "Wir wohnen im ersten Stock direkt über der Bäckerei.",
+    "en": "We live on the first floor right above the bakery."
+   }
+  ]
+ },
+ {
+  "id": 267,
+  "de": "halb",
+  "lemma": "halb",
+  "en": "half",
+  "ipa": "halp",
+  "pos": "adj",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "halb acht = 7:30",
+  "examples": [
+   {
+    "de": "Wir treffen uns um halb acht.",
+    "en": "We'll meet at half past seven."
+   },
+   {
+    "de": "Ein halbes Kilo Tomaten und zwei Gurken, bitte.",
+    "en": "Half a kilo of tomatoes and two cucumbers, please."
+   }
+  ]
+ },
+ {
+  "id": 268,
+  "de": "der Euro, -s",
+  "lemma": "Euro",
+  "en": "euro",
+  "ipa": "ˈɔɪ̯ʁo",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "shopping_money",
+  "notes": "nach Zahlen: zehn Euro (kein Plural-s)",
+  "examples": [
+   {
+    "de": "Das macht zusammen zwölf Euro achtzig, bitte.",
+    "en": "That comes to twelve euros eighty, please."
+   },
+   {
+    "de": "Ich habe leider nur einen Fünfzig-Euro-Schein dabei.",
+    "en": "I'm afraid I've only got a fifty-euro note on me."
+   }
+  ]
+ },
+ {
+  "id": 269,
+  "de": "kosten",
+  "lemma": "kosten",
+  "en": "to cost",
+  "ipa": "ˈkɔstn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Was kostet ein Ticket nach Köln?",
+    "en": "What does a ticket to Cologne cost?"
+   },
+   {
+    "de": "Der Umzug hat uns viel Geld gekostet.",
+    "en": "The move cost us a lot of money."
+   }
+  ]
+ },
+ {
+  "id": 270,
+  "de": "öffnen",
+  "lemma": "öffnen",
+  "en": "to open",
+  "ipa": "ˈœfnən",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "daily_life",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Bank öffnet um neun Uhr.",
+    "en": "The bank opens at nine."
+   },
+   {
+    "de": "Bitte öffnen Sie den Mund und sagen Sie \"Aah\".",
+    "en": "Please open your mouth and say \"Aah\"."
+   }
+  ]
+ },
+ {
+  "id": 271,
+  "de": "schließen",
+  "lemma": "schließen",
+  "en": "to close; to conclude",
+  "ipa": "ˈʃliːsn̩",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "daily_life",
+  "notes": "unregelmäßig; Perfekt: hat geschlossen",
+  "examples": [
+   {
+    "de": "Der Supermarkt schließt um 22 Uhr.",
+    "en": "The supermarket closes at 10 pm."
+   },
+   {
+    "de": "Bitte schließen Sie die Tür hinter sich.",
+    "en": "Please close the door behind you."
+   }
+  ]
+ },
+ {
+  "id": 272,
+  "de": "beginnen",
+  "lemma": "beginnen",
+  "en": "to begin, to start",
+  "ipa": "bəˈɡɪnən",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "unregelmäßig; Perfekt: hat begonnen",
+  "examples": [
+   {
+    "de": "Der neue Deutschkurs beginnt nächste Woche am Montag.",
+    "en": "The new German course starts next week on Monday."
+   },
+   {
+    "de": "Wann beginnt deine Schicht im Krankenhaus morgen?",
+    "en": "When does your shift at the hospital start tomorrow?"
+   }
+  ]
+ },
+ {
+  "id": 273,
+  "de": "aufstehen",
+  "lemma": "aufstehen",
+  "en": "to get up",
+  "ipa": "ˈaʊ̯fˌʃteːən",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "daily_life",
+  "notes": "trennbar; Perfekt: ist aufgestanden",
+  "examples": [
+   {
+    "de": "Ich stehe jeden Morgen um sechs auf.",
+    "en": "I get up at six every morning."
+   },
+   {
+    "de": "Am Sonntag bin ich erst um zehn aufgestanden.",
+    "en": "On Sunday I didn't get up until ten."
+   }
+  ]
+ },
+ {
+  "id": 274,
+  "de": "einkaufen",
+  "lemma": "einkaufen",
+  "en": "to shop",
+  "ipa": "ˈaɪ̯nˌkaʊ̯fn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "shopping_money",
+  "notes": "trennbar; Perfekt: hat eingekauft",
+  "examples": [
+   {
+    "de": "Ich gehe nach der Arbeit einkaufen.",
+    "en": "I'm going shopping after work."
+   },
+   {
+    "de": "Hast du schon eingekauft oder soll ich noch gehen?",
+    "en": "Have you done the shopping, or shall I go?"
+   }
+  ]
+ },
+ {
+  "id": 275,
+  "de": "holen",
+  "lemma": "holen",
+  "en": "to fetch, to get",
+  "ipa": "ˈhoːlən",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "daily_life",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich hole schnell die Post aus dem Briefkasten.",
+    "en": "I'll quickly get the post from the letterbox."
+   },
+   {
+    "de": "Soll ich dir etwas zu trinken holen?",
+    "en": "Shall I get you something to drink?"
+   }
+  ]
+ },
+ {
+  "id": 276,
+  "de": "fühlen",
+  "lemma": "fühlen",
+  "en": "to feel",
+  "ipa": "ˈfyːlən",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "health_medical",
+  "notes": "sich fühlen",
+  "examples": [
+   {
+    "de": "Ich fühle mich heute nicht gut.",
+    "en": "I don't feel well today."
+   },
+   {
+    "de": "Fühl mal, das Wasser ist eiskalt.",
+    "en": "Feel this, the water is ice-cold."
+   }
+  ]
+ },
+ {
+  "id": 277,
+  "de": "wehtun",
+  "lemma": "wehtun",
+  "en": "to hurt",
+  "ipa": "ˈveːˌtuːn",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "health_medical",
+  "notes": "trennbar; + Dativ; Perfekt: hat wehgetan",
+  "examples": [
+   {
+    "de": "Mir tut seit Tagen der Rücken weh.",
+    "en": "My back has been hurting for days."
+   },
+   {
+    "de": "Wo genau tut es Ihnen weh, Frau Novak?",
+    "en": "Where exactly does it hurt, Ms Novak?"
+   }
+  ]
+ },
+ {
+  "id": 278,
+  "de": "die Apotheke, -n",
+  "lemma": "Apotheke",
+  "en": "pharmacy",
+  "ipa": "apoˈteːkə",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Das Rezept können Sie in jeder Apotheke einlösen.",
+    "en": "You can fill the prescription at any pharmacy."
+   },
+   {
+    "de": "Gibt es hier eine Apotheke in der Nähe?",
+    "en": "Is there a pharmacy nearby?"
+   }
+  ]
+ },
+ {
+  "id": 279,
+  "de": "das Krankenhaus, ¨-er",
+  "lemma": "Krankenhaus",
+  "en": "hospital",
+  "ipa": "ˈkʁaŋkn̩ˌhaʊ̯s",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Mein Vater liegt seit Montag im Krankenhaus.",
+    "en": "My father has been in hospital since Monday."
+   },
+   {
+    "de": "Der Krankenwagen bringt Sie ins Krankenhaus.",
+    "en": "The ambulance will take you to hospital."
+   }
+  ]
+ },
+ {
+  "id": 280,
+  "de": "der Schlüssel, -",
+  "lemma": "Schlüssel",
+  "en": "key",
+  "ipa": "ˈʃlʏsl̩",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich habe meinen Schlüssel in der Wohnung vergessen.",
+    "en": "I've left my key in the flat."
+   },
+   {
+    "de": "Der Vermieter gibt Ihnen die Schlüssel am Montag.",
+    "en": "The landlord will give you the keys on Monday."
+   }
+  ]
+ },
+ {
+  "id": 281,
+  "de": "die Adresse, -n",
+  "lemma": "Adresse",
+  "en": "address",
+  "ipa": "aˈdʁɛsə",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "bureaucracy",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Wie ist Ihre neue Adresse, bitte mit Postleitzahl?",
+    "en": "What's your new address, with postcode please?"
+   },
+   {
+    "de": "Schicken Sie mir bitte die Adresse per SMS.",
+    "en": "Please text me the address."
+   }
+  ]
+ },
+ {
+  "id": 282,
+  "de": "die E-Mail, -s",
+  "lemma": "E-Mail",
+  "en": "email",
+  "ipa": "ˈiːmeɪ̯l",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "media_tech",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich schicke Ihnen die Unterlagen per E-Mail.",
+    "en": "I'll send you the documents by email."
+   },
+   {
+    "de": "Hast du meine E-Mail von gestern Abend bekommen?",
+    "en": "Did you get my email from last night?"
+   }
+  ]
+ },
+ {
+  "id": 283,
+  "de": "die Milch",
+  "lemma": "Milch",
+  "en": "milk",
+  "ipa": "mɪlç",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "food",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Haben Sie auch Hafermilch für den Cappuccino?",
+    "en": "Do you also have oat milk for the cappuccino?"
+   },
+   {
+    "de": "Wir brauchen noch Milch und Eier.",
+    "en": "We still need milk and eggs."
+   }
+  ]
+ },
+ {
+  "id": 284,
+  "de": "das Bier, -e",
+  "lemma": "Bier",
+  "en": "beer",
+  "ipa": "biːɐ̯",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "food",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Für mich bitte ein alkoholfreies Bier, ich muss fahren.",
+    "en": "An alcohol-free beer for me, please, I'm driving."
+   },
+   {
+    "de": "Wollen wir nach der Arbeit ein Bier trinken?",
+    "en": "Shall we have a beer after work?"
+   }
+  ]
+ },
+ {
+  "id": 285,
+  "de": "das Wetter",
+  "lemma": "Wetter",
+  "en": "weather",
+  "ipa": "ˈvɛtɐ",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "nature_weather",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Wie wird das Wetter am Wochenende?",
+    "en": "What's the weather going to be like at the weekend?"
+   },
+   {
+    "de": "Bei dem Wetter bleibe ich lieber drinnen.",
+    "en": "In this weather I'd rather stay inside."
+   }
+  ]
+ },
+ {
+  "id": 286,
+  "de": "kochen",
+  "lemma": "kochen",
+  "en": "to cook; to boil",
+  "ipa": "ˈkɔxn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "food",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Heute Abend koche ich Spaghetti für die ganze Familie.",
+    "en": "Tonight I'm cooking spaghetti for the whole family."
+   },
+   {
+    "de": "Das Wasser kocht schon, du kannst die Nudeln reintun.",
+    "en": "The water's boiling, you can put the pasta in."
+   }
+  ]
+ },
+ {
+  "id": 287,
+  "de": "putzen",
+  "lemma": "putzen",
+  "en": "to clean",
+  "ipa": "ˈpʊtsn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "housing",
+  "notes": "Zähne putzen = brush teeth",
+  "examples": [
+   {
+    "de": "Am Samstag putzen wir immer die ganze Wohnung.",
+    "en": "On Saturdays we always clean the whole flat."
+   },
+   {
+    "de": "Vergiss nicht, dir vor dem Schlafen die Zähne zu putzen.",
+    "en": "Don't forget to brush your teeth before bed."
+   }
+  ]
+ },
+ {
+  "id": 288,
+  "de": "waschen",
+  "lemma": "waschen",
+  "en": "to wash",
+  "ipa": "ˈvaʃn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "housing",
+  "notes": "unregelmäßig: wäschst, wäscht; sich waschen",
+  "examples": [
+   {
+    "de": "Ich muss heute noch Wäsche waschen.",
+    "en": "I still have to do the laundry today."
+   },
+   {
+    "de": "Wasch dir bitte vor dem Essen die Hände.",
+    "en": "Please wash your hands before eating."
+   }
+  ]
+ },
+ {
+  "id": 289,
+  "de": "duschen",
+  "lemma": "duschen",
+  "en": "to shower",
+  "ipa": "ˈduːʃn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "daily_life",
+  "notes": "auch: sich duschen",
+  "examples": [
+   {
+    "de": "Ich dusche immer morgens nach dem Aufstehen.",
+    "en": "I always shower in the morning after getting up."
+   },
+   {
+    "de": "Nach dem Sport gehe ich erst mal duschen.",
+    "en": "After sport I'll take a shower first."
+   }
+  ]
+ },
+ {
+  "id": 290,
+  "de": "anfangen",
+  "lemma": "anfangen",
+  "en": "to begin, to start",
+  "ipa": "ˈanˌfaŋən",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "trennbar, unregelmäßig: fängt an; Perfekt: hat angefangen",
+  "examples": [
+   {
+    "de": "Wann fängt dein neuer Job an?",
+    "en": "When does your new job start?"
+   },
+   {
+    "de": "Ich habe letzte Woche mit einem Deutschkurs angefangen.",
+    "en": "I started a German course last week."
+   }
+  ]
+ },
+ {
+  "id": 291,
+  "de": "aufhören",
+  "lemma": "aufhören",
+  "en": "to stop",
+  "ipa": "ˈaʊ̯fˌhøːʁən",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "daily_life",
+  "notes": "trennbar; aufhören mit + Dat",
+  "examples": [
+   {
+    "de": "Ich möchte endlich mit dem Rauchen aufhören.",
+    "en": "I'd finally like to stop smoking."
+   },
+   {
+    "de": "Hör auf, mich ständig zu unterbrechen!",
+    "en": "Stop interrupting me all the time!"
+   }
+  ]
+ },
+ {
+  "id": 292,
+  "de": "ankommen",
+  "lemma": "ankommen",
+  "en": "to arrive",
+  "ipa": "ˈanˌkɔmən",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "travel_transport",
+  "notes": "trennbar; Perfekt: ist angekommen; es kommt darauf an = it depends",
+  "examples": [
+   {
+    "de": "Wann kommt der Zug in Frankfurt an?",
+    "en": "When does the train arrive in Frankfurt?"
+   },
+   {
+    "de": "Schreib mir bitte, wenn du gut angekommen bist.",
+    "en": "Please text me when you've arrived safely."
+   }
+  ]
+ },
+ {
+  "id": 293,
+  "de": "abfahren",
+  "lemma": "abfahren",
+  "en": "to depart",
+  "ipa": "ˈapˌfaːʁən",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "travel_transport",
+  "notes": "trennbar; Perfekt: ist abgefahren",
+  "examples": [
+   {
+    "de": "Der Zug fährt um 8:15 Uhr von Gleis drei ab.",
+    "en": "The train departs at 8:15 from platform three."
+   },
+   {
+    "de": "Der Bus ist mir direkt vor der Nase abgefahren.",
+    "en": "The bus left right in front of my nose."
+   }
+  ]
+ },
+ {
+  "id": 294,
+  "de": "umsteigen",
+  "lemma": "umsteigen",
+  "en": "to change (trains etc.)",
+  "ipa": "ˈʊmˌʃtaɪ̯ɡn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "travel_transport",
+  "notes": "trennbar; Perfekt: ist umgestiegen",
+  "examples": [
+   {
+    "de": "Sie müssen in Hannover in den ICE umsteigen.",
+    "en": "You have to change to the ICE in Hanover."
+   },
+   {
+    "de": "Muss ich auf dem Weg zum Flughafen umsteigen?",
+    "en": "Do I have to change on the way to the airport?"
+   }
+  ]
+ },
+ {
+  "id": 295,
+  "de": "einsteigen",
+  "lemma": "einsteigen",
+  "en": "to get on, to board",
+  "ipa": "ˈaɪ̯nˌʃtaɪ̯ɡn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "travel_transport",
+  "notes": "trennbar; Perfekt: ist eingestiegen",
+  "examples": [
+   {
+    "de": "\"Bitte einsteigen und Türen schließen!\", sagt die Durchsage.",
+    "en": "\"Please board and close the doors!\" says the announcement."
+   },
+   {
+    "de": "Ich bin in den falschen Bus eingestiegen.",
+    "en": "I got on the wrong bus."
+   }
+  ]
+ },
+ {
+  "id": 296,
+  "de": "aussteigen",
+  "lemma": "aussteigen",
+  "en": "to get off",
+  "ipa": "ˈaʊ̯sˌʃtaɪ̯ɡn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "travel_transport",
+  "notes": "trennbar; Perfekt: ist ausgestiegen",
+  "examples": [
+   {
+    "de": "An welcher Haltestelle muss ich aussteigen?",
+    "en": "At which stop do I have to get off?"
+   },
+   {
+    "de": "Wir steigen an der nächsten Station aus.",
+    "en": "We're getting off at the next station."
+   }
+  ]
+ },
+ {
+  "id": 297,
+  "de": "mitkommen",
+  "lemma": "mitkommen",
+  "en": "to come along",
+  "ipa": "ˈmɪtˌkɔmən",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "social_feelings",
+  "notes": "trennbar; Perfekt: ist mitgekommen",
+  "examples": [
+   {
+    "de": "Willst du heute Abend mit ins Kino kommen?",
+    "en": "Do you want to come to the cinema with us tonight?"
+   },
+   {
+    "de": "Leider kann ich nicht mitkommen, ich muss arbeiten.",
+    "en": "Sadly I can't come along, I have to work."
+   }
+  ]
+ },
+ {
+  "id": 298,
+  "de": "mitbringen",
+  "lemma": "mitbringen",
+  "en": "to bring along",
+  "ipa": "ˈmɪtˌbʁɪŋən",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "social_feelings",
+  "notes": "trennbar, unregelmäßig; Perfekt: hat mitgebracht",
+  "examples": [
+   {
+    "de": "Soll ich zur Party etwas zu essen mitbringen?",
+    "en": "Shall I bring something to eat to the party?"
+   },
+   {
+    "de": "Bitte bringen Sie Ihre Versichertenkarte zum Termin mit.",
+    "en": "Please bring your insurance card to the appointment."
+   }
+  ]
+ },
+ {
+  "id": 299,
+  "de": "abholen",
+  "lemma": "abholen",
+  "en": "to pick up, to collect",
+  "ipa": "ˈapˌhoːlən",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "daily_life",
+  "notes": "trennbar; Perfekt: hat abgeholt",
+  "examples": [
+   {
+    "de": "Kannst du die Kinder heute von der Kita abholen?",
+    "en": "Can you pick the kids up from nursery today?"
+   },
+   {
+    "de": "Ihr Paket können Sie ab morgen in der Filiale abholen.",
+    "en": "You can collect your parcel at the branch from tomorrow."
+   }
+  ]
+ },
+ {
+  "id": 300,
+  "de": "besuchen",
+  "lemma": "besuchen",
+  "en": "to visit",
+  "ipa": "bəˈzuːxn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "social_feelings",
+  "notes": "Perfekt: hat besucht",
+  "examples": [
+   {
+    "de": "Am Sonntag besuchen wir meine Oma im Pflegeheim.",
+    "en": "On Sunday we're visiting my grandma in the care home."
+   },
+   {
+    "de": "Ich besuche zurzeit einen Integrationskurs an der Volkshochschule.",
+    "en": "I'm currently attending an integration course at the adult education centre."
+   }
+  ]
+ },
+ {
+  "id": 301,
+  "de": "treffen",
+  "lemma": "treffen",
+  "en": "to meet",
+  "ipa": "ˈtʁɛfn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "social_feelings",
+  "notes": "unregelmäßig: triffst, trifft; Perfekt: hat getroffen; sich treffen",
+  "examples": [
+   {
+    "de": "Wollen wir uns nach der Arbeit im Café treffen?",
+    "en": "Shall we meet in the café after work?"
+   },
+   {
+    "de": "Ich habe gestern zufällig deinen Bruder getroffen.",
+    "en": "I bumped into your brother yesterday."
+   }
+  ]
+ },
+ {
+  "id": 302,
+  "de": "reisen",
+  "lemma": "reisen",
+  "en": "to travel",
+  "ipa": "ˈʁaɪ̯zn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "travel_transport",
+  "notes": "Perfekt: ist gereist",
+  "examples": [
+   {
+    "de": "Wir reisen gern mit dem Zug durch Europa.",
+    "en": "We like travelling around Europe by train."
+   },
+   {
+    "de": "Nach der Rente möchten meine Eltern viel reisen.",
+    "en": "After retiring my parents want to travel a lot."
+   }
+  ]
+ },
+ {
+  "id": 303,
+  "de": "fliegen",
+  "lemma": "fliegen",
+  "en": "to fly",
+  "ipa": "ˈfliːɡn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "travel_transport",
+  "notes": "unregelmäßig; Perfekt: ist geflogen",
+  "examples": [
+   {
+    "de": "Wir fliegen im Sommer nach Mallorca.",
+    "en": "We're flying to Mallorca in the summer."
+   },
+   {
+    "de": "Bist du schon mal mit dieser Airline geflogen?",
+    "en": "Have you ever flown with this airline?"
+   }
+  ]
+ },
+ {
+  "id": 304,
+  "de": "laufen",
+  "lemma": "laufen",
+  "en": "to run; to walk; to be on",
+  "ipa": "ˈlaʊ̯fn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "daily_life",
+  "notes": "unregelmäßig: läufst, läuft; Perfekt: ist gelaufen",
+  "examples": [
+   {
+    "de": "Bis zur Haltestelle laufen wir nur fünf Minuten.",
+    "en": "It's only a five-minute walk to the stop."
+   },
+   {
+    "de": "Was läuft heute Abend im Fernsehen?",
+    "en": "What's on TV tonight?"
+   }
+  ]
+ },
+ {
+  "id": 305,
+  "de": "schwimmen",
+  "lemma": "schwimmen",
+  "en": "to swim",
+  "ipa": "ˈʃvɪmən",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "daily_life",
+  "notes": "unregelmäßig; Perfekt: ist/hat geschwommen",
+  "examples": [
+   {
+    "de": "Im Sommer gehen wir oft im See schwimmen.",
+    "en": "In summer we often go swimming in the lake."
+   },
+   {
+    "de": "Meine Tochter lernt gerade im Hallenbad schwimmen.",
+    "en": "My daughter is learning to swim at the indoor pool."
+   }
+  ]
+ },
+ {
+  "id": 306,
+  "de": "tanzen",
+  "lemma": "tanzen",
+  "en": "to dance",
+  "ipa": "ˈtantsn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "social_feelings",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Auf der Hochzeit haben wir die ganze Nacht getanzt.",
+    "en": "At the wedding we danced all night."
+   },
+   {
+    "de": "Tanzt du gern oder stehst du lieber an der Bar?",
+    "en": "Do you like dancing or do you prefer standing at the bar?"
+   }
+  ]
+ },
+ {
+  "id": 307,
+  "de": "singen",
+  "lemma": "singen",
+  "en": "to sing",
+  "ipa": "ˈzɪŋən",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "social_feelings",
+  "notes": "unregelmäßig; Perfekt: hat gesungen",
+  "examples": [
+   {
+    "de": "Meine Tochter singt seit einem Jahr im Schulchor.",
+    "en": "My daughter has been singing in the school choir for a year."
+   },
+   {
+    "de": "Wir haben ihm \"Happy Birthday\" gesungen.",
+    "en": "We sang \"Happy Birthday\" to him."
+   }
+  ]
+ },
+ {
+  "id": 308,
+  "de": "lachen",
+  "lemma": "lachen",
+  "en": "to laugh",
+  "ipa": "ˈlaxn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "social_feelings",
+  "notes": "lachen über + Akk",
+  "examples": [
+   {
+    "de": "Wir haben den ganzen Abend viel gelacht.",
+    "en": "We laughed a lot all evening."
+   },
+   {
+    "de": "Warum lachst du? Habe ich etwas Falsches gesagt?",
+    "en": "Why are you laughing? Did I say something wrong?"
+   }
+  ]
+ },
+ {
+  "id": 309,
+  "de": "weinen",
+  "lemma": "weinen",
+  "en": "to cry",
+  "ipa": "ˈvaɪ̯nən",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "social_feelings",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Das Baby weint, vielleicht hat es Hunger.",
+    "en": "The baby's crying, maybe it's hungry."
+   },
+   {
+    "de": "Bei dem Film musste ich am Ende weinen.",
+    "en": "I had to cry at the end of the film."
+   }
+  ]
+ },
+ {
+  "id": 310,
+  "de": "lieben",
+  "lemma": "lieben",
+  "en": "to love",
+  "ipa": "ˈliːbn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "social_feelings",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich liebe dich, auch wenn wir manchmal streiten.",
+    "en": "I love you, even if we argue sometimes."
+   },
+   {
+    "de": "Meine Kinder lieben es, im Garten zu spielen.",
+    "en": "My children love playing in the garden."
+   }
+  ]
+ },
+ {
+  "id": 311,
+  "de": "hoffen",
+  "lemma": "hoffen",
+  "en": "to hope",
+  "ipa": "ˈhɔfn̩",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "opinion_argument",
+  "notes": "hoffen auf + Akk",
+  "examples": [
+   {
+    "de": "Ich hoffe, dass es dir bald besser geht.",
+    "en": "I hope you feel better soon."
+   },
+   {
+    "de": "Wir hoffen auf gutes Wetter am Wochenende.",
+    "en": "We're hoping for good weather at the weekend."
+   }
+  ]
+ },
+ {
+  "id": 312,
+  "de": "wünschen",
+  "lemma": "wünschen",
+  "en": "to wish",
+  "ipa": "ˈvʏnʃn̩",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "social_feelings",
+  "notes": "sich etwas wünschen",
+  "examples": [
+   {
+    "de": "Ich wünsche Ihnen ein schönes Wochenende!",
+    "en": "I wish you a nice weekend!"
+   },
+   {
+    "de": "Was wünschst du dir zum Geburtstag?",
+    "en": "What would you like for your birthday?"
+   }
+  ]
+ },
+ {
+  "id": 313,
+  "de": "erzählen",
+  "lemma": "erzählen",
+  "en": "to tell (a story)",
+  "ipa": "ɛɐ̯ˈtsɛːlən",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "social_feelings",
+  "notes": "erzählen von + Dat",
+  "examples": [
+   {
+    "de": "Erzähl mal, wie war dein erster Arbeitstag?",
+    "en": "Tell me, how was your first day at work?"
+   },
+   {
+    "de": "Sie hat mir von ihrem Urlaub in Griechenland erzählt.",
+    "en": "She told me about her holiday in Greece."
+   }
+  ]
+ },
+ {
+  "id": 314,
+  "de": "erklären",
+  "lemma": "erklären",
+  "en": "to explain",
+  "ipa": "ɛɐ̯ˈklɛːʁən",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Können Sie mir das bitte noch einmal erklären?",
+    "en": "Could you explain that to me again, please?"
+   },
+   {
+    "de": "Der Arzt hat mir die Nebenwirkungen genau erklärt.",
+    "en": "The doctor explained the side effects to me in detail."
+   }
+  ]
+ },
+ {
+  "id": 315,
+  "de": "antworten",
+  "lemma": "antworten",
+  "en": "to answer, to reply",
+  "ipa": "ˈantvɔʁtn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "daily_life",
+  "notes": "+ Dativ; antworten auf + Akk",
+  "examples": [
+   {
+    "de": "Er hat noch nicht auf meine Nachricht geantwortet.",
+    "en": "He hasn't replied to my message yet."
+   },
+   {
+    "de": "Bitte antworten Sie bis Freitag auf diese E-Mail.",
+    "en": "Please reply to this email by Friday."
+   }
+  ]
+ },
+ {
+  "id": 316,
+  "de": "die Antwort, -en",
+  "lemma": "Antwort",
+  "en": "answer, reply",
+  "ipa": "ˈantvɔʁt",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "daily_life",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich warte noch auf eine Antwort vom Vermieter.",
+    "en": "I'm still waiting for an answer from the landlord."
+   },
+   {
+    "de": "Vielen Dank für Ihre schnelle Antwort.",
+    "en": "Thank you for your quick reply."
+   }
+  ]
+ },
+ {
+  "id": 317,
+  "de": "bekommen",
+  "lemma": "bekommen",
+  "en": "to get, to receive",
+  "ipa": "bəˈkɔmən",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "daily_life",
+  "notes": "unregelmäßig; Perfekt: hat bekommen; ≠ become!",
+  "examples": [
+   {
+    "de": "Hast du meine Nachricht von heute Morgen bekommen?",
+    "en": "Did you get my message from this morning?"
+   },
+   {
+    "de": "Was bekommen Sie? – Ich hätte gern ein Brötchen.",
+    "en": "What can I get you? – I'd like a bread roll."
+   }
+  ]
+ },
+ {
+  "id": 318,
+  "de": "vergessen",
+  "lemma": "vergessen",
+  "en": "to forget",
+  "ipa": "fɛɐ̯ˈɡɛsn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "daily_life",
+  "notes": "unregelmäßig: vergisst; Perfekt: hat vergessen",
+  "examples": [
+   {
+    "de": "Ich habe meinen Regenschirm im Zug vergessen.",
+    "en": "I left my umbrella on the train."
+   },
+   {
+    "de": "Vergiss nicht, morgen die Miete zu überweisen!",
+    "en": "Don't forget to transfer the rent tomorrow!"
+   }
+  ]
+ },
+ {
+  "id": 319,
+  "de": "verlieren",
+  "lemma": "verlieren",
+  "en": "to lose",
+  "ipa": "fɛɐ̯ˈliːʁən",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "daily_life",
+  "notes": "unregelmäßig; Perfekt: hat verloren",
+  "examples": [
+   {
+    "de": "Ich habe meine Geldbörse verloren, was soll ich tun?",
+    "en": "I've lost my wallet, what should I do?"
+   },
+   {
+    "de": "Unser Team hat das Spiel leider verloren.",
+    "en": "Our team lost the match, unfortunately."
+   }
+  ]
+ },
+ {
+  "id": 320,
+  "de": "mieten",
+  "lemma": "mieten",
+  "en": "to rent",
+  "ipa": "ˈmiːtn̩",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Wir möchten eine Wohnung in der Innenstadt mieten.",
+    "en": "We'd like to rent a flat in the city centre."
+   },
+   {
+    "de": "Im Urlaub haben wir ein Auto gemietet.",
+    "en": "We rented a car on holiday."
+   }
+  ]
+ },
+ {
+  "id": 321,
+  "de": "umziehen",
+  "lemma": "umziehen",
+  "en": "to move (house); to change clothes",
+  "ipa": "ˈʊmˌtsiːən",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "housing",
+  "notes": "trennbar; Perfekt: ist umgezogen (Wohnung) / hat sich umgezogen (Kleidung)",
+  "examples": [
+   {
+    "de": "Wir ziehen im März nach Düsseldorf um.",
+    "en": "We're moving to Düsseldorf in March."
+   },
+   {
+    "de": "Ich ziehe mich schnell um, dann können wir los.",
+    "en": "I'll quickly get changed, then we can go."
+   }
+  ]
+ },
+ {
+  "id": 322,
+  "de": "bestellen",
+  "lemma": "bestellen",
+  "en": "to order",
+  "ipa": "bəˈʃtɛlən",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich habe die Schuhe online bestellt.",
+    "en": "I ordered the shoes online."
+   },
+   {
+    "de": "Möchten Sie schon bestellen oder brauchen Sie noch einen Moment?",
+    "en": "Would you like to order or do you need a moment?"
+   }
+  ]
+ },
+ {
+  "id": 323,
+  "de": "zahlen",
+  "lemma": "zahlen",
+  "en": "to pay",
+  "ipa": "ˈtsaːlən",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "shopping_money",
+  "notes": "Zahlen, bitte! = The bill, please!",
+  "examples": [
+   {
+    "de": "Entschuldigung, wir möchten bitte zahlen, getrennt.",
+    "en": "Excuse me, we would like to pay, separately."
+   },
+   {
+    "de": "Wie viel zahlt ihr eigentlich für eure Wohnung?",
+    "en": "How much do you actually pay for your flat?"
+   }
+  ]
+ },
+ {
+  "id": 324,
+  "de": "tragen",
+  "lemma": "tragen",
+  "en": "to carry; to wear",
+  "ipa": "ˈtʁaːɡn̩",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "daily_life",
+  "notes": "unregelmäßig: trägst, trägt; Perfekt: hat getragen",
+  "examples": [
+   {
+    "de": "Kannst du mir helfen, die Kisten zu tragen?",
+    "en": "Can you help me carry the boxes?"
+   },
+   {
+    "de": "Im Büro trage ich meistens eine Bluse und eine Jeans.",
+    "en": "At the office I usually wear a blouse and jeans."
+   }
+  ]
+ },
+ {
+  "id": 325,
+  "de": "stellen",
+  "lemma": "stellen",
+  "en": "to put (upright)",
+  "ipa": "ˈʃtɛlən",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "housing",
+  "notes": "wohin? + Akk",
+  "examples": [
+   {
+    "de": "Stell die Flaschen bitte in den Kühlschrank.",
+    "en": "Please put the bottles in the fridge."
+   },
+   {
+    "de": "Darf ich Ihnen eine Frage stellen?",
+    "en": "May I ask you a question?"
+   }
+  ]
+ },
+ {
+  "id": 326,
+  "de": "legen",
+  "lemma": "legen",
+  "en": "to lay, to put (flat)",
+  "ipa": "ˈleːɡn̩",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "housing",
+  "notes": "wohin? + Akk; sich hinlegen",
+  "examples": [
+   {
+    "de": "Leg die Schlüssel einfach auf den Tisch.",
+    "en": "Just put the keys on the table."
+   },
+   {
+    "de": "Ich lege mich nach dem Essen kurz hin.",
+    "en": "I'll lie down for a bit after lunch."
+   }
+  ]
+ },
+ {
+  "id": 327,
+  "de": "hängen",
+  "lemma": "hängen",
+  "en": "to hang",
+  "ipa": "ˈhɛŋən",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "housing",
+  "notes": "hängen (wo?, unregelmäßig: hat gehangen) / hängen (wohin?, regelmäßig)",
+  "examples": [
+   {
+    "de": "Die Jacken hängen an der Garderobe.",
+    "en": "The jackets are hanging on the coat rack."
+   },
+   {
+    "de": "Wir hängen das Bild über das Sofa.",
+    "en": "We're hanging the picture above the sofa."
+   }
+  ]
+ },
+ {
+  "id": 328,
+  "de": "setzen",
+  "lemma": "setzen",
+  "en": "to put; sich setzen = to sit down",
+  "ipa": "ˈzɛtsn̩",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "daily_life",
+  "notes": "wohin? + Akk",
+  "examples": [
+   {
+    "de": "Setzen Sie sich bitte, der Arzt kommt gleich.",
+    "en": "Please take a seat, the doctor will be right with you."
+   },
+   {
+    "de": "Darf ich mich zu euch setzen?",
+    "en": "May I sit with you?"
+   }
+  ]
+ },
+ {
+  "id": 329,
+  "de": "tun",
+  "lemma": "tun",
+  "en": "to do",
+  "ipa": "tuːn",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "daily_life",
+  "notes": "unregelmäßig; Perfekt: hat getan",
+  "examples": [
+   {
+    "de": "Was kann ich für Sie tun?",
+    "en": "What can I do for you?"
+   },
+   {
+    "de": "Es tut mir leid, dass ich zu spät bin.",
+    "en": "I'm sorry I'm late."
+   }
+  ]
+ },
+ {
+  "id": 330,
+  "de": "passieren",
+  "lemma": "passieren",
+  "en": "to happen",
+  "ipa": "paˈsiːʁən",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "daily_life",
+  "notes": "Perfekt: ist passiert",
+  "examples": [
+   {
+    "de": "Was ist passiert? Du siehst blass aus.",
+    "en": "What happened? You look pale."
+   },
+   {
+    "de": "Keine Sorge, so etwas passiert jedem mal.",
+    "en": "Don't worry, that happens to everyone."
+   }
+  ]
+ },
+ {
+  "id": 331,
+  "de": "dauern",
+  "lemma": "dauern",
+  "en": "to last, to take (time)",
+  "ipa": "ˈdaʊ̯ɐn",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Wie lange dauert die Untersuchung ungefähr?",
+    "en": "About how long does the examination take?"
+   },
+   {
+    "de": "Die Reparatur dauert leider bis nächste Woche.",
+    "en": "Unfortunately the repair will take until next week."
+   }
+  ]
+ },
+ {
+  "id": 332,
+  "de": "funktionieren",
+  "lemma": "funktionieren",
+  "en": "to work, to function",
+  "ipa": "fʊŋktsi̯oˈniːʁən",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "media_tech",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Das WLAN funktioniert schon wieder nicht.",
+    "en": "The Wi-Fi isn't working again."
+   },
+   {
+    "de": "Wie funktioniert dieser Fahrkartenautomat hier eigentlich?",
+    "en": "How does this ticket machine actually work?"
+   }
+  ]
+ },
+ {
+  "id": 333,
+  "de": "kaputt",
+  "lemma": "kaputt",
+  "en": "broken",
+  "ipa": "kaˈpʊt",
+  "pos": "adj",
+  "level": "A1",
+  "topic": "daily_life",
+  "notes": "ugs. auch: exhausted",
+  "examples": [
+   {
+    "de": "Die Waschmaschine ist schon wieder kaputt.",
+    "en": "The washing machine is broken again."
+   },
+   {
+    "de": "Nach der Nachtschicht bin ich total kaputt.",
+    "en": "After the night shift I'm completely shattered."
+   }
+  ]
+ },
+ {
+  "id": 334,
+  "de": "reparieren",
+  "lemma": "reparieren",
+  "en": "to repair",
+  "ipa": "ʁepaˈʁiːʁən",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Wann kommt der Handwerker und repariert die Heizung?",
+    "en": "When is the tradesman coming to fix the heating?"
+   },
+   {
+    "de": "Kann man das Display noch reparieren?",
+    "en": "Can the display still be repaired?"
+   }
+  ]
+ },
+ {
+  "id": 335,
+  "de": "telefonieren",
+  "lemma": "telefonieren",
+  "en": "to talk on the phone",
+  "ipa": "telefoˈniːʁən",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "media_tech",
+  "notes": "telefonieren mit + Dat",
+  "examples": [
+   {
+    "de": "Ich telefoniere jeden Abend mit meiner Mutter.",
+    "en": "I talk to my mother on the phone every evening."
+   },
+   {
+    "de": "Er telefoniert gerade, kann er zurückrufen?",
+    "en": "He's on the phone, can he call back?"
+   }
+  ]
+ },
+ {
+  "id": 336,
+  "de": "schicken",
+  "lemma": "schicken",
+  "en": "to send",
+  "ipa": "ˈʃɪkn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "media_tech",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Kannst du mir die Adresse per WhatsApp schicken?",
+    "en": "Can you send me the address on WhatsApp?"
+   },
+   {
+    "de": "Wir schicken Ihnen die Rechnung per Post.",
+    "en": "We'll send you the invoice by post."
+   }
+  ]
+ },
+ {
+  "id": 337,
+  "de": "buchen",
+  "lemma": "buchen",
+  "en": "to book",
+  "ipa": "ˈbuːxn̩",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "travel_transport",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich habe einen Flug nach Lissabon gebucht.",
+    "en": "I've booked a flight to Lisbon."
+   },
+   {
+    "de": "Haben Sie das Hotel schon gebucht?",
+    "en": "Have you booked the hotel yet?"
+   }
+  ]
+ },
+ {
+  "id": 338,
+  "de": "reservieren",
+  "lemma": "reservieren",
+  "en": "to reserve",
+  "ipa": "ʁezɛʁˈviːʁən",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "travel_transport",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich möchte für Freitagabend einen Tisch reservieren.",
+    "en": "I'd like to reserve a table for Friday evening."
+   },
+   {
+    "de": "Sitzplätze im ICE sollte man vorher reservieren.",
+    "en": "You should reserve seats on the ICE in advance."
+   }
+  ]
+ },
+ {
+  "id": 339,
+  "de": "studieren",
+  "lemma": "studieren",
+  "en": "to study (at university)",
+  "ipa": "ʃtuˈdiːʁən",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "education",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Meine Tochter studiert Informatik in Aachen.",
+    "en": "My daughter is studying computer science in Aachen."
+   },
+   {
+    "de": "Was hast du studiert, und wo?",
+    "en": "What did you study, and where?"
+   }
+  ]
+ },
+ {
+  "id": 340,
+  "de": "verdienen",
+  "lemma": "verdienen",
+  "en": "to earn",
+  "ipa": "fɛɐ̯ˈdiːnən",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "work",
+  "notes": "",
+  "examples": [
+   {
+    "de": "In dem neuen Job verdiene ich deutlich mehr.",
+    "en": "I earn considerably more in the new job."
+   },
+   {
+    "de": "Pflegekräfte verdienen oft zu wenig für ihre harte Arbeit.",
+    "en": "Care workers often earn too little for their hard work."
+   }
+  ]
+ },
+ {
+  "id": 341,
+  "de": "sparen",
+  "lemma": "sparen",
+  "en": "to save",
+  "ipa": "ˈʃpaːʁən",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Wir sparen für eine eigene Wohnung.",
+    "en": "We're saving for a flat of our own."
+   },
+   {
+    "de": "Mit dem Deutschlandticket spare ich jeden Monat Geld.",
+    "en": "With the Deutschlandticket I save money every month."
+   }
+  ]
+ },
+ {
+  "id": 342,
+  "de": "rauchen",
+  "lemma": "rauchen",
+  "en": "to smoke",
+  "ipa": "ˈʁaʊ̯xn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Rauchen Sie oder trinken Sie regelmäßig Alkohol?",
+    "en": "Do you smoke or drink alcohol regularly?"
+   },
+   {
+    "de": "Auf dem Balkon darf man rauchen, in der Wohnung nicht.",
+    "en": "You can smoke on the balcony, but not in the flat."
+   }
+  ]
+ },
+ {
+  "id": 343,
+  "de": "regnen",
+  "lemma": "regnen",
+  "en": "to rain",
+  "ipa": "ˈʁeːɡnən",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "nature_weather",
+  "notes": "es regnet",
+  "examples": [
+   {
+    "de": "Es regnet seit heute Morgen ohne Pause.",
+    "en": "It's been raining non-stop since this morning."
+   },
+   {
+    "de": "Wenn es morgen regnet, gehen wir ins Museum.",
+    "en": "If it rains tomorrow, we'll go to the museum."
+   }
+  ]
+ },
+ {
+  "id": 344,
+  "de": "schneien",
+  "lemma": "schneien",
+  "en": "to snow",
+  "ipa": "ˈʃnaɪ̯ən",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "nature_weather",
+  "notes": "es schneit",
+  "examples": [
+   {
+    "de": "In den Bergen hat es heute Nacht geschneit.",
+    "en": "It snowed in the mountains last night."
+   },
+   {
+    "de": "Wenn es schneit, fahre ich nicht mit dem Rad.",
+    "en": "When it snows, I don't cycle."
+   }
+  ]
+ },
+ {
+  "id": 345,
+  "de": "scheinen",
+  "lemma": "scheinen",
+  "en": "to shine; to seem",
+  "ipa": "ˈʃaɪ̯nən",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "nature_weather",
+  "notes": "unregelmäßig; Perfekt: hat geschienen",
+  "examples": [
+   {
+    "de": "Heute scheint endlich mal wieder die Sonne.",
+    "en": "The sun is finally shining again today."
+   },
+   {
+    "de": "Er scheint heute schlechte Laune zu haben.",
+    "en": "He seems to be in a bad mood today."
+   }
+  ]
+ },
+ {
+  "id": 346,
+  "de": "benutzen",
+  "lemma": "benutzen",
+  "en": "to use",
+  "ipa": "bəˈnʊtsn̩",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "daily_life",
+  "notes": "südd. auch: benützen",
+  "examples": [
+   {
+    "de": "Darf ich kurz Ihre Toilette benutzen?",
+    "en": "May I quickly use your toilet?"
+   },
+   {
+    "de": "Benutzen Sie die Salbe zweimal am Tag.",
+    "en": "Use the ointment twice a day."
+   }
+  ]
+ },
+ {
+  "id": 347,
+  "de": "versuchen",
+  "lemma": "versuchen",
+  "en": "to try",
+  "ipa": "fɛɐ̯ˈzuːxn̩",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "daily_life",
+  "notes": "versuchen + zu + Infinitiv",
+  "examples": [
+   {
+    "de": "Ich versuche, weniger Zucker zu essen.",
+    "en": "I'm trying to eat less sugar."
+   },
+   {
+    "de": "Versuch es doch einfach noch mal!",
+    "en": "Just try it again!"
+   }
+  ]
+ },
+ {
+  "id": 348,
+  "de": "verkaufen",
+  "lemma": "verkaufen",
+  "en": "to sell",
+  "ipa": "fɛɐ̯ˈkaʊ̯fn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Wir verkaufen unser altes Sofa auf Kleinanzeigen.",
+    "en": "We're selling our old sofa on the classifieds."
+   },
+   {
+    "de": "Am Kiosk werden auch Briefmarken verkauft.",
+    "en": "Stamps are also sold at the kiosk."
+   }
+  ]
+ },
+ {
+  "id": 349,
+  "de": "aufmachen",
+  "lemma": "aufmachen",
+  "en": "to open",
+  "ipa": "ˈaʊ̯fˌmaxn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "daily_life",
+  "notes": "trennbar; ugs. für öffnen",
+  "examples": [
+   {
+    "de": "Mach bitte das Fenster auf, hier ist es so warm.",
+    "en": "Please open the window, it's so warm in here."
+   },
+   {
+    "de": "Wann macht die Bäckerei am Sonntag auf?",
+    "en": "When does the bakery open on Sunday?"
+   }
+  ]
+ },
+ {
+  "id": 350,
+  "de": "zumachen",
+  "lemma": "zumachen",
+  "en": "to close",
+  "ipa": "ˈtsuːˌmaxn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "daily_life",
+  "notes": "trennbar; ugs. für schließen",
+  "examples": [
+   {
+    "de": "Mach bitte die Tür zu, es zieht.",
+    "en": "Please close the door, there's a draught."
+   },
+   {
+    "de": "Die Geschäfte machen hier um acht zu.",
+    "en": "The shops here close at eight."
+   }
+  ]
+ },
+ {
+  "id": 351,
+  "de": "anziehen",
+  "lemma": "anziehen",
+  "en": "to put on (clothes)",
+  "ipa": "ˈanˌtsiːən",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "daily_life",
+  "notes": "trennbar, unregelmäßig; sich anziehen",
+  "examples": [
+   {
+    "de": "Zieh dir eine Jacke an, draußen ist es kalt.",
+    "en": "Put a jacket on, it's cold outside."
+   },
+   {
+    "de": "Die Kinder ziehen sich gerade an.",
+    "en": "The kids are getting dressed right now."
+   }
+  ]
+ },
+ {
+  "id": 352,
+  "de": "ausziehen",
+  "lemma": "ausziehen",
+  "en": "to take off; to move out",
+  "ipa": "ˈaʊ̯sˌtsiːən",
+  "pos": "verb",
+  "level": "A2",
+  "topic": "housing",
+  "notes": "trennbar, unregelmäßig; Perfekt: hat ausgezogen (Kleidung) / ist ausgezogen (Wohnung)",
+  "examples": [
+   {
+    "de": "Bitte ziehen Sie den Oberkörper frei aus.",
+    "en": "Please take off your top."
+   },
+   {
+    "de": "Unser Mitbewohner zieht Ende Mai aus.",
+    "en": "Our flatmate is moving out at the end of May."
+   }
+  ]
+ },
+ {
+  "id": 353,
+  "de": "der Rücken, -",
+  "lemma": "Rücken",
+  "en": "back",
+  "ipa": "ˈʁʏkn̩",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich habe seit Tagen starke Schmerzen im Rücken.",
+    "en": "I've had severe pain in my back for days."
+   },
+   {
+    "de": "Legen Sie sich bitte auf den Rücken.",
+    "en": "Please lie on your back."
+   }
+  ]
+ },
+ {
+  "id": 354,
+  "de": "der Bauch, ¨-e",
+  "lemma": "Bauch",
+  "en": "stomach, belly",
+  "ipa": "baʊ̯x",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "health_medical",
+  "notes": "Bauchschmerzen = stomach ache",
+  "examples": [
+   {
+    "de": "Mein Sohn hat seit dem Mittagessen Bauchschmerzen.",
+    "en": "My son has had a stomach ache since lunch."
+   },
+   {
+    "de": "Tut es weh, wenn ich hier auf den Bauch drücke?",
+    "en": "Does it hurt when I press on your belly here?"
+   }
+  ]
+ },
+ {
+  "id": 355,
+  "de": "der Arm, -e",
+  "lemma": "Arm",
+  "en": "arm",
+  "ipa": "aʁm",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Sie ist hingefallen und hat sich den Arm gebrochen.",
+    "en": "She fell and broke her arm."
+   },
+   {
+    "de": "Machen Sie bitte den linken Arm frei für die Spritze.",
+    "en": "Please uncover your left arm for the injection."
+   }
+  ]
+ },
+ {
+  "id": 356,
+  "de": "das Bein, -e",
+  "lemma": "Bein",
+  "en": "leg",
+  "ipa": "baɪ̯n",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Nach dem Laufen tun mir die Beine weh.",
+    "en": "My legs hurt after running."
+   },
+   {
+    "de": "Er hat ein Bein in Gips.",
+    "en": "He has a leg in plaster."
+   }
+  ]
+ },
+ {
+  "id": 357,
+  "de": "der Fuß, ¨-e",
+  "lemma": "Fuß",
+  "en": "foot",
+  "ipa": "fuːs",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "health_medical",
+  "notes": "zu Fuß = on foot",
+  "examples": [
+   {
+    "de": "Ich gehe jeden Tag zu Fuß zur Arbeit.",
+    "en": "I walk to work every day."
+   },
+   {
+    "de": "Ich habe mir beim Fußball den Fuß verletzt.",
+    "en": "I injured my foot playing football."
+   }
+  ]
+ },
+ {
+  "id": 358,
+  "de": "das Auge, -n",
+  "lemma": "Auge",
+  "en": "eye",
+  "ipa": "ˈaʊ̯ɡə",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Meine Augen sind rot und jucken.",
+    "en": "My eyes are red and itchy."
+   },
+   {
+    "de": "Schließen Sie bitte kurz die Augen.",
+    "en": "Please close your eyes for a moment."
+   }
+  ]
+ },
+ {
+  "id": 359,
+  "de": "das Ohr, -en",
+  "lemma": "Ohr",
+  "en": "ear",
+  "ipa": "oːɐ̯",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Mein Kind hat Schmerzen im rechten Ohr.",
+    "en": "My child has pain in the right ear."
+   },
+   {
+    "de": "Ich höre auf dem linken Ohr schlechter.",
+    "en": "I hear worse with my left ear."
+   }
+  ]
+ },
+ {
+  "id": 360,
+  "de": "die Nase, -n",
+  "lemma": "Nase",
+  "en": "nose",
+  "ipa": "ˈnaːzə",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Meine Nase ist zu, ich bekomme kaum Luft.",
+    "en": "My nose is blocked, I can hardly breathe."
+   },
+   {
+    "de": "Putz dir bitte die Nase mit einem Taschentuch.",
+    "en": "Please blow your nose with a tissue."
+   }
+  ]
+ },
+ {
+  "id": 361,
+  "de": "der Mund, ¨-er",
+  "lemma": "Mund",
+  "en": "mouth",
+  "ipa": "mʊnt",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Bitte öffnen Sie den Mund weit.",
+    "en": "Please open your mouth wide."
+   },
+   {
+    "de": "Sprich bitte nicht mit vollem Mund, Max!",
+    "en": "Please don't talk with your mouth full, Max!"
+   }
+  ]
+ },
+ {
+  "id": 362,
+  "de": "der Zahn, ¨-e",
+  "lemma": "Zahn",
+  "en": "tooth",
+  "ipa": "tsaːn",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "health_medical",
+  "notes": "Zahnschmerzen = toothache",
+  "examples": [
+   {
+    "de": "Ich habe furchtbare Zahnschmerzen, haben Sie heute einen Termin frei?",
+    "en": "I have terrible toothache, do you have an appointment free today?"
+   },
+   {
+    "de": "Putz dir bitte die Zähne, bevor du ins Bett gehst.",
+    "en": "Please brush your teeth before you go to bed."
+   }
+  ]
+ },
+ {
+  "id": 363,
+  "de": "der Hals, ¨-e",
+  "lemma": "Hals",
+  "en": "neck; throat",
+  "ipa": "hals",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "health_medical",
+  "notes": "Halsschmerzen = sore throat",
+  "examples": [
+   {
+    "de": "Ich habe Halsschmerzen und kann kaum schlucken.",
+    "en": "I have a sore throat and can hardly swallow."
+   },
+   {
+    "de": "Bei Kälte trage ich immer einen Schal um den Hals.",
+    "en": "In the cold I always wear a scarf around my neck."
+   }
+  ]
+ },
+ {
+  "id": 364,
+  "de": "das Fieber",
+  "lemma": "Fieber",
+  "en": "fever",
+  "ipa": "ˈfiːbɐ",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "health_medical",
+  "notes": "Fieber messen = take one's temperature",
+  "examples": [
+   {
+    "de": "Mein Sohn hat 39 Grad Fieber.",
+    "en": "My son has a temperature of 39 degrees."
+   },
+   {
+    "de": "Haben Sie heute schon Fieber gemessen?",
+    "en": "Have you taken your temperature today?"
+   }
+  ]
+ },
+ {
+  "id": 365,
+  "de": "die Schmerzen (Pl.)",
+  "lemma": "Schmerzen",
+  "en": "pain(s)",
+  "ipa": "ˈʃmɛʁtsn̩",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "health_medical",
+  "notes": "Sg.: der Schmerz; Kopf-, Bauch-, Rückenschmerzen",
+  "examples": [
+   {
+    "de": "Wo genau haben Sie Schmerzen, und seit wann?",
+    "en": "Where exactly do you have pain, and since when?"
+   },
+   {
+    "de": "Die Schmerzen werden nachts immer schlimmer.",
+    "en": "The pain always gets worse at night."
+   }
+  ]
+ },
+ {
+  "id": 366,
+  "de": "die Erkältung, -en",
+  "lemma": "Erkältung",
+  "en": "cold (illness)",
+  "ipa": "ɛɐ̯ˈkɛltʊŋ",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "health_medical",
+  "notes": "sich erkälten",
+  "examples": [
+   {
+    "de": "Ich habe eine leichte Erkältung, aber kein Fieber.",
+    "en": "I have a slight cold but no fever."
+   },
+   {
+    "de": "Gegen eine Erkältung hilft viel Tee und Ruhe.",
+    "en": "Plenty of tea and rest helps against a cold."
+   }
+  ]
+ },
+ {
+  "id": 367,
+  "de": "die Grippe",
+  "lemma": "Grippe",
+  "en": "flu",
+  "ipa": "ˈɡʁɪpə",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die halbe Abteilung liegt mit Grippe im Bett.",
+    "en": "Half the department is in bed with flu."
+   },
+   {
+    "de": "Haben Sie sich dieses Jahr gegen Grippe impfen lassen?",
+    "en": "Have you had a flu jab this year?"
+   }
+  ]
+ },
+ {
+  "id": 368,
+  "de": "die Tablette, -n",
+  "lemma": "Tablette",
+  "en": "tablet, pill",
+  "ipa": "taˈblɛtə",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Nehmen Sie eine Tablette nach dem Essen.",
+    "en": "Take one tablet after meals."
+   },
+   {
+    "de": "Die Tabletten helfen gut gegen die Schmerzen.",
+    "en": "The pills help well against the pain."
+   }
+  ]
+ },
+ {
+  "id": 369,
+  "de": "das Medikament, -e",
+  "lemma": "Medikament",
+  "en": "medication, medicine",
+  "ipa": "medikaˈmɛnt",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Nehmen Sie zurzeit regelmäßig Medikamente ein?",
+    "en": "Are you currently taking any medication regularly?"
+   },
+   {
+    "de": "Dieses Medikament bekommen Sie nur mit Rezept.",
+    "en": "You can only get this medicine with a prescription."
+   }
+  ]
+ },
+ {
+  "id": 370,
+  "de": "das Rezept, -e",
+  "lemma": "Rezept",
+  "en": "prescription; recipe",
+  "ipa": "ʁeˈtsɛpt",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Der Arzt hat mir ein Rezept für Antibiotika gegeben.",
+    "en": "The doctor gave me a prescription for antibiotics."
+   },
+   {
+    "de": "Kannst du mir das Rezept für den Kuchen schicken?",
+    "en": "Can you send me the recipe for the cake?"
+   }
+  ]
+ },
+ {
+  "id": 371,
+  "de": "die Praxis, Praxen",
+  "lemma": "Praxis",
+  "en": "(doctor's) practice, surgery",
+  "ipa": "ˈpʁaksɪs",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Praxis ist am Mittwochnachmittag immer geschlossen.",
+    "en": "The surgery is always closed on Wednesday afternoons."
+   },
+   {
+    "de": "Ich rufe morgen früh in der Praxis an.",
+    "en": "I'll call the surgery tomorrow morning."
+   }
+  ]
+ },
+ {
+  "id": 372,
+  "de": "der Zahnarzt, ¨-e",
+  "lemma": "Zahnarzt",
+  "en": "dentist",
+  "ipa": "ˈtsaːnˌʔaːɐ̯tst",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "health_medical",
+  "notes": "fem.: die Zahnärztin",
+  "examples": [
+   {
+    "de": "Ich muss dringend zum Zahnarzt, mir ist eine Füllung rausgefallen.",
+    "en": "I urgently need to see the dentist, a filling has fallen out."
+   },
+   {
+    "de": "Wann warst du zuletzt beim Zahnarzt?",
+    "en": "When were you last at the dentist?"
+   }
+  ]
+ },
+ {
+  "id": 373,
+  "de": "der Husten",
+  "lemma": "Husten",
+  "en": "cough",
+  "ipa": "ˈhuːstn̩",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "health_medical",
+  "notes": "husten (Verb)",
+  "examples": [
+   {
+    "de": "Ich habe seit einer Woche einen trockenen Husten.",
+    "en": "I've had a dry cough for a week."
+   },
+   {
+    "de": "Haben Sie etwas gegen Husten für Kinder?",
+    "en": "Do you have something for coughs for children?"
+   }
+  ]
+ },
+ {
+  "id": 374,
+  "de": "der Schnupfen",
+  "lemma": "Schnupfen",
+  "en": "runny nose, head cold",
+  "ipa": "ˈʃnʊpfn̩",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "health_medical",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich habe nur einen leichten Schnupfen.",
+    "en": "I just have a slight runny nose."
+   },
+   {
+    "de": "Mit Schnupfen kann das Kind ruhig in die Kita.",
+    "en": "The child can still go to nursery with a runny nose."
+   }
+  ]
+ },
+ {
+  "id": 375,
+  "de": "das Obst",
+  "lemma": "Obst",
+  "en": "fruit",
+  "ipa": "oːpst",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "food",
+  "notes": "kein Plural",
+  "examples": [
+   {
+    "de": "Ich kaufe Obst und Gemüse am liebsten auf dem Markt.",
+    "en": "I prefer to buy fruit and vegetables at the market."
+   },
+   {
+    "de": "Iss mehr Obst, das ist gesund!",
+    "en": "Eat more fruit, it's healthy!"
+   }
+  ]
+ },
+ {
+  "id": 376,
+  "de": "das Gemüse",
+  "lemma": "Gemüse",
+  "en": "vegetables",
+  "ipa": "ɡəˈmyːzə",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "food",
+  "notes": "kein Plural",
+  "examples": [
+   {
+    "de": "Zum Fleisch gibt es Reis und Gemüse.",
+    "en": "The meat comes with rice and vegetables."
+   },
+   {
+    "de": "Mein Sohn isst leider kaum Gemüse.",
+    "en": "Unfortunately my son hardly eats any vegetables."
+   }
+  ]
+ },
+ {
+  "id": 377,
+  "de": "der Apfel, ¨-",
+  "lemma": "Apfel",
+  "en": "apple",
+  "ipa": "ˈapfl̩",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "food",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich nehme immer einen Apfel mit zur Arbeit.",
+    "en": "I always take an apple to work."
+   },
+   {
+    "de": "Ein Kilo Äpfel kostet heute nur zwei Euro.",
+    "en": "A kilo of apples costs only two euros today."
+   }
+  ]
+ },
+ {
+  "id": 378,
+  "de": "die Kartoffel, -n",
+  "lemma": "Kartoffel",
+  "en": "potato",
+  "ipa": "kaʁˈtɔfl̩",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "food",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Zum Schnitzel gibt es Kartoffeln und Salat.",
+    "en": "The schnitzel comes with potatoes and salad."
+   },
+   {
+    "de": "Schälst du bitte schon mal die Kartoffeln?",
+    "en": "Could you start peeling the potatoes?"
+   }
+  ]
+ },
+ {
+  "id": 379,
+  "de": "das Fleisch",
+  "lemma": "Fleisch",
+  "en": "meat",
+  "ipa": "flaɪ̯ʃ",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "food",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich esse seit zwei Jahren kein Fleisch mehr.",
+    "en": "I haven't eaten meat for two years."
+   },
+   {
+    "de": "Entschuldigung, ist in dieser Suppe Fleisch drin?",
+    "en": "Excuse me, is there meat in this soup?"
+   }
+  ]
+ },
+ {
+  "id": 380,
+  "de": "der Fisch, -e",
+  "lemma": "Fisch",
+  "en": "fish",
+  "ipa": "fɪʃ",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "food",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Freitags gibt es in der Kantine immer Fisch.",
+    "en": "On Fridays there's always fish in the canteen."
+   },
+   {
+    "de": "Ist der Fisch heute frisch vom Markt?",
+    "en": "Is the fish fresh from the market today?"
+   }
+  ]
+ },
+ {
+  "id": 381,
+  "de": "der Käse",
+  "lemma": "Käse",
+  "en": "cheese",
+  "ipa": "ˈkɛːzə",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "food",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich hätte gern 200 Gramm Käse, in Scheiben bitte.",
+    "en": "I'd like 200 grams of cheese, sliced please."
+   },
+   {
+    "de": "Zum Frühstück esse ich Brot mit Käse.",
+    "en": "For breakfast I eat bread with cheese."
+   }
+  ]
+ },
+ {
+  "id": 382,
+  "de": "das Ei, -er",
+  "lemma": "Ei",
+  "en": "egg",
+  "ipa": "aɪ̯",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "food",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Wie möchtest du dein Ei, weich oder hart?",
+    "en": "How do you want your egg, soft or hard?"
+   },
+   {
+    "de": "Für den Kuchen brauche ich vier Eier.",
+    "en": "I need four eggs for the cake."
+   }
+  ]
+ },
+ {
+  "id": 383,
+  "de": "der Kuchen, -",
+  "lemma": "Kuchen",
+  "en": "cake",
+  "ipa": "ˈkuːxn̩",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "food",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Am Sonntag gibt es bei Oma immer Kaffee und Kuchen.",
+    "en": "On Sundays there's always coffee and cake at Grandma's."
+   },
+   {
+    "de": "Hast du den Kuchen selbst gebacken?",
+    "en": "Did you bake the cake yourself?"
+   }
+  ]
+ },
+ {
+  "id": 384,
+  "de": "der Tee, -s",
+  "lemma": "Tee",
+  "en": "tea",
+  "ipa": "teː",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "food",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Bei Halsschmerzen trinke ich Tee mit Honig.",
+    "en": "When I have a sore throat I drink tea with honey."
+   },
+   {
+    "de": "Möchtest du schwarzen oder grünen Tee?",
+    "en": "Would you like black or green tea?"
+   }
+  ]
+ },
+ {
+  "id": 385,
+  "de": "der Saft, ¨-e",
+  "lemma": "Saft",
+  "en": "juice",
+  "ipa": "zaft",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "food",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Für mich bitte ein Glas Orangensaft.",
+    "en": "For me a glass of orange juice, please."
+   },
+   {
+    "de": "Die Kinder trinken lieber Saft als Wasser.",
+    "en": "The kids prefer drinking juice to water."
+   }
+  ]
+ },
+ {
+  "id": 386,
+  "de": "der Wein, -e",
+  "lemma": "Wein",
+  "en": "wine",
+  "ipa": "vaɪ̯n",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "food",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Möchten Sie Rotwein oder Weißwein zum Essen?",
+    "en": "Would you like red or white wine with your meal?"
+   },
+   {
+    "de": "Wir haben eine Flasche Wein als Geschenk mitgebracht.",
+    "en": "We brought a bottle of wine as a present."
+   }
+  ]
+ },
+ {
+  "id": 387,
+  "de": "der Reis",
+  "lemma": "Reis",
+  "en": "rice",
+  "ipa": "ʁaɪ̯s",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "food",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich koche heute Curry mit Reis.",
+    "en": "I'm cooking curry with rice today."
+   },
+   {
+    "de": "Der Reis braucht noch zehn Minuten.",
+    "en": "The rice needs another ten minutes."
+   }
+  ]
+ },
+ {
+  "id": 388,
+  "de": "die Nudeln (Pl.)",
+  "lemma": "Nudeln",
+  "en": "pasta, noodles",
+  "ipa": "ˈnuːdl̩n",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "food",
+  "notes": "Sg.: die Nudel",
+  "examples": [
+   {
+    "de": "Die Kinder wollen jeden Tag Nudeln mit Tomatensoße.",
+    "en": "The kids want pasta with tomato sauce every day."
+   },
+   {
+    "de": "Die Nudeln sind leider zu weich geworden.",
+    "en": "Unfortunately the pasta got too soft."
+   }
+  ]
+ },
+ {
+  "id": 389,
+  "de": "das Frühstück, -e",
+  "lemma": "Frühstück",
+  "en": "breakfast",
+  "ipa": "ˈfʁyːʃtʏk",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "food",
+  "notes": "frühstücken (Verb)",
+  "examples": [
+   {
+    "de": "Ist das Frühstück im Zimmerpreis inklusive?",
+    "en": "Is breakfast included in the room price?"
+   },
+   {
+    "de": "Zum Frühstück esse ich meistens Müsli.",
+    "en": "For breakfast I usually eat muesli."
+   }
+  ]
+ },
+ {
+  "id": 390,
+  "de": "das Mittagessen, -",
+  "lemma": "Mittagessen",
+  "en": "lunch",
+  "ipa": "ˈmɪtaːkˌʔɛsn̩",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "food",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Was gibt es heute zum Mittagessen in der Kantine?",
+    "en": "What's for lunch in the canteen today?"
+   },
+   {
+    "de": "Nach dem Mittagessen bin ich immer müde.",
+    "en": "After lunch I'm always tired."
+   }
+  ]
+ },
+ {
+  "id": 391,
+  "de": "das Abendessen, -",
+  "lemma": "Abendessen",
+  "en": "dinner, supper",
+  "ipa": "ˈaːbn̩tˌʔɛsn̩",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "food",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Kommt ihr am Freitag zum Abendessen zu uns?",
+    "en": "Are you coming to dinner at ours on Friday?"
+   },
+   {
+    "de": "Zum Abendessen essen wir oft nur Brot.",
+    "en": "For supper we often just eat bread."
+   }
+  ]
+ },
+ {
+  "id": 392,
+  "de": "das Restaurant, -s",
+  "lemma": "Restaurant",
+  "en": "restaurant",
+  "ipa": "ʁɛstoˈʁãː",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "food",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Kennst du ein gutes vegetarisches Restaurant hier?",
+    "en": "Do you know a good vegetarian restaurant here?"
+   },
+   {
+    "de": "Das Restaurant ist am Montag geschlossen.",
+    "en": "The restaurant is closed on Mondays."
+   }
+  ]
+ },
+ {
+  "id": 393,
+  "de": "die Rechnung, -en",
+  "lemma": "Rechnung",
+  "en": "bill; invoice",
+  "ipa": "ˈʁɛçnʊŋ",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Entschuldigung, bringen Sie uns bitte die Rechnung?",
+    "en": "Excuse me, could you bring us the bill?"
+   },
+   {
+    "de": "Ich habe die Rechnung für die Reparatur noch nicht bezahlt.",
+    "en": "I haven't paid the invoice for the repair yet."
+   }
+  ]
+ },
+ {
+  "id": 394,
+  "de": "der Zucker",
+  "lemma": "Zucker",
+  "en": "sugar; (coll.) diabetes",
+  "ipa": "ˈtsʊkɐ",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "food",
+  "notes": "ugs.: Zucker haben = diabetes",
+  "examples": [
+   {
+    "de": "Nehmen Sie Milch und Zucker in den Kaffee?",
+    "en": "Do you take milk and sugar in your coffee?"
+   },
+   {
+    "de": "Mein Vater hat Zucker und muss auf seine Ernährung achten.",
+    "en": "My father has diabetes and has to watch his diet."
+   }
+  ]
+ },
+ {
+  "id": 395,
+  "de": "das Salz",
+  "lemma": "Salz",
+  "en": "salt",
+  "ipa": "zalts",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "food",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Kannst du mir bitte das Salz geben?",
+    "en": "Can you pass me the salt, please?"
+   },
+   {
+    "de": "Die Suppe braucht noch etwas Salz.",
+    "en": "The soup needs a bit more salt."
+   }
+  ]
+ },
+ {
+  "id": 396,
+  "de": "das Glas, ¨-er",
+  "lemma": "Glas",
+  "en": "glass; jar",
+  "ipa": "ɡlaːs",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "food",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Könnte ich bitte ein Glas Leitungswasser haben?",
+    "en": "Could I have a glass of tap water, please?"
+   },
+   {
+    "de": "Pass auf, das Glas ist zerbrochen!",
+    "en": "Careful, the glass is broken!"
+   }
+  ]
+ },
+ {
+  "id": 397,
+  "de": "die Tasse, -n",
+  "lemma": "Tasse",
+  "en": "cup",
+  "ipa": "ˈtasə",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "food",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Möchten Sie noch eine Tasse Kaffee?",
+    "en": "Would you like another cup of coffee?"
+   },
+   {
+    "de": "Die Tassen stehen im Schrank über der Spüle.",
+    "en": "The cups are in the cupboard above the sink."
+   }
+  ]
+ },
+ {
+  "id": 398,
+  "de": "der Teller, -",
+  "lemma": "Teller",
+  "en": "plate",
+  "ipa": "ˈtɛlɐ",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "food",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Stell die Teller bitte schon auf den Tisch.",
+    "en": "Please put the plates on the table."
+   },
+   {
+    "de": "Ich bin satt, mein Teller ist leer.",
+    "en": "I'm full, my plate's empty."
+   }
+  ]
+ },
+ {
+  "id": 399,
+  "de": "die Küche, -n",
+  "lemma": "Küche",
+  "en": "kitchen; cuisine",
+  "ipa": "ˈkʏçə",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Wohnung hat eine Einbauküche mit Spülmaschine.",
+    "en": "The flat has a fitted kitchen with a dishwasher."
+   },
+   {
+    "de": "Ich mag die italienische Küche sehr.",
+    "en": "I really like Italian cuisine."
+   }
+  ]
+ },
+ {
+  "id": 400,
+  "de": "das Bad, ¨-er",
+  "lemma": "Bad",
+  "en": "bathroom; bath",
+  "ipa": "baːt",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "housing",
+  "notes": "das Badezimmer",
+  "examples": [
+   {
+    "de": "Das Bad hat leider kein Fenster.",
+    "en": "Unfortunately the bathroom doesn't have a window."
+   },
+   {
+    "de": "Im Bad tropft schon wieder der Wasserhahn.",
+    "en": "The tap in the bathroom is dripping again."
+   }
+  ]
+ },
+ {
+  "id": 401,
+  "de": "das Schlafzimmer, -",
+  "lemma": "Schlafzimmer",
+  "en": "bedroom",
+  "ipa": "ˈʃlaːfˌtsɪmɐ",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Das Schlafzimmer geht zum Hof, deshalb ist es ruhig.",
+    "en": "The bedroom faces the courtyard, so it's quiet."
+   },
+   {
+    "de": "Wir brauchen ein neues Bett fürs Schlafzimmer.",
+    "en": "We need a new bed for the bedroom."
+   }
+  ]
+ },
+ {
+  "id": 402,
+  "de": "das Wohnzimmer, -",
+  "lemma": "Wohnzimmer",
+  "en": "living room",
+  "ipa": "ˈvoːnˌtsɪmɐ",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Das Wohnzimmer ist hell und hat einen Balkon.",
+    "en": "The living room is bright and has a balcony."
+   },
+   {
+    "de": "Die Gäste sitzen schon im Wohnzimmer.",
+    "en": "The guests are already sitting in the living room."
+   }
+  ]
+ },
+ {
+  "id": 403,
+  "de": "der Balkon, -e",
+  "lemma": "Balkon",
+  "en": "balcony",
+  "ipa": "balˈkɔŋ",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "housing",
+  "notes": "auch: -s",
+  "examples": [
+   {
+    "de": "Im Sommer frühstücken wir auf dem Balkon.",
+    "en": "In summer we have breakfast on the balcony."
+   },
+   {
+    "de": "Hat die Wohnung auch einen Balkon oder eine Terrasse?",
+    "en": "Does the flat also have a balcony or terrace?"
+   }
+  ]
+ },
+ {
+  "id": 404,
+  "de": "der Garten, ¨-",
+  "lemma": "Garten",
+  "en": "garden",
+  "ipa": "ˈɡaʁtn̩",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Kinder spielen am liebsten im Garten.",
+    "en": "The children like playing in the garden best."
+   },
+   {
+    "de": "Wir dürfen den Garten im Hof mitbenutzen.",
+    "en": "We're allowed to share the garden in the courtyard."
+   }
+  ]
+ },
+ {
+  "id": 405,
+  "de": "die Miete, -n",
+  "lemma": "Miete",
+  "en": "rent",
+  "ipa": "ˈmiːtə",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "housing",
+  "notes": "Kaltmiete / Warmmiete",
+  "examples": [
+   {
+    "de": "Die Miete beträgt 900 Euro warm.",
+    "en": "The rent is 900 euros including utilities."
+   },
+   {
+    "de": "Die Miete wird zum Ersten des Monats fällig.",
+    "en": "The rent is due on the first of the month."
+   }
+  ]
+ },
+ {
+  "id": 406,
+  "de": "der Vermieter, -",
+  "lemma": "Vermieter",
+  "en": "landlord",
+  "ipa": "fɛɐ̯ˈmiːtɐ",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "housing",
+  "notes": "fem.: die Vermieterin",
+  "examples": [
+   {
+    "de": "Ich muss den Schaden dem Vermieter melden.",
+    "en": "I have to report the damage to the landlord."
+   },
+   {
+    "de": "Der Vermieter will die Miete erhöhen.",
+    "en": "The landlord wants to raise the rent."
+   }
+  ]
+ },
+ {
+  "id": 407,
+  "de": "der Nachbar, -n",
+  "lemma": "Nachbar",
+  "en": "neighbour",
+  "ipa": "ˈnaxbaːɐ̯",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "housing",
+  "notes": "n-Deklination; fem.: die Nachbarin",
+  "examples": [
+   {
+    "de": "Unsere Nachbarn haben das Paket für uns angenommen.",
+    "en": "Our neighbours took in the parcel for us."
+   },
+   {
+    "de": "Der Nachbar über uns ist abends sehr laut.",
+    "en": "The neighbour above us is very loud in the evenings."
+   }
+  ]
+ },
+ {
+  "id": 408,
+  "de": "der Stock",
+  "lemma": "Stock",
+  "en": "floor, storey",
+  "ipa": "ʃtɔk",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "housing",
+  "notes": "im dritten Stock; Pl. Stockwerke",
+  "examples": [
+   {
+    "de": "Wir wohnen im vierten Stock ohne Aufzug.",
+    "en": "We live on the fourth floor without a lift."
+   },
+   {
+    "de": "In welchem Stock ist die Praxis?",
+    "en": "Which floor is the surgery on?"
+   }
+  ]
+ },
+ {
+  "id": 409,
+  "de": "das Fenster, -",
+  "lemma": "Fenster",
+  "en": "window",
+  "ipa": "ˈfɛnstɐ",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Stört es Sie, wenn ich das Fenster aufmache?",
+    "en": "Do you mind if I open the window?"
+   },
+   {
+    "de": "Die Fenster sind alt und nicht richtig dicht.",
+    "en": "The windows are old and don't seal properly."
+   }
+  ]
+ },
+ {
+  "id": 410,
+  "de": "die Wand, ¨-e",
+  "lemma": "Wand",
+  "en": "wall (inside)",
+  "ipa": "vant",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Wände sind so dünn, man hört alles.",
+    "en": "The walls are so thin, you can hear everything."
+   },
+   {
+    "de": "Dürfen wir die Wände in der Mietwohnung streichen?",
+    "en": "Are we allowed to paint the walls in the rented flat?"
+   }
+  ]
+ },
+ {
+  "id": 411,
+  "de": "der Stuhl, ¨-e",
+  "lemma": "Stuhl",
+  "en": "chair",
+  "ipa": "ʃtuːl",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Hol bitte noch zwei Stühle aus der Küche.",
+    "en": "Please get two more chairs from the kitchen."
+   },
+   {
+    "de": "Entschuldigung, ist dieser Stuhl hier noch frei?",
+    "en": "Excuse me, is this chair free?"
+   }
+  ]
+ },
+ {
+  "id": 412,
+  "de": "der Schrank, ¨-e",
+  "lemma": "Schrank",
+  "en": "cupboard, wardrobe",
+  "ipa": "ʃʁaŋk",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "housing",
+  "notes": "Kleiderschrank, Küchenschrank",
+  "examples": [
+   {
+    "de": "Die Gläser sind im Schrank links.",
+    "en": "The glasses are in the cupboard on the left."
+   },
+   {
+    "de": "Der Kleiderschrank passt nicht ins Schlafzimmer.",
+    "en": "The wardrobe doesn't fit in the bedroom."
+   }
+  ]
+ },
+ {
+  "id": 413,
+  "de": "das Sofa, -s",
+  "lemma": "Sofa",
+  "en": "sofa",
+  "ipa": "ˈzoːfa",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Du kannst heute Nacht auf dem Sofa schlafen.",
+    "en": "You can sleep on the sofa tonight."
+   },
+   {
+    "de": "Wir haben ein neues Sofa fürs Wohnzimmer gekauft.",
+    "en": "We bought a new sofa for the living room."
+   }
+  ]
+ },
+ {
+  "id": 414,
+  "de": "die Lampe, -n",
+  "lemma": "Lampe",
+  "en": "lamp",
+  "ipa": "ˈlampə",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Lampe im Flur ist kaputt.",
+    "en": "The lamp in the hallway is broken."
+   },
+   {
+    "de": "Mach bitte die Lampe aus, ich will schlafen.",
+    "en": "Please turn off the lamp, I want to sleep."
+   }
+  ]
+ },
+ {
+  "id": 415,
+  "de": "die Heizung, -en",
+  "lemma": "Heizung",
+  "en": "heating; radiator",
+  "ipa": "ˈhaɪ̯tsʊŋ",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Heizung im Schlafzimmer wird nicht warm.",
+    "en": "The radiator in the bedroom isn't getting warm."
+   },
+   {
+    "de": "Sind die Heizkosten in der Miete enthalten?",
+    "en": "Are heating costs included in the rent?"
+   }
+  ]
+ },
+ {
+  "id": 416,
+  "de": "der Kühlschrank, ¨-e",
+  "lemma": "Kühlschrank",
+  "en": "fridge",
+  "ipa": "ˈkyːlˌʃʁaŋk",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Stell die Milch bitte wieder in den Kühlschrank.",
+    "en": "Please put the milk back in the fridge."
+   },
+   {
+    "de": "Unser Kühlschrank ist fast leer, wir müssen einkaufen.",
+    "en": "Our fridge is almost empty, we need to go shopping."
+   }
+  ]
+ },
+ {
+  "id": 417,
+  "de": "die Waschmaschine, -n",
+  "lemma": "Waschmaschine",
+  "en": "washing machine",
+  "ipa": "ˈvaʃmaˌʃiːnə",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "housing",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Waschmaschine steht bei uns im Keller.",
+    "en": "Our washing machine is in the basement."
+   },
+   {
+    "de": "Kannst du die Wäsche aus der Waschmaschine holen?",
+    "en": "Can you take the laundry out of the washing machine?"
+   }
+  ]
+ },
+ {
+  "id": 418,
+  "de": "der Aufzug, ¨-e",
+  "lemma": "Aufzug",
+  "en": "lift, elevator",
+  "ipa": "ˈaʊ̯fˌtsuːk",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "housing",
+  "notes": "auch: der Fahrstuhl",
+  "examples": [
+   {
+    "de": "Nehmen Sie den Aufzug in den fünften Stock.",
+    "en": "Take the lift to the fifth floor."
+   },
+   {
+    "de": "Der Aufzug ist leider schon wieder außer Betrieb.",
+    "en": "The lift is out of order again, unfortunately."
+   }
+  ]
+ },
+ {
+  "id": 419,
+  "de": "der Bahnhof, ¨-e",
+  "lemma": "Bahnhof",
+  "en": "railway station",
+  "ipa": "ˈbaːnˌhoːf",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "travel_transport",
+  "notes": "Hauptbahnhof = main station",
+  "examples": [
+   {
+    "de": "Ich hole dich um sechs am Bahnhof ab.",
+    "en": "I'll pick you up at the station at six."
+   },
+   {
+    "de": "Entschuldigung, wie komme ich von hier zum Hauptbahnhof?",
+    "en": "Excuse me, how do I get to the main station from here?"
+   }
+  ]
+ },
+ {
+  "id": 420,
+  "de": "die Haltestelle, -n",
+  "lemma": "Haltestelle",
+  "en": "stop (bus, tram)",
+  "ipa": "ˈhaltəˌʃtɛlə",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "travel_transport",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die nächste Haltestelle ist gleich um die Ecke.",
+    "en": "The next stop is just round the corner."
+   },
+   {
+    "de": "An welcher Haltestelle muss ich raus?",
+    "en": "At which stop do I need to get off?"
+   }
+  ]
+ },
+ {
+  "id": 421,
+  "de": "die Fahrkarte, -n",
+  "lemma": "Fahrkarte",
+  "en": "ticket (transport)",
+  "ipa": "ˈfaːɐ̯ˌkaʁtə",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "travel_transport",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Wo kann ich hier eine Fahrkarte kaufen?",
+    "en": "Where can I buy a ticket here?"
+   },
+   {
+    "de": "Die Fahrkarte muss man vor der Fahrt entwerten.",
+    "en": "You have to validate the ticket before travelling."
+   }
+  ]
+ },
+ {
+  "id": 422,
+  "de": "das Ticket, -s",
+  "lemma": "Ticket",
+  "en": "ticket",
+  "ipa": "ˈtɪkət",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "travel_transport",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich habe die Tickets für das Konzert online gekauft.",
+    "en": "I bought the concert tickets online."
+   },
+   {
+    "de": "Zeigen Sie bitte Ihr Ticket am Eingang.",
+    "en": "Please show your ticket at the entrance."
+   }
+  ]
+ },
+ {
+  "id": 423,
+  "de": "das Fahrrad, ¨-er",
+  "lemma": "Fahrrad",
+  "en": "bicycle",
+  "ipa": "ˈfaːɐ̯ˌʁaːt",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "travel_transport",
+  "notes": "ugs.: das Rad",
+  "examples": [
+   {
+    "de": "Ich fahre bei jedem Wetter mit dem Fahrrad.",
+    "en": "I cycle in all weathers."
+   },
+   {
+    "de": "Mein Fahrrad hat einen Platten, ich komme zu Fuß.",
+    "en": "My bike has a flat tyre, I'm coming on foot."
+   }
+  ]
+ },
+ {
+  "id": 424,
+  "de": "die U-Bahn, -en",
+  "lemma": "U-Bahn",
+  "en": "underground, subway",
+  "ipa": "ˈuːˌbaːn",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "travel_transport",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Mit der U-Bahn bist du in zehn Minuten da.",
+    "en": "By underground you'll be there in ten minutes."
+   },
+   {
+    "de": "Die U-Bahn fährt nachts nur jede halbe Stunde.",
+    "en": "At night the underground only runs every half hour."
+   }
+  ]
+ },
+ {
+  "id": 425,
+  "de": "die S-Bahn, -en",
+  "lemma": "S-Bahn",
+  "en": "suburban train",
+  "ipa": "ˈɛsˌbaːn",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "travel_transport",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die S-Bahn zum Flughafen fährt alle zehn Minuten.",
+    "en": "The S-Bahn to the airport runs every ten minutes."
+   },
+   {
+    "de": "Wegen Bauarbeiten fährt die S-Bahn heute nicht.",
+    "en": "The S-Bahn isn't running today because of construction work."
+   }
+  ]
+ },
+ {
+  "id": 426,
+  "de": "das Flugzeug, -e",
+  "lemma": "Flugzeug",
+  "en": "aeroplane",
+  "ipa": "ˈfluːkˌtsɔɪ̯k",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "travel_transport",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Das Flugzeug landet pünktlich um 14 Uhr.",
+    "en": "The plane lands on time at 2 pm."
+   },
+   {
+    "de": "Ich habe Angst vor dem Fliegen im Flugzeug.",
+    "en": "I'm afraid of flying in planes."
+   }
+  ]
+ },
+ {
+  "id": 427,
+  "de": "der Flughafen, ¨-",
+  "lemma": "Flughafen",
+  "en": "airport",
+  "ipa": "ˈfluːkˌhaːfn̩",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "travel_transport",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Wie lange braucht man vom Flughafen in die Stadt?",
+    "en": "How long does it take from the airport to town?"
+   },
+   {
+    "de": "Sei bitte zwei Stunden vor Abflug am Flughafen.",
+    "en": "Please be at the airport two hours before departure."
+   }
+  ]
+ },
+ {
+  "id": 428,
+  "de": "das Taxi, -s",
+  "lemma": "Taxi",
+  "en": "taxi",
+  "ipa": "ˈtaksi",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "travel_transport",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Können Sie mir bitte ein Taxi rufen?",
+    "en": "Could you call me a taxi, please?"
+   },
+   {
+    "de": "Nachts nehmen wir lieber ein Taxi nach Hause.",
+    "en": "At night we'd rather take a taxi home."
+   }
+  ]
+ },
+ {
+  "id": 429,
+  "de": "die Reise, -n",
+  "lemma": "Reise",
+  "en": "journey, trip",
+  "ipa": "ˈʁaɪ̯zə",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "travel_transport",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Gute Reise und komm gut an!",
+    "en": "Have a good trip and arrive safely!"
+   },
+   {
+    "de": "Die Reise nach Wien hat sechs Stunden gedauert.",
+    "en": "The journey to Vienna took six hours."
+   }
+  ]
+ },
+ {
+  "id": 430,
+  "de": "der Urlaub, -e",
+  "lemma": "Urlaub",
+  "en": "holiday, vacation; leave",
+  "ipa": "ˈuːɐ̯ˌlaʊ̯p",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "travel_transport",
+  "notes": "Urlaub nehmen/beantragen",
+  "examples": [
+   {
+    "de": "Ich nehme im August zwei Wochen Urlaub.",
+    "en": "I'm taking two weeks' holiday in August."
+   },
+   {
+    "de": "Wo wart ihr dieses Jahr im Urlaub?",
+    "en": "Where did you go on holiday this year?"
+   }
+  ]
+ },
+ {
+  "id": 431,
+  "de": "das Hotel, -s",
+  "lemma": "Hotel",
+  "en": "hotel",
+  "ipa": "hoˈtɛl",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "travel_transport",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Das Hotel liegt direkt am Strand.",
+    "en": "The hotel is right on the beach."
+   },
+   {
+    "de": "Wir haben im Hotel eingecheckt und gehen jetzt essen.",
+    "en": "We've checked into the hotel and are going to eat now."
+   }
+  ]
+ },
+ {
+  "id": 432,
+  "de": "der Koffer, -",
+  "lemma": "Koffer",
+  "en": "suitcase",
+  "ipa": "ˈkɔfɐ",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "travel_transport",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Hast du deinen Koffer schon gepackt?",
+    "en": "Have you packed your suitcase yet?"
+   },
+   {
+    "de": "Mein Koffer ist am Flughafen nicht angekommen.",
+    "en": "My suitcase didn't arrive at the airport."
+   }
+  ]
+ },
+ {
+  "id": 433,
+  "de": "das Gleis, -e",
+  "lemma": "Gleis",
+  "en": "platform, track",
+  "ipa": "ɡlaɪ̯s",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "travel_transport",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Der Zug nach Hamburg fährt heute von Gleis 12.",
+    "en": "Today the train to Hamburg leaves from platform 12."
+   },
+   {
+    "de": "Achtung an Gleis 4, ein Zug fährt durch.",
+    "en": "Attention at platform 4, a train is passing through."
+   }
+  ]
+ },
+ {
+  "id": 434,
+  "de": "die Abfahrt, -en",
+  "lemma": "Abfahrt",
+  "en": "departure",
+  "ipa": "ˈapˌfaːɐ̯t",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "travel_transport",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Abfahrt verschiebt sich um zehn Minuten.",
+    "en": "The departure is delayed by ten minutes."
+   },
+   {
+    "de": "Wann ist die Abfahrt nach Prag?",
+    "en": "When is the departure to Prague?"
+   }
+  ]
+ },
+ {
+  "id": 435,
+  "de": "die Ankunft, ¨-e",
+  "lemma": "Ankunft",
+  "en": "arrival",
+  "ipa": "ˈanˌkʊnft",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "travel_transport",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Ankunft in München ist um 18:40 Uhr.",
+    "en": "Arrival in Munich is at 6:40 pm."
+   },
+   {
+    "de": "Melde dich bitte nach deiner Ankunft!",
+    "en": "Please get in touch after you arrive!"
+   }
+  ]
+ },
+ {
+  "id": 436,
+  "de": "die Verspätung, -en",
+  "lemma": "Verspätung",
+  "en": "delay",
+  "ipa": "fɛɐ̯ˈʃpɛːtʊŋ",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "travel_transport",
+  "notes": "Verspätung haben",
+  "examples": [
+   {
+    "de": "Der Zug hat heute 25 Minuten Verspätung.",
+    "en": "The train is 25 minutes late today."
+   },
+   {
+    "de": "Entschuldigen Sie die Verspätung, der Bus war voll.",
+    "en": "Sorry for the delay, the bus was full."
+   }
+  ]
+ },
+ {
+  "id": 437,
+  "de": "die Ampel, -n",
+  "lemma": "Ampel",
+  "en": "traffic light",
+  "ipa": "ˈampl̩",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "travel_transport",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Fahren Sie an der zweiten Ampel links.",
+    "en": "Turn left at the second traffic light."
+   },
+   {
+    "de": "Die Ampel war rot, er ist trotzdem gefahren.",
+    "en": "The light was red but he drove anyway."
+   }
+  ]
+ },
+ {
+  "id": 438,
+  "de": "der Supermarkt, ¨-e",
+  "lemma": "Supermarkt",
+  "en": "supermarket",
+  "ipa": "ˈzuːpɐˌmaʁkt",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Der Supermarkt hat bis 22 Uhr geöffnet.",
+    "en": "The supermarket is open until 10 pm."
+   },
+   {
+    "de": "Ich gehe kurz in den Supermarkt, brauchst du was?",
+    "en": "I'm popping into the supermarket, do you need anything?"
+   }
+  ]
+ },
+ {
+  "id": 439,
+  "de": "das Geschäft, -e",
+  "lemma": "Geschäft",
+  "en": "shop; business",
+  "ipa": "ɡəˈʃɛft",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Am Sonntag sind die Geschäfte geschlossen.",
+    "en": "Shops are closed on Sundays."
+   },
+   {
+    "de": "Das Geschäft läuft gerade gut, wir stellen neue Leute ein.",
+    "en": "Business is going well, we're hiring new people."
+   }
+  ]
+ },
+ {
+  "id": 440,
+  "de": "der Laden, ¨-",
+  "lemma": "Laden",
+  "en": "shop",
+  "ipa": "ˈlaːdn̩",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Der kleine Laden an der Ecke hat auch abends offen.",
+    "en": "The little shop on the corner is open in the evening too."
+   },
+   {
+    "de": "In dem Laden gibt es tolle Second-Hand-Kleidung.",
+    "en": "That shop has great second-hand clothes."
+   }
+  ]
+ },
+ {
+  "id": 441,
+  "de": "die Kasse, -n",
+  "lemma": "Kasse",
+  "en": "checkout, till; health insurer (coll.)",
+  "ipa": "ˈkasə",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "shopping_money",
+  "notes": "ugs.: Krankenkasse",
+  "examples": [
+   {
+    "de": "Bitte zahlen Sie vorne an der Kasse.",
+    "en": "Please pay at the checkout at the front."
+   },
+   {
+    "de": "Übernimmt die Kasse die Kosten für die Brille?",
+    "en": "Does the health insurer cover the cost of the glasses?"
+   }
+  ]
+ },
+ {
+  "id": 442,
+  "de": "der Preis, -e",
+  "lemma": "Preis",
+  "en": "price; prize",
+  "ipa": "pʁaɪ̯s",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Preise sind im letzten Jahr stark gestiegen.",
+    "en": "Prices have risen sharply over the last year."
+   },
+   {
+    "de": "Was ist der Preis für eine Monatskarte?",
+    "en": "What's the price of a monthly pass?"
+   }
+  ]
+ },
+ {
+  "id": 443,
+  "de": "das Angebot, -e",
+  "lemma": "Angebot",
+  "en": "offer; special offer",
+  "ipa": "ˈanɡəˌboːt",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "shopping_money",
+  "notes": "im Angebot = on sale",
+  "examples": [
+   {
+    "de": "Die Butter ist diese Woche im Angebot.",
+    "en": "The butter is on special offer this week."
+   },
+   {
+    "de": "Ich habe ein Jobangebot aus Berlin bekommen.",
+    "en": "I've received a job offer from Berlin."
+   }
+  ]
+ },
+ {
+  "id": 444,
+  "de": "die Karte, -n",
+  "lemma": "Karte",
+  "en": "card; map; ticket; menu",
+  "ipa": "ˈkaʁtə",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Zahlen Sie bar oder mit Karte?",
+    "en": "Are you paying cash or by card?"
+   },
+   {
+    "de": "Können wir bitte die Karte haben?",
+    "en": "Could we have the menu, please?"
+   }
+  ]
+ },
+ {
+  "id": 445,
+  "de": "die Bank, -en",
+  "lemma": "Bank",
+  "en": "bank",
+  "ipa": "baŋk",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "shopping_money",
+  "notes": "Pl. bei Sitzbank: Bänke",
+  "examples": [
+   {
+    "de": "Ich muss zur Bank und ein Konto eröffnen.",
+    "en": "I have to go to the bank and open an account."
+   },
+   {
+    "de": "Die Bank hat heute Nachmittag geschlossen.",
+    "en": "The bank is closed this afternoon."
+   }
+  ]
+ },
+ {
+  "id": 446,
+  "de": "das Konto, Konten",
+  "lemma": "Konto",
+  "en": "bank account",
+  "ipa": "ˈkɔnto",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Das Geld ist noch nicht auf meinem Konto.",
+    "en": "The money isn't in my account yet."
+   },
+   {
+    "de": "Für die Miete brauche ich ein deutsches Konto.",
+    "en": "I need a German bank account for the rent."
+   }
+  ]
+ },
+ {
+  "id": 447,
+  "de": "die Tasche, -n",
+  "lemma": "Tasche",
+  "en": "bag; pocket",
+  "ipa": "ˈtaʃə",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich habe meine Tasche im Restaurant vergessen.",
+    "en": "I left my bag at the restaurant."
+   },
+   {
+    "de": "Hast du das Handy in der Tasche?",
+    "en": "Have you got your phone in your pocket?"
+   }
+  ]
+ },
+ {
+  "id": 448,
+  "de": "die Kleidung",
+  "lemma": "Kleidung",
+  "en": "clothing, clothes",
+  "ipa": "ˈklaɪ̯dʊŋ",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Für die Wanderung braucht man warme Kleidung.",
+    "en": "You need warm clothes for the hike."
+   },
+   {
+    "de": "Alte Kleidung spenden wir an die Kleiderkammer.",
+    "en": "We donate old clothes to the clothes bank."
+   }
+  ]
+ },
+ {
+  "id": 449,
+  "de": "die Hose, -n",
+  "lemma": "Hose",
+  "en": "trousers",
+  "ipa": "ˈhoːzə",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Hose ist mir zu eng, haben Sie eine Nummer größer?",
+    "en": "The trousers are too tight, do you have a size bigger?"
+   },
+   {
+    "de": "Ich brauche eine neue Hose für die Arbeit.",
+    "en": "I need new trousers for work."
+   }
+  ]
+ },
+ {
+  "id": 450,
+  "de": "das Hemd, -en",
+  "lemma": "Hemd",
+  "en": "shirt",
+  "ipa": "hɛmt",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Für das Vorstellungsgespräch ziehe ich ein weißes Hemd an.",
+    "en": "I'm wearing a white shirt for the job interview."
+   },
+   {
+    "de": "Kannst du mir das Hemd bügeln?",
+    "en": "Can you iron my shirt?"
+   }
+  ]
+ },
+ {
+  "id": 451,
+  "de": "die Jacke, -n",
+  "lemma": "Jacke",
+  "en": "jacket",
+  "ipa": "ˈjakə",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Nimm eine Jacke mit, es wird abends kühl.",
+    "en": "Take a jacket, it gets cool in the evening."
+   },
+   {
+    "de": "Diese Jacke ist wasserdicht und trotzdem sehr leicht.",
+    "en": "This jacket is waterproof and still very light."
+   }
+  ]
+ },
+ {
+  "id": 452,
+  "de": "der Schuh, -e",
+  "lemma": "Schuh",
+  "en": "shoe",
+  "ipa": "ʃuː",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Bitte ziehen Sie die Schuhe im Flur aus.",
+    "en": "Please take your shoes off in the hall."
+   },
+   {
+    "de": "Ich brauche bequeme Schuhe für die Arbeit.",
+    "en": "I need comfortable shoes for work."
+   }
+  ]
+ },
+ {
+  "id": 453,
+  "de": "das Kleid, -er",
+  "lemma": "Kleid",
+  "en": "dress",
+  "ipa": "klaɪ̯t",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Sie trägt auf der Hochzeit ein blaues Kleid.",
+    "en": "She's wearing a blue dress at the wedding."
+   },
+   {
+    "de": "Entschuldigung, kann ich das Kleid hier anprobieren?",
+    "en": "Excuse me, can I try on the dress here?"
+   }
+  ]
+ },
+ {
+  "id": 454,
+  "de": "die Größe, -n",
+  "lemma": "Größe",
+  "en": "size; height",
+  "ipa": "ˈɡʁøːsə",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Haben Sie diese Schuhe auch in Größe 42?",
+    "en": "Do you have these shoes in size 42 too?"
+   },
+   {
+    "de": "Welche Größe tragen Sie normalerweise bei Hosen?",
+    "en": "What size do you normally wear in trousers?"
+   }
+  ]
+ },
+ {
+  "id": 455,
+  "de": "die Farbe, -n",
+  "lemma": "Farbe",
+  "en": "colour; paint",
+  "ipa": "ˈfaʁbə",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "shopping_money",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Welche Farbe hat dein neues Auto?",
+    "en": "What colour is your new car?"
+   },
+   {
+    "de": "Die Jacke gibt es auch in anderen Farben.",
+    "en": "The jacket also comes in other colours."
+   }
+  ]
+ },
+ {
+  "id": 456,
+  "de": "der Beruf, -e",
+  "lemma": "Beruf",
+  "en": "profession, occupation",
+  "ipa": "bəˈʁuːf",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "work",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Was sind Sie von Beruf, wenn ich fragen darf?",
+    "en": "What do you do for a living, if I may ask?"
+   },
+   {
+    "de": "Ich bin von Beruf Krankenpfleger und arbeite im Schichtdienst.",
+    "en": "I'm a nurse by profession and work shifts."
+   }
+  ]
+ },
+ {
+  "id": 457,
+  "de": "die Firma, Firmen",
+  "lemma": "Firma",
+  "en": "company, firm",
+  "ipa": "ˈfɪʁma",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "work",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich arbeite seit fünf Jahren in dieser Firma.",
+    "en": "I've been working at this company for five years."
+   },
+   {
+    "de": "Die Firma sucht neue Mitarbeiter in der IT.",
+    "en": "The company is looking for new IT staff."
+   }
+  ]
+ },
+ {
+  "id": 458,
+  "de": "das Büro, -s",
+  "lemma": "Büro",
+  "en": "office",
+  "ipa": "byˈʁoː",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "work",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich bin heute bis 18 Uhr im Büro.",
+    "en": "I'm at the office until 6 pm today."
+   },
+   {
+    "de": "Unser Büro ist im zweiten Stock.",
+    "en": "Our office is on the second floor."
+   }
+  ]
+ },
+ {
+  "id": 459,
+  "de": "der Job, -s",
+  "lemma": "Job",
+  "en": "job",
+  "ipa": "dʒɔp",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "work",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich habe einen neuen Job als Verkäuferin gefunden.",
+    "en": "I've found a new job as a sales assistant."
+   },
+   {
+    "de": "Mein Job ist anstrengend, aber interessant.",
+    "en": "My job is tiring but interesting."
+   }
+  ]
+ },
+ {
+  "id": 460,
+  "de": "der Kunde, -n",
+  "lemma": "Kunde",
+  "en": "customer, client",
+  "ipa": "ˈkʊndə",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "work",
+  "notes": "n-Deklination; fem.: die Kundin",
+  "examples": [
+   {
+    "de": "Der Kunde möchte mit dem Geschäftsführer sprechen.",
+    "en": "The customer wants to speak to the manager."
+   },
+   {
+    "de": "Wir haben heute viele Kunden im Laden.",
+    "en": "We have lots of customers in the shop today."
+   }
+  ]
+ },
+ {
+  "id": 461,
+  "de": "die Pause, -n",
+  "lemma": "Pause",
+  "en": "break",
+  "ipa": "ˈpaʊ̯zə",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "work",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Wir machen jetzt zehn Minuten Pause.",
+    "en": "We're taking a ten-minute break now."
+   },
+   {
+    "de": "In der Mittagspause gehe ich kurz spazieren.",
+    "en": "In my lunch break I go for a short walk."
+   }
+  ]
+ },
+ {
+  "id": 462,
+  "de": "der Feierabend, -e",
+  "lemma": "Feierabend",
+  "en": "end of work (for the day)",
+  "ipa": "ˈfaɪ̯ɐˌʔaːbn̩t",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "work",
+  "notes": "Schönen Feierabend!",
+  "examples": [
+   {
+    "de": "Ich habe heute um fünf Feierabend.",
+    "en": "I finish work at five today."
+   },
+   {
+    "de": "Tschüs, schönen Feierabend und bis morgen!",
+    "en": "Bye, enjoy your evening and see you tomorrow!"
+   }
+  ]
+ },
+ {
+  "id": 463,
+  "de": "der Computer, -",
+  "lemma": "Computer",
+  "en": "computer",
+  "ipa": "kɔmˈpjuːtɐ",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "media_tech",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Mein Computer ist abgestürzt und die Datei ist weg.",
+    "en": "My computer crashed and the file is gone."
+   },
+   {
+    "de": "Ich arbeite acht Stunden am Tag am Computer.",
+    "en": "I work at the computer eight hours a day."
+   }
+  ]
+ },
+ {
+  "id": 464,
+  "de": "der Brief, -e",
+  "lemma": "Brief",
+  "en": "letter",
+  "ipa": "bʁiːf",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "bureaucracy",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ich habe einen Brief von der Ausländerbehörde bekommen.",
+    "en": "I've received a letter from the immigration office."
+   },
+   {
+    "de": "Den Brief müssen Sie per Einschreiben schicken.",
+    "en": "You have to send the letter by registered post."
+   }
+  ]
+ },
+ {
+  "id": 465,
+  "de": "das Formular, -e",
+  "lemma": "Formular",
+  "en": "form",
+  "ipa": "fɔʁmuˈlaːɐ̯",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "bureaucracy",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Bitte füllen Sie dieses Formular aus.",
+    "en": "Please fill in this form."
+   },
+   {
+    "de": "Das Formular gibt es auch online zum Herunterladen.",
+    "en": "The form is also available online to download."
+   }
+  ]
+ },
+ {
+  "id": 466,
+  "de": "ausfüllen",
+  "lemma": "ausfüllen",
+  "en": "to fill in (a form)",
+  "ipa": "ˈaʊ̯sˌfʏlən",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "bureaucracy",
+  "notes": "trennbar; Perfekt: hat ausgefüllt",
+  "examples": [
+   {
+    "de": "Könnten Sie mir helfen, den Antrag auszufüllen?",
+    "en": "Could you help me fill in the application?"
+   },
+   {
+    "de": "Haben Sie den Anmeldebogen schon ausgefüllt?",
+    "en": "Have you filled in the registration form yet?"
+   }
+  ]
+ },
+ {
+  "id": 467,
+  "de": "unterschreiben",
+  "lemma": "unterschreiben",
+  "en": "to sign",
+  "ipa": "ʊntɐˈʃʁaɪ̯bn̩",
+  "pos": "verb",
+  "level": "A1",
+  "topic": "bureaucracy",
+  "notes": "untrennbar; Perfekt: hat unterschrieben",
+  "examples": [
+   {
+    "de": "Bitte unterschreiben Sie hier unten mit Datum.",
+    "en": "Please sign down here with the date."
+   },
+   {
+    "de": "Ich habe den Mietvertrag gestern unterschrieben.",
+    "en": "I signed the rental contract yesterday."
+   }
+  ]
+ },
+ {
+  "id": 468,
+  "de": "der Pass, ¨-e",
+  "lemma": "Pass",
+  "en": "passport",
+  "ipa": "pas",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "bureaucracy",
+  "notes": "der Reisepass",
+  "examples": [
+   {
+    "de": "Mein Pass läuft nächsten Monat ab.",
+    "en": "My passport expires next month."
+   },
+   {
+    "de": "Zeigen Sie bitte Ihren Pass an der Kontrolle.",
+    "en": "Please show your passport at the checkpoint."
+   }
+  ]
+ },
+ {
+  "id": 469,
+  "de": "der Ausweis, -e",
+  "lemma": "Ausweis",
+  "en": "ID card",
+  "ipa": "ˈaʊ̯sˌvaɪ̯s",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "bureaucracy",
+  "notes": "Personalausweis",
+  "examples": [
+   {
+    "de": "Für die Anmeldung brauchen Sie Ihren Ausweis.",
+    "en": "You need your ID card for the registration."
+   },
+   {
+    "de": "Ich habe meinen Ausweis verloren, was muss ich tun?",
+    "en": "I've lost my ID card, what do I have to do?"
+   }
+  ]
+ },
+ {
+  "id": 470,
+  "de": "die Anmeldung, -en",
+  "lemma": "Anmeldung",
+  "en": "registration; reception desk",
+  "ipa": "ˈanˌmɛldʊŋ",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "bureaucracy",
+  "notes": "sich anmelden",
+  "examples": [
+   {
+    "de": "Die Anmeldung beim Bürgeramt muss innerhalb von zwei Wochen erfolgen.",
+    "en": "Registration at the citizens' office must take place within two weeks."
+   },
+   {
+    "de": "Bitte melden Sie sich zuerst an der Anmeldung.",
+    "en": "Please check in at reception first."
+   }
+  ]
+ },
+ {
+  "id": 471,
+  "de": "das Amt, ¨-er",
+  "lemma": "Amt",
+  "en": "office, authority",
+  "ipa": "amt",
+  "pos": "noun",
+  "level": "A2",
+  "topic": "bureaucracy",
+  "notes": "Bürgeramt, Arbeitsamt, Finanzamt",
+  "examples": [
+   {
+    "de": "Ich muss morgen aufs Amt, meinen Ausweis verlängern.",
+    "en": "I have to go to the office tomorrow to renew my ID."
+   },
+   {
+    "de": "Das Amt hat nur vormittags geöffnet.",
+    "en": "The office is only open in the mornings."
+   }
+  ]
+ },
+ {
+  "id": 472,
+  "de": "das Geburtsdatum, -daten",
+  "lemma": "Geburtsdatum",
+  "en": "date of birth",
+  "ipa": "ɡəˈbʊʁtsˌdaːtʊm",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "bureaucracy",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Wie ist Ihr Geburtsdatum, bitte, Tag, Monat, Jahr?",
+    "en": "What's your date of birth, please, day, month, year?"
+   },
+   {
+    "de": "Tragen Sie hier Ihr Geburtsdatum und Ihren Geburtsort ein.",
+    "en": "Enter your date of birth and place of birth here."
+   }
+  ]
+ },
+ {
+  "id": 473,
+  "de": "die Postleitzahl, -en",
+  "lemma": "Postleitzahl",
+  "en": "postcode, ZIP code",
+  "ipa": "ˈpɔstlaɪ̯tˌtsaːl",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "bureaucracy",
+  "notes": "Abk.: PLZ",
+  "examples": [
+   {
+    "de": "Bitte geben Sie auch die Postleitzahl an.",
+    "en": "Please also give the postcode."
+   },
+   {
+    "de": "Welche Postleitzahl hat euer Viertel eigentlich?",
+    "en": "What's the postcode of your neighbourhood, actually?"
+   }
+  ]
+ },
+ {
+  "id": 474,
+  "de": "verheiratet",
+  "lemma": "verheiratet",
+  "en": "married",
+  "ipa": "fɛɐ̯ˈhaɪ̯ʁaːtət",
+  "pos": "adj",
+  "level": "A1",
+  "topic": "social_feelings",
+  "notes": "heiraten (Verb)",
+  "examples": [
+   {
+    "de": "Sind Sie verheiratet, ledig oder geschieden?",
+    "en": "Are you married, single or divorced?"
+   },
+   {
+    "de": "Wir sind seit zehn Jahren verheiratet.",
+    "en": "We've been married for ten years."
+   }
+  ]
+ },
+ {
+  "id": 475,
+  "de": "ledig",
+  "lemma": "ledig",
+  "en": "single (unmarried)",
+  "ipa": "ˈleːdɪç",
+  "pos": "adj",
+  "level": "A1",
+  "topic": "bureaucracy",
+  "notes": "Familienstand: ledig, verheiratet, geschieden, verwitwet",
+  "examples": [
+   {
+    "de": "Im Formular habe ich \"ledig\" angekreuzt.",
+    "en": "On the form I ticked \"single\"."
+   },
+   {
+    "de": "Mein Bruder ist noch ledig und wohnt allein.",
+    "en": "My brother is still single and lives alone."
+   }
+  ]
+ },
+ {
+  "id": 476,
+  "de": "geschieden",
+  "lemma": "geschieden",
+  "en": "divorced",
+  "ipa": "ɡəˈʃiːdn̩",
+  "pos": "adj",
+  "level": "A2",
+  "topic": "social_feelings",
+  "notes": "sich scheiden lassen",
+  "examples": [
+   {
+    "de": "Meine Eltern sind seit vielen Jahren geschieden.",
+    "en": "My parents have been divorced for many years."
+   },
+   {
+    "de": "Sie ist geschieden und hat zwei Kinder.",
+    "en": "She's divorced and has two children."
+   }
+  ]
+ },
+ {
+  "id": 477,
+  "de": "der Montag, -e",
+  "lemma": "Montag",
+  "en": "Monday",
+  "ipa": "ˈmoːntaːk",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "am Montag; montags = on Mondays",
+  "examples": [
+   {
+    "de": "Am Montag habe ich einen Arzttermin.",
+    "en": "On Monday I have a doctor's appointment."
+   },
+   {
+    "de": "Montags ist das Museum leider den ganzen Tag geschlossen.",
+    "en": "Unfortunately the museum is closed all day on Mondays."
+   }
+  ]
+ },
+ {
+  "id": 478,
+  "de": "der Dienstag, -e",
+  "lemma": "Dienstag",
+  "en": "Tuesday",
+  "ipa": "ˈdiːnstaːk",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Der Kurs findet jeden Dienstag statt.",
+    "en": "The course takes place every Tuesday."
+   },
+   {
+    "de": "Passt dir Dienstag um zehn für das Gespräch?",
+    "en": "Does Tuesday at ten suit you for the meeting?"
+   }
+  ]
+ },
+ {
+  "id": 479,
+  "de": "der Mittwoch, -e",
+  "lemma": "Mittwoch",
+  "en": "Wednesday",
+  "ipa": "ˈmɪtvɔx",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Am Mittwoch ist die Praxis nachmittags zu.",
+    "en": "On Wednesday the surgery is closed in the afternoon."
+   },
+   {
+    "de": "Bis Mittwoch muss der Bericht fertig sein.",
+    "en": "The report has to be finished by Wednesday."
+   }
+  ]
+ },
+ {
+  "id": 480,
+  "de": "der Donnerstag, -e",
+  "lemma": "Donnerstag",
+  "en": "Thursday",
+  "ipa": "ˈdɔnɐstaːk",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Donnerstags gehe ich immer zum Yoga.",
+    "en": "I always go to yoga on Thursdays."
+   },
+   {
+    "de": "Können wir uns am Donnerstag treffen?",
+    "en": "Can we meet on Thursday?"
+   }
+  ]
+ },
+ {
+  "id": 481,
+  "de": "der Freitag, -e",
+  "lemma": "Freitag",
+  "en": "Friday",
+  "ipa": "ˈfʁaɪ̯taːk",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Am Freitag arbeite ich nur bis eins.",
+    "en": "On Friday I only work until one."
+   },
+   {
+    "de": "Endlich Freitag, das Wochenende kann kommen!",
+    "en": "Finally Friday, bring on the weekend!"
+   }
+  ]
+ },
+ {
+  "id": 482,
+  "de": "der Samstag, -e",
+  "lemma": "Samstag",
+  "en": "Saturday",
+  "ipa": "ˈzamstaːk",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "norddt. auch: Sonnabend",
+  "examples": [
+   {
+    "de": "Am Samstag gehen wir auf den Flohmarkt.",
+    "en": "On Saturday we're going to the flea market."
+   },
+   {
+    "de": "Hat die Bank am Samstag geöffnet?",
+    "en": "Is the bank open on Saturday?"
+   }
+  ]
+ },
+ {
+  "id": 483,
+  "de": "der Sonntag, -e",
+  "lemma": "Sonntag",
+  "en": "Sunday",
+  "ipa": "ˈzɔntaːk",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Am Sonntag schlafen wir immer lange.",
+    "en": "On Sundays we always sleep in."
+   },
+   {
+    "de": "Sonntags ist in Deutschland fast alles geschlossen.",
+    "en": "On Sundays almost everything is closed in Germany."
+   }
+  ]
+ },
+ {
+  "id": 484,
+  "de": "der Januar",
+  "lemma": "Januar",
+  "en": "January",
+  "ipa": "ˈjanu̯aːɐ̯",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "Österreich: Jänner",
+  "examples": [
+   {
+    "de": "Im Januar ist es hier oft grau und kalt.",
+    "en": "In January it's often grey and cold here."
+   },
+   {
+    "de": "Mein Vertrag beginnt am ersten Januar.",
+    "en": "My contract starts on the first of January."
+   }
+  ]
+ },
+ {
+  "id": 485,
+  "de": "der Februar",
+  "lemma": "Februar",
+  "en": "February",
+  "ipa": "ˈfeːbʁu̯aːɐ̯",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Im Februar feiern wir in Köln Karneval.",
+    "en": "In February we celebrate carnival in Cologne."
+   },
+   {
+    "de": "Die Rechnung ist bis Ende Februar fällig.",
+    "en": "The invoice is due by the end of February."
+   }
+  ]
+ },
+ {
+  "id": 486,
+  "de": "der März",
+  "lemma": "März",
+  "en": "March",
+  "ipa": "mɛʁts",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Ab März wird es langsam wärmer.",
+    "en": "From March it slowly gets warmer."
+   },
+   {
+    "de": "Wir ziehen Anfang März in die neue Wohnung um.",
+    "en": "We're moving into the new flat at the beginning of March."
+   }
+  ]
+ },
+ {
+  "id": 487,
+  "de": "der April",
+  "lemma": "April",
+  "en": "April",
+  "ipa": "aˈpʁɪl",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Im April ist das Wetter oft wechselhaft.",
+    "en": "In April the weather is often changeable."
+   },
+   {
+    "de": "Mein Geburtstag ist am zwölften April.",
+    "en": "My birthday is on the twelfth of April."
+   }
+  ]
+ },
+ {
+  "id": 488,
+  "de": "der Mai",
+  "lemma": "Mai",
+  "en": "May",
+  "ipa": "maɪ̯",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Der erste Mai ist ein Feiertag.",
+    "en": "The first of May is a public holiday."
+   },
+   {
+    "de": "Im Mai blühen überall die Bäume.",
+    "en": "In May the trees are blossoming everywhere."
+   }
+  ]
+ },
+ {
+  "id": 489,
+  "de": "der Juni",
+  "lemma": "Juni",
+  "en": "June",
+  "ipa": "ˈjuːni",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "am Telefon auch: Juno",
+  "examples": [
+   {
+    "de": "Die Hochzeit meiner Schwester ist Ende Juni.",
+    "en": "My sister's wedding is at the end of June."
+   },
+   {
+    "de": "Im Juni sind die Tage am längsten.",
+    "en": "In June the days are longest."
+   }
+  ]
+ },
+ {
+  "id": 490,
+  "de": "der Juli",
+  "lemma": "Juli",
+  "en": "July",
+  "ipa": "ˈjuːli",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "am Telefon auch: Julei",
+  "examples": [
+   {
+    "de": "Im Juli fahren wir an die Ostsee.",
+    "en": "In July we're going to the Baltic."
+   },
+   {
+    "de": "Die Schulferien beginnen in Bayern erst Ende Juli.",
+    "en": "The school holidays in Bavaria only start at the end of July."
+   }
+  ]
+ },
+ {
+  "id": 491,
+  "de": "der August",
+  "lemma": "August",
+  "en": "August",
+  "ipa": "aʊ̯ˈɡʊst",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Im August ist die Stadt ziemlich leer.",
+    "en": "In August the city is quite empty."
+   },
+   {
+    "de": "Ich habe vom ersten bis zum fünfzehnten August Urlaub.",
+    "en": "I'm on holiday from the first to the fifteenth of August."
+   }
+  ]
+ },
+ {
+  "id": 492,
+  "de": "der September",
+  "lemma": "September",
+  "en": "September",
+  "ipa": "zɛpˈtɛmbɐ",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Im September beginnt das neue Schuljahr.",
+    "en": "The new school year starts in September."
+   },
+   {
+    "de": "Der Kurs läuft bis Ende September.",
+    "en": "The course runs until the end of September."
+   }
+  ]
+ },
+ {
+  "id": 493,
+  "de": "der Oktober",
+  "lemma": "Oktober",
+  "en": "October",
+  "ipa": "ɔkˈtoːbɐ",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Im Oktober ist das Oktoberfest in München.",
+    "en": "In October there's the Oktoberfest in Munich."
+   },
+   {
+    "de": "Ab Oktober gilt bei der Bahn der Winterfahrplan.",
+    "en": "The railway's winter timetable applies from October."
+   }
+  ]
+ },
+ {
+  "id": 494,
+  "de": "der November",
+  "lemma": "November",
+  "en": "November",
+  "ipa": "noˈvɛmbɐ",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Der November ist oft neblig und nass.",
+    "en": "November is often foggy and wet."
+   },
+   {
+    "de": "Die Rechnung kam erst im November.",
+    "en": "The bill only came in November."
+   }
+  ]
+ },
+ {
+  "id": 495,
+  "de": "der Dezember",
+  "lemma": "Dezember",
+  "en": "December",
+  "ipa": "deˈtsɛmbɐ",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "time_numbers",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Im Dezember gehen wir auf den Weihnachtsmarkt.",
+    "en": "In December we go to the Christmas market."
+   },
+   {
+    "de": "Am 24. Dezember feiern wir Heiligabend.",
+    "en": "On 24 December we celebrate Christmas Eve."
+   }
+  ]
+ },
+ {
+  "id": 496,
+  "de": "der Sommer, -",
+  "lemma": "Sommer",
+  "en": "summer",
+  "ipa": "ˈzɔmɐ",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "nature_weather",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Im Sommer grillen wir oft im Park.",
+    "en": "In summer we often have barbecues in the park."
+   },
+   {
+    "de": "Dieser Sommer war extrem heiß und trocken.",
+    "en": "This summer was extremely hot and dry."
+   }
+  ]
+ },
+ {
+  "id": 497,
+  "de": "der Winter, -",
+  "lemma": "Winter",
+  "en": "winter",
+  "ipa": "ˈvɪntɐ",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "nature_weather",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Im Winter brauche ich warme Stiefel.",
+    "en": "In winter I need warm boots."
+   },
+   {
+    "de": "Der Winter ist hier lang und dunkel.",
+    "en": "Winter here is long and dark."
+   }
+  ]
+ },
+ {
+  "id": 498,
+  "de": "der Frühling, -e",
+  "lemma": "Frühling",
+  "en": "spring",
+  "ipa": "ˈfʁyːlɪŋ",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "nature_weather",
+  "notes": "auch: das Frühjahr",
+  "examples": [
+   {
+    "de": "Im Frühling habe ich immer Heuschnupfen.",
+    "en": "In spring I always have hay fever."
+   },
+   {
+    "de": "Endlich ist Frühling, die Vögel singen wieder.",
+    "en": "Spring is finally here, the birds are singing again."
+   }
+  ]
+ },
+ {
+  "id": 499,
+  "de": "der Herbst, -e",
+  "lemma": "Herbst",
+  "en": "autumn, fall",
+  "ipa": "hɛʁpst",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "nature_weather",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Im Herbst fallen die Blätter von den Bäumen.",
+    "en": "In autumn the leaves fall from the trees."
+   },
+   {
+    "de": "Wir wollen im Herbst standesamtlich heiraten.",
+    "en": "We want to have a civil wedding in the autumn."
+   }
+  ]
+ },
+ {
+  "id": 500,
+  "de": "die Sonne, -n",
+  "lemma": "Sonne",
+  "en": "sun",
+  "ipa": "ˈzɔnə",
+  "pos": "noun",
+  "level": "A1",
+  "topic": "nature_weather",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Heute scheint die Sonne den ganzen Tag.",
+    "en": "The sun is shining all day today."
+   },
+   {
+    "de": "Bleib nicht zu lange in der Sonne!",
+    "en": "Don't stay out in the sun too long!"
+   }
+  ]
+ }
+]

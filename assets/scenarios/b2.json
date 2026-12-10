@@ -1,0 +1,1679 @@
+[
+  {
+    "id": "b2_anamnese_neue_praxis",
+    "level": "B2",
+    "category": "medical",
+    "title_de": "Anamnese in einer neuen Praxis",
+    "title_en": "Medical history at a new practice",
+    "role": "Lena spielt eine Internistin, Frau Doktor Yilmaz, beim Erstgespräch.",
+    "role_en": "Lena plays an internist, Dr Yilmaz, at a first consultation.",
+    "intro_de": "Du bist neu bei einer Ärztin und sie möchte deine Krankengeschichte kennenlernen. Ich bin Frau Doktor Yilmaz.",
+    "intro_en": "You're new at a doctor's and she wants to learn your medical history. I'm Dr Yilmaz.",
+    "function": "Vorerkrankungen, Allergien und Medikamente beschreiben",
+    "grammar_focus": "Passiv Perfekt, Relativsätze, Temporalangaben",
+    "turns": [
+      {
+        "caller_de": "Bevor wir anfangen: Haben Sie chronische Erkrankungen oder wurden Sie schon einmal operiert?",
+        "caller_en": "Before we start: do you have any chronic illnesses or have you ever had surgery?",
+        "hint_en": "Say you have mild asthma, and your appendix was removed when you were twelve.",
+        "model_answer_de": "Ich habe leichtes Asthma, und als ich zwölf war, wurde mir der Blinddarm entfernt.",
+        "model_answer_en": "I have mild asthma, and when I was twelve my appendix was removed.",
+        "reaction_de": "Gut, das notiere ich. Wie behandeln Sie das Asthma im Moment?",
+        "keywords": [
+          "Asthma",
+          "Blinddarm",
+          "entfernen",
+          "operieren"
+        ],
+        "tip": "Passiv Präteritum: wurde entfernt. 'mir' shows whose appendix it was, more natural than 'mein Blinddarm'."
+      },
+      {
+        "caller_de": "Welche Medikamente nehmen Sie regelmäßig?",
+        "caller_en": "Which medication do you take regularly?",
+        "hint_en": "Say you use an inhaler that your previous doctor prescribed, but only when needed, about twice a month.",
+        "model_answer_de": "Ich benutze ein Spray, das mir mein früherer Arzt verschrieben hat, aber nur bei Bedarf, etwa zweimal im Monat.",
+        "model_answer_en": "I use an inhaler that my previous doctor prescribed, but only when needed, about twice a month.",
+        "reaction_de": "Das klingt gut eingestellt. Haben Sie den Namen des Präparats dabei?",
+        "keywords": [
+          "verschreiben",
+          "bei Bedarf",
+          "Spray",
+          "Relativsatz"
+        ],
+        "tip": "Relative clause: ein Spray, das mir ... verschrieben hat. Verb at the end."
+      },
+      {
+        "caller_de": "Haben Sie Allergien, insbesondere gegen Medikamente?",
+        "caller_en": "Do you have any allergies, especially to medication?",
+        "hint_en": "Say you're allergic to penicillin; you got a rash all over your body once after taking it.",
+        "model_answer_de": "Ja, ich bin allergisch gegen Penicillin. Nach der Einnahme habe ich einmal am ganzen Körper einen Ausschlag bekommen.",
+        "model_answer_en": "Yes, I'm allergic to penicillin. Once after taking it I got a rash all over my body.",
+        "reaction_de": "Das ist sehr wichtig. Haben Sie einen Allergiepass?",
+        "keywords": [
+          "allergisch gegen",
+          "Penicillin",
+          "Ausschlag",
+          "Einnahme"
+        ],
+        "tip": "'allergisch gegen' + Akkusativ. 'nach der Einnahme' = nominal style for 'after I took it'."
+      },
+      {
+        "caller_de": "Gibt es in Ihrer Familie Erkrankungen wie Diabetes, Herzprobleme oder Krebs?",
+        "caller_en": "Are there illnesses in your family such as diabetes, heart problems or cancer?",
+        "hint_en": "Say your father has type 2 diabetes and your grandmother had a heart attack, although she was very fit.",
+        "model_answer_de": "Mein Vater hat Diabetes Typ zwei, und meine Großmutter hatte einen Herzinfarkt, obwohl sie sehr fit war.",
+        "model_answer_en": "My father has type 2 diabetes, and my grandmother had a heart attack, although she was very fit.",
+        "reaction_de": "Danke. Dann sollten wir Ihre Blutwerte regelmäßig kontrollieren.",
+        "keywords": [
+          "Diabetes",
+          "Herzinfarkt",
+          "obwohl"
+        ],
+        "tip": "'obwohl' = although; verb goes to the end of the clause."
+      },
+      {
+        "caller_de": "Ich würde vorschlagen, dass wir heute Blut abnehmen. Sind Sie nüchtern?",
+        "caller_en": "I'd suggest we take blood today. Have you eaten anything?",
+        "hint_en": "Say unfortunately not, you had breakfast. Ask whether you could come back tomorrow morning on an empty stomach.",
+        "model_answer_de": "Leider nicht, ich habe gefrühstückt. Könnte ich stattdessen morgen früh nüchtern vorbeikommen?",
+        "model_answer_en": "Unfortunately not, I had breakfast. Could I come by tomorrow morning on an empty stomach instead?",
+        "reaction_de": "Ja, das ist sogar besser. Kommen Sie einfach zwischen acht und neun.",
+        "keywords": [
+          "nüchtern",
+          "stattdessen",
+          "Blut abnehmen"
+        ],
+        "tip": "'nüchtern' = with an empty stomach (and also 'sober')."
+      }
+    ],
+    "outro_de": "Hervorragend! Deine Krankengeschichte war klar und vollständig. Das hilft jeder Ärztin.",
+    "outro_en": "Excellent! Your medical history was clear and complete. That helps any doctor."
+  },
+  {
+    "id": "b2_ueberweisung_facharzt",
+    "level": "B2",
+    "category": "medical",
+    "title_de": "Überweisung zum Facharzt",
+    "title_en": "Referral to a specialist",
+    "role": "Lena spielt deinen Hausarzt, Doktor Neumann.",
+    "role_en": "Lena plays your GP, Dr Neumann.",
+    "intro_de": "Du hast seit Wochen Probleme mit dem Knie und willst zum Orthopäden. Ich bin dein Hausarzt.",
+    "intro_en": "You've had knee problems for weeks and want to see an orthopaedist. I'm your GP.",
+    "function": "Beschwerden im Verlauf schildern, Wünsche begründen, nachhaken",
+    "grammar_focus": "Konnektoren (trotzdem, deshalb), Konjunktiv II, Passiv",
+    "turns": [
+      {
+        "caller_de": "Was kann ich heute für Sie tun?",
+        "caller_en": "What can I do for you today?",
+        "hint_en": "Say your right knee has been hurting for six weeks; you stopped jogging, but it still hasn't improved.",
+        "model_answer_de": "Mein rechtes Knie tut seit sechs Wochen weh. Ich habe mit dem Joggen aufgehört, trotzdem ist es nicht besser geworden.",
+        "model_answer_en": "My right knee has been hurting for six weeks. I stopped jogging, but it still hasn't got better.",
+        "reaction_de": "Hm, sechs Wochen ist schon recht lang. Schauen wir uns das mal an.",
+        "keywords": [
+          "Knie",
+          "aufhören mit",
+          "trotzdem"
+        ],
+        "tip": "'trotzdem' takes position 1 or the middle field, followed by the verb: trotzdem ist es ..."
+      },
+      {
+        "caller_de": "Wann sind die Schmerzen am stärksten, und ist das Knie manchmal geschwollen?",
+        "caller_en": "When is the pain worst, and is the knee sometimes swollen?",
+        "hint_en": "Say it's worst when climbing stairs, and after long walks it swells up and feels unstable.",
+        "model_answer_de": "Am schlimmsten ist es beim Treppensteigen. Nach langen Spaziergängen schwillt es an und fühlt sich instabil an.",
+        "model_answer_en": "It's worst when climbing stairs. After long walks it swells up and feels unstable.",
+        "reaction_de": "Instabil, aha. Das könnte auf eine Verletzung am Meniskus hindeuten.",
+        "keywords": [
+          "Treppensteigen",
+          "anschwellen",
+          "instabil",
+          "sich anfühlen"
+        ],
+        "tip": "'beim' + nominalised verb: beim Treppensteigen = while climbing stairs."
+      },
+      {
+        "caller_de": "Ich würde Ihnen erst einmal Physiotherapie verschreiben und abwarten.",
+        "caller_en": "I'd prescribe physiotherapy for now and wait and see.",
+        "hint_en": "Politely push for a referral: say you'd prefer to see an orthopaedist because you're afraid it could be the meniscus.",
+        "model_answer_de": "Ich wäre Ihnen dankbar, wenn Sie mich zum Orthopäden überweisen könnten. Ich habe nämlich Angst, dass es der Meniskus sein könnte.",
+        "model_answer_en": "I'd be grateful if you could refer me to an orthopaedist. I'm afraid it could be the meniscus.",
+        "reaction_de": "Das verstehe ich. Ehrlich gesagt ist eine Abklärung vermutlich sinnvoll.",
+        "keywords": [
+          "überweisen",
+          "Orthopäde",
+          "dankbar",
+          "Konjunktiv II"
+        ],
+        "tip": "'Ich wäre Ihnen dankbar, wenn ...' is a very polite way to make a request."
+      },
+      {
+        "caller_de": "Gut, ich stelle Ihnen eine Überweisung aus. Wissen Sie, dass die Wartezeiten beim Orthopäden oft lang sind?",
+        "caller_en": "Okay, I'll write you a referral. Do you know that waiting times at orthopaedists are often long?",
+        "hint_en": "Ask whether there's a way to get an appointment faster, for example an urgency code.",
+        "model_answer_de": "Gibt es eine Möglichkeit, schneller einen Termin zu bekommen, zum Beispiel mit einer dringenden Überweisung?",
+        "model_answer_en": "Is there a way to get an appointment faster, for example with an urgent referral?",
+        "reaction_de": "Ja, ich kann Ihnen einen Dringlichkeitscode geben. Dann hilft Ihnen die Terminservicestelle.",
+        "keywords": [
+          "Möglichkeit",
+          "dringend",
+          "zu + Infinitiv"
+        ],
+        "tip": "Infinitive with 'zu': Möglichkeit, einen Termin zu bekommen. Tip: the '116 117' service helps book specialist appointments."
+      },
+      {
+        "caller_de": "Mit diesem Code können Sie bei der Terminservicestelle unter eins eins sechs eins eins sieben anrufen. Bis dahin bitte das Knie schonen.",
+        "caller_en": "With this code you can call the appointment service on 116 117. Until then, please rest the knee.",
+        "hint_en": "Thank him and ask whether you're allowed to cycle in the meantime.",
+        "model_answer_de": "Vielen Dank. Darf ich in der Zwischenzeit Fahrrad fahren, oder sollte ich das lieber lassen?",
+        "model_answer_en": "Thank you. Am I allowed to cycle in the meantime, or should I rather not?",
+        "reaction_de": "Lockeres Radfahren auf ebener Strecke ist sogar gut für das Knie.",
+        "keywords": [
+          "in der Zwischenzeit",
+          "lassen",
+          "schonen"
+        ],
+        "tip": "'etwas lassen' = to refrain from something: Das solltest du lieber lassen."
+      }
+    ],
+    "outro_de": "Stark! Du hast höflich, aber bestimmt bekommen, was du brauchst.",
+    "outro_en": "Strong! You politely but firmly got what you needed."
+  },
+  {
+    "id": "b2_krankenkasse_physio",
+    "level": "B2",
+    "category": "medical",
+    "title_de": "Anruf bei der Krankenkasse",
+    "title_en": "Calling the health insurer",
+    "role": "Lena spielt einen Sachbearbeiter der Krankenkasse.",
+    "role_en": "Lena plays a health insurance clerk.",
+    "intro_de": "Du hast eine Rechnung bekommen, die du nicht verstehst. Du rufst bei deiner Krankenkasse an.",
+    "intro_en": "You got a bill you don't understand. You call your health insurer.",
+    "function": "Sachverhalt erklären, sich beschweren, Informationen einfordern",
+    "grammar_focus": "Passiv, indirekte Fragen, Konnektoren",
+    "turns": [
+      {
+        "caller_de": "Techniker Krankenkasse, mein Name ist Herr Schmidt. Wie kann ich Ihnen helfen?",
+        "caller_en": "Techniker health insurance, my name is Mr Schmidt. How can I help you?",
+        "hint_en": "Give your name and insurance number and say you received a bill from your physiotherapist that you don't understand.",
+        "model_answer_de": "Guten Tag, Alex Sharma, meine Versichertennummer ist A eins zwei drei vier. Ich habe von meiner Physiotherapeutin eine Rechnung bekommen, die ich nicht verstehe.",
+        "model_answer_en": "Hello, Alex Sharma, my insurance number is A1234. I received a bill from my physiotherapist that I don't understand.",
+        "reaction_de": "Gut, dann schauen wir uns das gemeinsam an.",
+        "keywords": [
+          "Versichertennummer",
+          "Rechnung",
+          "Physiotherapeutin"
+        ],
+        "tip": "Spell numbers and letters clearly on the phone. Germans often group numbers in pairs."
+      },
+      {
+        "caller_de": "Worum geht es auf der Rechnung genau?",
+        "caller_en": "What exactly is on the bill?",
+        "hint_en": "Say you're supposed to pay forty euros, although you were told everything would be paid by the insurance.",
+        "model_answer_de": "Ich soll vierzig Euro bezahlen, obwohl mir gesagt wurde, dass alles von der Kasse übernommen wird.",
+        "model_answer_en": "I'm supposed to pay forty euros, although I was told everything would be covered by the insurance.",
+        "reaction_de": "Ich verstehe. Das ist wahrscheinlich die gesetzliche Zuzahlung.",
+        "keywords": [
+          "obwohl",
+          "übernehmen",
+          "Passiv"
+        ],
+        "tip": "Passive with 'von': wird von der Kasse übernommen. 'Kasse' is short for Krankenkasse."
+      },
+      {
+        "caller_de": "Das ist die gesetzliche Zuzahlung: zehn Prozent der Kosten plus zehn Euro pro Verordnung.",
+        "caller_en": "That's the statutory co-payment: ten percent of the costs plus ten euros per prescription.",
+        "hint_en": "Ask whether there's an upper limit for co-payments per year.",
+        "model_answer_de": "Gibt es eine Obergrenze dafür, wie viel man pro Jahr zuzahlen muss?",
+        "model_answer_en": "Is there an upper limit for how much you have to co-pay per year?",
+        "reaction_de": "Ja, die gibt es. Gute Frage!",
+        "keywords": [
+          "Obergrenze",
+          "zuzahlen",
+          "dafür"
+        ],
+        "tip": "'dafür, wie viel ...' – a da-word can announce a following clause."
+      },
+      {
+        "caller_de": "Die Belastungsgrenze liegt bei zwei Prozent Ihres Bruttoeinkommens. Darüber hinaus können Sie sich befreien lassen.",
+        "caller_en": "The limit is two percent of your gross income. Beyond that you can get an exemption.",
+        "hint_en": "Say you didn't know that, and ask what you have to do to apply for the exemption.",
+        "model_answer_de": "Das wusste ich nicht. Was muss ich tun, um mich befreien zu lassen?",
+        "model_answer_en": "I didn't know that. What do I have to do to get an exemption?",
+        "reaction_de": "Sie sammeln einfach alle Quittungen und reichen sie mit dem Antrag ein.",
+        "keywords": [
+          "sich befreien lassen",
+          "um ... zu"
+        ],
+        "tip": "'um ... zu' expresses purpose. 'sich befreien lassen' = to get oneself exempted."
+      },
+      {
+        "caller_de": "Sammeln Sie alle Quittungen und schicken Sie sie mit dem Antrag zu uns. Das Formular finden Sie in unserer App.",
+        "caller_en": "Collect all your receipts and send them to us with the application. You'll find the form in our app.",
+        "hint_en": "Summarise what you'll do, and thank him for the clear explanation.",
+        "model_answer_de": "Also, ich sammle die Quittungen und reiche sie über die App ein. Danke für die verständliche Erklärung!",
+        "model_answer_en": "So, I'll collect the receipts and submit them via the app. Thanks for the clear explanation!",
+        "reaction_de": "Gern geschehen. Einen schönen Tag noch!",
+        "keywords": [
+          "einreichen",
+          "Quittung",
+          "verständlich"
+        ],
+        "tip": "Summarising with 'Also, ...' shows you've understood, a strong communication skill."
+      }
+    ],
+    "outro_de": "Sehr gut! Krankenkassen-Deutsch ist eine Sprache für sich, und du hast sie gemeistert.",
+    "outro_en": "Very good! Health insurance German is a language of its own, and you've mastered it."
+  },
+  {
+    "id": "b2_notaufnahme",
+    "level": "B2",
+    "category": "medical",
+    "title_de": "In der Notaufnahme",
+    "title_en": "At the emergency department",
+    "role": "Lena spielt eine Pflegekraft bei der Ersteinschätzung in der Notaufnahme.",
+    "role_en": "Lena plays a nurse doing triage at the emergency department.",
+    "intro_de": "Du bist beim Wandern gestürzt und kommst in die Notaufnahme. Ich bin die Pflegekraft, die dich zuerst einschätzt.",
+    "intro_en": "You fell while hiking and come to A and E. I'm the nurse who assesses you first.",
+    "function": "einen Unfallhergang schildern, Schmerzen einordnen",
+    "grammar_focus": "Präteritum und Plusquamperfekt, Temporalsätze mit als und nachdem",
+    "turns": [
+      {
+        "caller_de": "Hallo, ich bin Schwester Anke. Was ist passiert?",
+        "caller_en": "Hello, I'm Nurse Anke. What happened?",
+        "hint_en": "Say you slipped on a wet rock while hiking and fell on your left wrist.",
+        "model_answer_de": "Ich bin beim Wandern auf einem nassen Stein ausgerutscht und auf das linke Handgelenk gefallen.",
+        "model_answer_en": "I slipped on a wet rock while hiking and fell on my left wrist.",
+        "reaction_de": "Autsch. Zeigen Sie mal. Ja, das ist ziemlich geschwollen.",
+        "keywords": [
+          "ausrutschen",
+          "Handgelenk",
+          "fallen auf"
+        ],
+        "tip": "'fallen auf' + Akkusativ (direction): auf das Handgelenk."
+      },
+      {
+        "caller_de": "Auf einer Skala von null bis zehn, wie stark sind die Schmerzen?",
+        "caller_en": "On a scale from zero to ten, how strong is the pain?",
+        "hint_en": "Say about a seven; it gets much worse when you try to move your fingers.",
+        "model_answer_de": "Ungefähr sieben. Es wird viel schlimmer, wenn ich versuche, die Finger zu bewegen.",
+        "model_answer_en": "About a seven. It gets much worse when I try to move my fingers.",
+        "reaction_de": "Gut zu wissen. Bitte nicht mehr bewegen.",
+        "keywords": [
+          "Skala",
+          "versuchen zu",
+          "bewegen"
+        ],
+        "tip": "'versuchen, etwas zu tun' – infinitive with zu."
+      },
+      {
+        "caller_de": "Wann genau ist das passiert, und haben Sie schon etwas gegen die Schmerzen genommen?",
+        "caller_en": "When exactly did it happen, and have you already taken anything for the pain?",
+        "hint_en": "Say it happened around two hours ago; after you had got back to the car, you took an ibuprofen.",
+        "model_answer_de": "Vor etwa zwei Stunden. Nachdem ich zum Auto zurückgegangen war, habe ich eine Ibuprofen genommen.",
+        "model_answer_en": "About two hours ago. After I had walked back to the car, I took an ibuprofen.",
+        "reaction_de": "In Ordnung, das schreibe ich auf.",
+        "keywords": [
+          "nachdem",
+          "Plusquamperfekt",
+          "vor"
+        ],
+        "tip": "'nachdem' + Plusquamperfekt for the earlier action: Nachdem ich ... zurückgegangen war, ..."
+      },
+      {
+        "caller_de": "Sind Sie gegen Tetanus geimpft? Sie haben ja auch eine Schürfwunde.",
+        "caller_en": "Are you vaccinated against tetanus? You also have a graze.",
+        "hint_en": "Say you think your last tetanus shot was about eight years ago, but you're not completely sure.",
+        "model_answer_de": "Ich glaube, die letzte Tetanusimpfung war vor ungefähr acht Jahren, aber ich bin mir nicht ganz sicher.",
+        "model_answer_en": "I think my last tetanus shot was about eight years ago, but I'm not entirely sure.",
+        "reaction_de": "Dann frischen wir das sicherheitshalber auf.",
+        "keywords": [
+          "Impfung",
+          "geimpft",
+          "sich sicher sein"
+        ],
+        "tip": "'sich (Dativ) sicher sein': Ich bin mir nicht sicher."
+      },
+      {
+        "caller_de": "Wir machen gleich ein Röntgenbild. Es kann aber ein bis zwei Stunden dauern, weil heute viel los ist.",
+        "caller_en": "We'll do an X-ray shortly. But it may take one to two hours, because it's very busy today.",
+        "hint_en": "Say you understand, and ask whether you could get something for the pain while you wait.",
+        "model_answer_de": "Verstehe. Könnte ich in der Zwischenzeit vielleicht etwas gegen die Schmerzen bekommen?",
+        "model_answer_en": "I understand. Could I maybe get something for the pain in the meantime?",
+        "reaction_de": "Ja, ich bringe Ihnen gleich ein Schmerzmittel und ein Kühlpack.",
+        "keywords": [
+          "in der Zwischenzeit",
+          "Schmerzmittel",
+          "könnte"
+        ],
+        "tip": "In German emergency rooms patients are seen by urgency, not arrival time."
+      }
+    ],
+    "outro_de": "Gut gemacht! Du hast den Unfall genau und ruhig beschrieben, genau das zählt im Notfall.",
+    "outro_en": "Well done! You described the accident precisely and calmly, which is exactly what counts in an emergency."
+  },
+  {
+    "id": "b2_apotheke_wechselwirkung",
+    "level": "B2",
+    "category": "medical",
+    "title_de": "Wechselwirkungen in der Apotheke",
+    "title_en": "Drug interactions at the pharmacy",
+    "role": "Lena spielt eine Apothekerin, die genau nachfragt.",
+    "role_en": "Lena plays a pharmacist who asks detailed questions.",
+    "intro_de": "Du holst ein Antibiotikum ab und hast Fragen zur Einnahme. Ich bin die Apothekerin.",
+    "intro_en": "You're picking up an antibiotic and have questions about taking it. I'm the pharmacist.",
+    "function": "Rückfragen stellen, Bedingungen klären, Bedenken äußern",
+    "grammar_focus": "Bedingungssätze, Konjunktiv II, Passiv mit Modalverben",
+    "turns": [
+      {
+        "caller_de": "Hier ist Ihr Antibiotikum. Nehmen Sie noch andere Medikamente?",
+        "caller_en": "Here's your antibiotic. Are you taking any other medication?",
+        "hint_en": "Say you take the pill and ask whether the antibiotic could reduce its effect.",
+        "model_answer_de": "Ich nehme die Pille. Könnte das Antibiotikum die Wirkung beeinträchtigen?",
+        "model_answer_en": "I'm on the pill. Could the antibiotic affect how well it works?",
+        "reaction_de": "Gut, dass Sie fragen. Bei diesem Wirkstoff ist das tatsächlich möglich.",
+        "keywords": [
+          "Wirkung",
+          "beeinträchtigen",
+          "Pille"
+        ],
+        "tip": "'beeinträchtigen' = to impair, reduce. Useful formal verb."
+      },
+      {
+        "caller_de": "Zur Sicherheit sollten Sie bis sieben Tage nach der letzten Tablette zusätzlich verhüten.",
+        "caller_en": "To be safe, you should use additional contraception until seven days after the last tablet.",
+        "hint_en": "Ask whether the antibiotic must be taken before or after meals.",
+        "model_answer_de": "Verstanden. Muss das Antibiotikum vor oder nach dem Essen eingenommen werden?",
+        "model_answer_en": "Understood. Does the antibiotic have to be taken before or after meals?",
+        "reaction_de": "Eine Stunde vor dem Essen, und bitte nicht mit Milch.",
+        "keywords": [
+          "einnehmen",
+          "Passiv mit Modalverb",
+          "vor dem Essen"
+        ],
+        "tip": "Passive with modal: muss eingenommen werden."
+      },
+      {
+        "caller_de": "Eine Stunde vor dem Essen, mit Wasser, nicht mit Milch oder Saft.",
+        "caller_en": "One hour before meals, with water, not with milk or juice.",
+        "hint_en": "Ask what you should do if you forget a dose.",
+        "model_answer_de": "Und was mache ich, falls ich eine Einnahme vergesse?",
+        "model_answer_en": "And what do I do if I forget a dose?",
+        "reaction_de": "Dann nehmen Sie sie so bald wie möglich nach, aber nie zwei auf einmal.",
+        "keywords": [
+          "falls",
+          "vergessen",
+          "Einnahme"
+        ],
+        "tip": "'falls' = in case / if; a bit more formal than 'wenn'."
+      },
+      {
+        "caller_de": "Nehmen Sie die Tablette nach, sobald es Ihnen einfällt, aber nie zwei gleichzeitig. Und bitte bis zum Ende nehmen.",
+        "caller_en": "Take the tablet as soon as you remember, but never two at the same time. And please finish the course.",
+        "hint_en": "Ask whether you really have to finish the pack even if you already feel better after three days.",
+        "model_answer_de": "Muss ich die Packung wirklich aufbrauchen, auch wenn es mir nach drei Tagen schon besser geht?",
+        "model_answer_en": "Do I really have to finish the pack, even if I feel better after three days?",
+        "reaction_de": "Ja, unbedingt, sonst können Resistenzen entstehen.",
+        "keywords": [
+          "aufbrauchen",
+          "auch wenn",
+          "besser gehen"
+        ],
+        "tip": "'auch wenn' = even if."
+      },
+      {
+        "caller_de": "Ja, unbedingt. Sonst können Bakterien überleben und resistent werden. Haben Sie noch Fragen?",
+        "caller_en": "Yes, definitely. Otherwise bacteria can survive and become resistant. Any more questions?",
+        "hint_en": "Say no, everything is clear, and that it was more helpful than the package leaflet.",
+        "model_answer_de": "Nein, jetzt ist alles klar. Das war hilfreicher als jeder Beipackzettel!",
+        "model_answer_en": "No, everything is clear now. That was more helpful than any package leaflet!",
+        "reaction_de": "Haha, danke! Gute Besserung!",
+        "keywords": [
+          "Beipackzettel",
+          "hilfreich"
+        ],
+        "tip": "'Beipackzettel' = patient information leaflet."
+      }
+    ],
+    "outro_de": "Klasse! Du hast genau die richtigen Fragen gestellt. Sehr verantwortungsvoll.",
+    "outro_en": "Great! You asked exactly the right questions. Very responsible."
+  },
+  {
+    "id": "b2_vermieter_schimmel",
+    "level": "B2",
+    "category": "housing",
+    "title_de": "Schimmel in der Wohnung",
+    "title_en": "Mould in the flat",
+    "role": "Lena spielt einen Vermieter, Herrn Brandt, der das Problem kleinreden will.",
+    "role_en": "Lena plays a landlord, Mr Brandt, who wants to play down the problem.",
+    "intro_de": "Im Schlafzimmer ist Schimmel, und dein Vermieter meint, du lüftest falsch. Ich bin Herr Brandt. Bleib sachlich, aber hartnäckig!",
+    "intro_en": "There's mould in the bedroom, and your landlord says you're airing wrongly. I'm Mr Brandt. Stay factual but persistent!",
+    "function": "einen Mangel melden, argumentieren, Fristen setzen",
+    "grammar_focus": "Konnektoren, Konjunktiv II, Passiv",
+    "turns": [
+      {
+        "caller_de": "Brandt. Ach, Sie sind's. Was gibt's denn?",
+        "caller_en": "Brandt. Oh, it's you. What is it?",
+        "hint_en": "Say there's mould on the outer wall in the bedroom, and it has spread a lot over the last two weeks.",
+        "model_answer_de": "Im Schlafzimmer hat sich an der Außenwand Schimmel gebildet, und er hat sich in den letzten zwei Wochen stark ausgebreitet.",
+        "model_answer_en": "Mould has formed on the outer wall in the bedroom, and it has spread a lot over the last two weeks.",
+        "reaction_de": "Schimmel? Na, das liegt bestimmt am falschen Lüften.",
+        "keywords": [
+          "Schimmel",
+          "sich bilden",
+          "sich ausbreiten",
+          "Außenwand"
+        ],
+        "tip": "Reflexive verbs: sich bilden, sich ausbreiten."
+      },
+      {
+        "caller_de": "Lüften Sie denn auch richtig? Das ist meistens das Problem.",
+        "caller_en": "Are you airing the flat properly? That's usually the problem.",
+        "hint_en": "Explain that you air three times a day and heat normally; nevertheless the wall is always damp, so you think it's a structural defect.",
+        "model_answer_de": "Ich lüfte dreimal täglich und heize normal. Trotzdem ist die Wand ständig feucht, deshalb vermute ich einen baulichen Mangel.",
+        "model_answer_en": "I air three times a day and heat normally. Nevertheless the wall is constantly damp, so I suspect a structural defect.",
+        "reaction_de": "Hm, das kann ich mir eigentlich nicht vorstellen.",
+        "keywords": [
+          "lüften",
+          "feucht",
+          "trotzdem",
+          "deshalb",
+          "Mangel"
+        ],
+        "tip": "'trotzdem' and 'deshalb' are adverbs: verb comes directly after them."
+      },
+      {
+        "caller_de": "Das Haus ist doch erst vor zehn Jahren saniert worden. Das kann eigentlich nicht sein.",
+        "caller_en": "The building was only renovated ten years ago. That can't really be.",
+        "hint_en": "Suggest that he comes to look himself, or sends an expert, so the cause can be determined.",
+        "model_answer_de": "Es wäre am besten, wenn Sie sich das selbst anschauen oder einen Gutachter schicken würden, damit die Ursache geklärt wird.",
+        "model_answer_en": "It would be best if you came to look yourself or sent an expert, so that the cause can be determined.",
+        "reaction_de": "Na gut, das kann ich machen.",
+        "keywords": [
+          "Gutachter",
+          "Ursache",
+          "damit",
+          "klären"
+        ],
+        "tip": "'damit' + clause = so that (purpose with different subject)."
+      },
+      {
+        "caller_de": "Ich kann aber frühestens in drei Wochen vorbeikommen.",
+        "caller_en": "But I can come at the earliest in three weeks.",
+        "hint_en": "Say that's too late because mould is a health risk; you'd like a visit within one week, and you're documenting everything with photos.",
+        "model_answer_de": "Das ist leider zu spät, weil Schimmel gesundheitsschädlich ist. Ich bitte Sie, innerhalb einer Woche zu kommen. Ich dokumentiere alles mit Fotos.",
+        "model_answer_en": "Unfortunately that's too late, because mould is harmful to health. I'm asking you to come within a week. I'm documenting everything with photos.",
+        "reaction_de": "Fotos? Okay, okay. Ich schaue, was ich machen kann.",
+        "keywords": [
+          "gesundheitsschädlich",
+          "innerhalb",
+          "dokumentieren"
+        ],
+        "tip": "'innerhalb' + Genitiv: innerhalb einer Woche."
+      },
+      {
+        "caller_de": "Gut, ich komme nächsten Dienstag. Reicht Ihnen das?",
+        "caller_en": "Okay, I'll come next Tuesday. Is that okay for you?",
+        "hint_en": "Agree, and say you'll send him a written notice of the defect by email today as well.",
+        "model_answer_de": "Ja, das passt. Ich schicke Ihnen heute außerdem noch eine schriftliche Mängelanzeige per E-Mail.",
+        "model_answer_en": "Yes, that works. I'll also send you a written notice of defect by email today.",
+        "reaction_de": "Sie sind aber gründlich. Gut, bis Dienstag.",
+        "keywords": [
+          "Mängelanzeige",
+          "schriftlich"
+        ],
+        "tip": "A written 'Mängelanzeige' protects your right to a rent reduction (Mietminderung)."
+      }
+    ],
+    "outro_de": "Super! Sachlich, freundlich und trotzdem bestimmt. So bekommt man in Deutschland Ergebnisse.",
+    "outro_en": "Great! Factual, friendly and still firm. That's how you get results in Germany."
+  },
+  {
+    "id": "b2_nebenkostenabrechnung",
+    "level": "B2",
+    "category": "housing",
+    "title_de": "Die Nebenkostenabrechnung",
+    "title_en": "The service charge statement",
+    "role": "Lena spielt eine Mitarbeiterin der Hausverwaltung.",
+    "role_en": "Lena plays an employee of the property management.",
+    "intro_de": "Deine Nebenkostenabrechnung zeigt eine Nachzahlung von sechshundert Euro. Das kommt dir komisch vor. Ich bin von der Hausverwaltung.",
+    "intro_en": "Your service charge statement shows an additional payment of six hundred euros. That seems odd to you. I'm from the property management.",
+    "function": "Unklarheiten ansprechen, Belege verlangen, Kompromiss finden",
+    "grammar_focus": "Relativsätze, Nominalisierung, Konjunktiv II",
+    "turns": [
+      {
+        "caller_de": "Hausverwaltung Kramer, Sie sprechen mit Frau Lindner.",
+        "caller_en": "Kramer property management, you're speaking with Ms Lindner.",
+        "hint_en": "Say you've received the statement and are surprised by the high additional payment of six hundred euros.",
+        "model_answer_de": "Guten Tag, ich habe die Nebenkostenabrechnung erhalten und bin über die hohe Nachzahlung von sechshundert Euro ziemlich überrascht.",
+        "model_answer_en": "Hello, I've received the service charge statement and I'm quite surprised by the high additional payment of six hundred euros.",
+        "reaction_de": "Verstehe. Lassen Sie uns das gemeinsam durchgehen.",
+        "keywords": [
+          "Nebenkostenabrechnung",
+          "Nachzahlung",
+          "überrascht über"
+        ],
+        "tip": "'überrascht über' + Akkusativ."
+      },
+      {
+        "caller_de": "Welcher Posten ist Ihnen denn aufgefallen?",
+        "caller_en": "Which item caught your attention?",
+        "hint_en": "Say the costs for caretaker services have doubled, although nothing has changed in the building.",
+        "model_answer_de": "Die Kosten für den Hausmeisterservice haben sich verdoppelt, obwohl sich im Haus nichts verändert hat.",
+        "model_answer_en": "The costs for the caretaker service have doubled, although nothing has changed in the building.",
+        "reaction_de": "Ah, da gab es einen neuen Dienstleister.",
+        "keywords": [
+          "Posten",
+          "sich verdoppeln",
+          "Hausmeister",
+          "obwohl"
+        ],
+        "tip": "'Posten' = item on a bill or statement."
+      },
+      {
+        "caller_de": "Wir haben letztes Jahr einen neuen Dienstleister beauftragt, der etwas teurer ist.",
+        "caller_en": "Last year we hired a new service provider who is somewhat more expensive.",
+        "hint_en": "Ask if you can see the invoices on which the statement is based.",
+        "model_answer_de": "Könnte ich die Rechnungen einsehen, auf denen die Abrechnung beruht?",
+        "model_answer_en": "Could I inspect the invoices on which the statement is based?",
+        "reaction_de": "Natürlich, Sie haben ein Recht auf Belegeinsicht.",
+        "keywords": [
+          "einsehen",
+          "beruhen auf",
+          "Relativsatz mit Präposition"
+        ],
+        "tip": "Relative clause with preposition: die Rechnungen, auf denen die Abrechnung beruht."
+      },
+      {
+        "caller_de": "Sie können gern einen Termin zur Belegeinsicht in unserem Büro machen.",
+        "caller_en": "You're welcome to make an appointment to inspect the documents at our office.",
+        "hint_en": "Say that would be good; meanwhile ask whether you could pay the amount in instalments, in case it turns out to be correct.",
+        "model_answer_de": "Das wäre gut. Und falls der Betrag stimmt, könnte ich ihn in Raten zahlen?",
+        "model_answer_en": "That would be good. And if the amount is correct, could I pay it in instalments?",
+        "reaction_de": "Ratenzahlung ist grundsätzlich möglich, ja.",
+        "keywords": [
+          "Betrag",
+          "in Raten zahlen",
+          "falls"
+        ],
+        "tip": "'in Raten' = in instalments; 'Ratenzahlung' = payment by instalments."
+      },
+      {
+        "caller_de": "Ja, drei Raten wären möglich. Und Ihre monatliche Vorauszahlung erhöhen wir um fünfzig Euro.",
+        "caller_en": "Yes, three instalments would be possible. And we'll increase your monthly advance payment by fifty euros.",
+        "hint_en": "Say you'll agree to the instalments, but you'd like to wait for the document inspection before the increase.",
+        "model_answer_de": "Mit den Raten bin ich einverstanden. Mit der Erhöhung würde ich aber gern bis nach der Belegeinsicht warten.",
+        "model_answer_en": "I agree to the instalments. But I'd like to wait with the increase until after the document inspection.",
+        "reaction_de": "Das ist nachvollziehbar. Dann machen wir das so.",
+        "keywords": [
+          "einverstanden sein mit",
+          "Erhöhung",
+          "Belegeinsicht"
+        ],
+        "tip": "'einverstanden sein mit' + Dativ = to agree to."
+      }
+    ],
+    "outro_de": "Sehr souverän! Du hast nicht einfach bezahlt, sondern deine Rechte genutzt.",
+    "outro_en": "Very confident! You didn't just pay, you used your rights."
+  },
+  {
+    "id": "b2_auslaenderbehoerde",
+    "level": "B2",
+    "category": "bureaucracy",
+    "title_de": "Bei der Ausländerbehörde",
+    "title_en": "At the immigration office",
+    "role": "Lena spielt eine Sachbearbeiterin beim Landesamt für Einwanderung.",
+    "role_en": "Lena plays a caseworker at the State Office for Immigration.",
+    "intro_de": "Dein Aufenthaltstitel läuft bald ab und du hast noch keinen Termin bekommen. Ich bin die Sachbearbeiterin.",
+    "intro_en": "Your residence permit expires soon and you haven't got an appointment yet. I'm the caseworker.",
+    "function": "ein dringendes Anliegen sachlich vortragen, Folgen erfragen",
+    "grammar_focus": "Passiv, Konjunktiv II, Nominalstil (leicht)",
+    "turns": [
+      {
+        "caller_de": "Landesamt für Einwanderung, guten Tag. Worum geht es?",
+        "caller_en": "State Office for Immigration, hello. What is it about?",
+        "hint_en": "Say your residence permit expires in three weeks, and you've applied online for an extension but haven't heard back.",
+        "model_answer_de": "Mein Aufenthaltstitel läuft in drei Wochen ab. Ich habe die Verlängerung online beantragt, aber noch keine Rückmeldung bekommen.",
+        "model_answer_en": "My residence permit expires in three weeks. I applied for the extension online but haven't heard back yet.",
+        "reaction_de": "Ja, wir haben leider gerade sehr lange Bearbeitungszeiten.",
+        "keywords": [
+          "Aufenthaltstitel",
+          "ablaufen",
+          "Verlängerung",
+          "beantragen"
+        ],
+        "tip": "'ablaufen' = to expire (documents)."
+      },
+      {
+        "caller_de": "Haben Sie eine Eingangsbestätigung für Ihren Antrag erhalten?",
+        "caller_en": "Did you receive a confirmation of receipt for your application?",
+        "hint_en": "Say yes, you received it by email two months ago.",
+        "model_answer_de": "Ja, die Eingangsbestätigung wurde mir vor zwei Monaten per E-Mail geschickt.",
+        "model_answer_en": "Yes, the confirmation of receipt was sent to me by email two months ago.",
+        "reaction_de": "Sehr gut, dann ist Ihr Antrag rechtzeitig eingegangen.",
+        "keywords": [
+          "Eingangsbestätigung",
+          "Passiv Präteritum"
+        ],
+        "tip": "Passive with dative person: wurde mir geschickt."
+      },
+      {
+        "caller_de": "Da Sie rechtzeitig beantragt haben, gilt Ihr Aufenthalt als erlaubt. Das nennt man Fiktionswirkung.",
+        "caller_en": "Since you applied in time, your stay counts as permitted. That's called the fictional effect.",
+        "hint_en": "Ask whether you'll get a document for that, because you want to travel to your home country next month.",
+        "model_answer_de": "Bekomme ich darüber ein Dokument? Ich würde nämlich nächsten Monat gern in mein Heimatland reisen.",
+        "model_answer_en": "Will I get a document for that? I'd like to travel to my home country next month, you see.",
+        "reaction_de": "Gut, dass Sie das ansprechen. Für Reisen brauchen Sie eine Fiktionsbescheinigung.",
+        "keywords": [
+          "Dokument",
+          "reisen",
+          "Heimatland"
+        ],
+        "tip": "Always ask about travel before leaving Germany while an extension is pending!"
+      },
+      {
+        "caller_de": "Für Reisen brauchen Sie eine Fiktionsbescheinigung. Ohne die könnte es bei der Wiedereinreise Probleme geben.",
+        "caller_en": "For travel you need a fictional certificate. Without it there could be problems on re-entry.",
+        "hint_en": "Ask how you can get this certificate as quickly as possible.",
+        "model_answer_de": "Wie kann ich diese Bescheinigung möglichst schnell bekommen?",
+        "model_answer_en": "How can I get this certificate as quickly as possible?",
+        "reaction_de": "Ich kann Ihnen eine per Post zuschicken lassen.",
+        "keywords": [
+          "Bescheinigung",
+          "möglichst schnell"
+        ],
+        "tip": "'möglichst' + adjective = as ... as possible."
+      },
+      {
+        "caller_de": "Ich veranlasse, dass Ihnen die Bescheinigung zugeschickt wird. Das dauert etwa zehn Tage.",
+        "caller_en": "I'll arrange for the certificate to be sent to you. That takes about ten days.",
+        "hint_en": "Thank her, and ask her to confirm that your address on file is still correct.",
+        "model_answer_de": "Vielen Dank! Könnten Sie bitte kurz prüfen, ob meine Adresse bei Ihnen noch aktuell ist?",
+        "model_answer_en": "Thank you very much! Could you please quickly check whether my address is still up to date in your records?",
+        "reaction_de": "Gute Idee. Ja, Lindenstraße zwölf, das stimmt.",
+        "keywords": [
+          "prüfen",
+          "aktuell",
+          "ob"
+        ],
+        "tip": "Double-checking details on the phone is very normal in German administration."
+      }
+    ],
+    "outro_de": "Sehr gut! Behördendeutsch ist schwer, aber du bist ruhig und klar geblieben.",
+    "outro_en": "Very good! Bureaucratic German is hard, but you stayed calm and clear."
+  },
+  {
+    "id": "b2_reklamation_waschmaschine",
+    "level": "B2",
+    "category": "shopping",
+    "title_de": "Reklamation: Waschmaschine",
+    "title_en": "Complaint: washing machine",
+    "role": "Lena spielt einen Mitarbeiter im Kundenservice eines Elektronikmarkts.",
+    "role_en": "Lena plays a customer service agent at an electronics retailer.",
+    "intro_de": "Deine neue Waschmaschine ist nach zwei Monaten kaputt. Du rufst den Kundenservice an. Ich versuche, dich abzuwimmeln!",
+    "intro_en": "Your new washing machine broke after two months. You call customer service. I'll try to fob you off!",
+    "function": "reklamieren, auf Rechte bestehen, Forderungen stellen",
+    "grammar_focus": "Passiv, Konnektoren, Konjunktiv II",
+    "turns": [
+      {
+        "caller_de": "Kundenservice, mein Name ist Herr Wolf. Was kann ich für Sie tun?",
+        "caller_en": "Customer service, my name is Mr Wolf. What can I do for you?",
+        "hint_en": "Say you bought a washing machine two months ago and since yesterday it stops in the middle of the programme.",
+        "model_answer_de": "Ich habe vor zwei Monaten bei Ihnen eine Waschmaschine gekauft. Seit gestern bleibt sie mitten im Programm stehen.",
+        "model_answer_en": "I bought a washing machine from you two months ago. Since yesterday it stops in the middle of the programme.",
+        "reaction_de": "Oh, das ist ärgerlich. Haben Sie die Bestellnummer?",
+        "keywords": [
+          "stehen bleiben",
+          "mitten in",
+          "Programm"
+        ],
+        "tip": "'mitten im Programm' = right in the middle of the programme."
+      },
+      {
+        "caller_de": "Da wenden Sie sich am besten direkt an den Hersteller.",
+        "caller_en": "It's best to contact the manufacturer directly about that.",
+        "hint_en": "Say that as far as you know, the shop is responsible within the statutory warranty period, not the manufacturer.",
+        "model_answer_de": "Soweit ich weiß, sind innerhalb der gesetzlichen Gewährleistung Sie als Händler zuständig, nicht der Hersteller.",
+        "model_answer_en": "As far as I know, within the statutory warranty period you as the retailer are responsible, not the manufacturer.",
+        "reaction_de": "Hm, ja, das ist richtig. Entschuldigen Sie.",
+        "keywords": [
+          "soweit ich weiß",
+          "Gewährleistung",
+          "zuständig",
+          "Händler"
+        ],
+        "tip": "Gewährleistung (statutory, two years, from the seller) is different from Garantie (voluntary, from the manufacturer)."
+      },
+      {
+        "caller_de": "Wir könnten einen Techniker schicken. Der nächste freie Termin wäre in drei Wochen.",
+        "caller_en": "We could send a technician. The next available appointment would be in three weeks.",
+        "hint_en": "Say three weeks is unacceptable because you have two small children; you'd prefer a replacement device.",
+        "model_answer_de": "Drei Wochen sind für mich nicht akzeptabel, weil ich zwei kleine Kinder habe. Mir wäre ein Austauschgerät lieber.",
+        "model_answer_en": "Three weeks isn't acceptable for me, because I have two small children. I'd prefer a replacement unit.",
+        "reaction_de": "Verstehe. Ich schaue, was ich tun kann.",
+        "keywords": [
+          "akzeptabel",
+          "Austauschgerät",
+          "lieber"
+        ],
+        "tip": "'Mir wäre ... lieber' = I'd prefer ... (Konjunktiv II, polite)."
+      },
+      {
+        "caller_de": "Ein Austausch ist möglich, aber Sie müssten die alte Maschine selbst zur Filiale bringen.",
+        "caller_en": "An exchange is possible, but you'd have to bring the old machine to the store yourself.",
+        "hint_en": "Say that's not realistic without a car; ask whether the old machine could be picked up when the new one is delivered.",
+        "model_answer_de": "Das ist ohne Auto nicht machbar. Könnte die alte Maschine nicht bei der Lieferung der neuen abgeholt werden?",
+        "model_answer_en": "That's not doable without a car. Couldn't the old machine be picked up when the new one is delivered?",
+        "reaction_de": "Gute Idee, das lässt sich einrichten.",
+        "keywords": [
+          "machbar",
+          "abholen",
+          "Lieferung",
+          "Passiv mit Modalverb"
+        ],
+        "tip": "Passive with Konjunktiv II modal: Könnte ... abgeholt werden?"
+      },
+      {
+        "caller_de": "In Ordnung. Wir liefern die neue Maschine am Freitag und nehmen die alte mit. Passt das?",
+        "caller_en": "All right. We'll deliver the new machine on Friday and take the old one away. Does that suit you?",
+        "hint_en": "Accept, and ask for a written confirmation including a reference number.",
+        "model_answer_de": "Ja, das passt. Bitte schicken Sie mir eine schriftliche Bestätigung mit Vorgangsnummer.",
+        "model_answer_en": "Yes, that works. Please send me a written confirmation with a reference number.",
+        "reaction_de": "Mache ich sofort. Entschuldigen Sie die Unannehmlichkeiten.",
+        "keywords": [
+          "Bestätigung",
+          "Vorgangsnummer"
+        ],
+        "tip": "'Vorgangsnummer' or 'Aktenzeichen' = case or reference number."
+      }
+    ],
+    "outro_de": "Respekt! Du kennst deine Rechte und hast dich nicht abwimmeln lassen.",
+    "outro_en": "Respect! You know your rights and didn't let yourself be fobbed off."
+  },
+  {
+    "id": "b2_handyvertrag_kuendigen",
+    "level": "B2",
+    "category": "shopping",
+    "title_de": "Den Handyvertrag kündigen",
+    "title_en": "Cancelling a mobile contract",
+    "role": "Lena spielt eine Mitarbeiterin der Kundenrückgewinnung, die dich unbedingt halten will.",
+    "role_en": "Lena plays a customer retention agent who desperately wants to keep you.",
+    "intro_de": "Du willst deinen Handyvertrag kündigen. Ich arbeite in der Kundenrückgewinnung und werde alles versuchen, dich zu überreden!",
+    "intro_en": "You want to cancel your phone contract. I work in customer retention and I'll try everything to persuade you!",
+    "function": "kündigen, Angebote ablehnen, auf einer Entscheidung bestehen",
+    "grammar_focus": "Konnektoren (zwar ... aber), Konjunktiv II, Begründungen",
+    "turns": [
+      {
+        "caller_de": "Guten Tag, Sie möchten uns verlassen? Darf ich fragen, warum?",
+        "caller_en": "Hello, you'd like to leave us? May I ask why?",
+        "hint_en": "Say you want to cancel your contract on the next possible date, because you found a cheaper offer.",
+        "model_answer_de": "Ich möchte meinen Vertrag zum nächstmöglichen Termin kündigen, weil ich ein günstigeres Angebot gefunden habe.",
+        "model_answer_en": "I'd like to cancel my contract at the earliest possible date because I've found a cheaper offer.",
+        "reaction_de": "Oh, schade. Vielleicht kann ich Ihnen ja noch etwas anbieten.",
+        "keywords": [
+          "kündigen",
+          "zum nächstmöglichen Termin",
+          "günstiger"
+        ],
+        "tip": "'zum nächstmöglichen Termin' – the standard formula for cancellations."
+      },
+      {
+        "caller_de": "Ich könnte Ihnen zehn Gigabyte zusätzlich geben, ganz ohne Aufpreis!",
+        "caller_en": "I could give you ten extra gigabytes, completely free of charge!",
+        "hint_en": "Say that's a nice offer, but you don't need more data; the price is what matters to you.",
+        "model_answer_de": "Das ist zwar ein nettes Angebot, aber ich brauche nicht mehr Datenvolumen. Für mich zählt nur der Preis.",
+        "model_answer_en": "That's a nice offer, but I don't need more data. For me only the price counts.",
+        "reaction_de": "Verstehe, dann schauen wir uns mal den Preis an.",
+        "keywords": [
+          "zwar ... aber",
+          "zählen",
+          "Angebot"
+        ],
+        "tip": "'zwar ..., aber ...' concedes a point and then contradicts it."
+      },
+      {
+        "caller_de": "Ich könnte Ihnen den Tarif für sechs Monate fünf Euro günstiger machen.",
+        "caller_en": "I could make the plan five euros cheaper for six months.",
+        "hint_en": "Say that's only temporary; the other provider is permanently eight euros cheaper, so you'll stick with your decision.",
+        "model_answer_de": "Das gilt ja nur vorübergehend. Der andere Anbieter ist dauerhaft acht Euro günstiger, deshalb bleibe ich bei meiner Entscheidung.",
+        "model_answer_en": "That's only temporary. The other provider is permanently eight euros cheaper, so I'm sticking with my decision.",
+        "reaction_de": "Hm, da kann ich leider nicht mithalten.",
+        "keywords": [
+          "vorübergehend",
+          "dauerhaft",
+          "bleiben bei"
+        ],
+        "tip": "'bei etwas bleiben' = to stick with something."
+      },
+      {
+        "caller_de": "Schade. Möchten Sie Ihre Rufnummer mitnehmen?",
+        "caller_en": "Pity. Would you like to keep your phone number?",
+        "hint_en": "Say yes, you'd like to port your number, and ask what you need to do for that.",
+        "model_answer_de": "Ja, ich möchte meine Nummer mitnehmen. Was muss ich dafür tun?",
+        "model_answer_en": "Yes, I'd like to take my number with me. What do I need to do for that?",
+        "reaction_de": "Das beantragt am besten Ihr neuer Anbieter, wir geben die Nummer dann frei.",
+        "keywords": [
+          "Rufnummer",
+          "mitnehmen",
+          "dafür"
+        ],
+        "tip": "Porting your number is called 'Rufnummernmitnahme'."
+      },
+      {
+        "caller_de": "Ihr neuer Anbieter kümmert sich darum. Ihre Kündigung ist damit eingegangen.",
+        "caller_en": "Your new provider will take care of it. Your cancellation has been received.",
+        "hint_en": "Ask for a written confirmation of the cancellation stating the end date of the contract.",
+        "model_answer_de": "Ich hätte gern eine schriftliche Kündigungsbestätigung, in der das Vertragsende genannt wird.",
+        "model_answer_en": "I'd like a written confirmation of cancellation that states the end date of the contract.",
+        "reaction_de": "Die bekommen Sie in den nächsten Tagen per E-Mail.",
+        "keywords": [
+          "Kündigungsbestätigung",
+          "Vertragsende",
+          "Relativsatz"
+        ],
+        "tip": "Relative clause with preposition: in der ... genannt wird."
+      }
+    ],
+    "outro_de": "Ha! Du hast dich nicht überreden lassen. Freundlich, aber konsequent, perfekt.",
+    "outro_en": "Ha! You didn't let yourself be persuaded. Friendly but firm, perfect."
+  },
+  {
+    "id": "b2_bewerbungsgespraech",
+    "level": "B2",
+    "category": "work",
+    "title_de": "Das Bewerbungsgespräch",
+    "title_en": "The job interview",
+    "role": "Lena spielt Frau Richter, Personalleiterin eines Logistikunternehmens.",
+    "role_en": "Lena plays Ms Richter, HR manager of a logistics company.",
+    "intro_de": "Heute hast du ein Vorstellungsgespräch für eine Stelle als Projektkoordinator. Ich bin die Personalleiterin. Viel Erfolg!",
+    "intro_en": "Today you have a job interview for a project coordinator position. I'm the HR manager. Good luck!",
+    "function": "sich präsentieren, Stärken und Schwächen darstellen, Rückfragen stellen",
+    "grammar_focus": "Perfekt und Präteritum, Relativsätze, Konjunktiv II",
+    "turns": [
+      {
+        "caller_de": "Schön, dass Sie da sind. Erzählen Sie doch bitte kurz etwas über sich.",
+        "caller_en": "Nice that you're here. Please tell me a bit about yourself.",
+        "hint_en": "Say you studied business administration and have worked for four years in project management, most recently at a company that organises international shipments.",
+        "model_answer_de": "Ich habe Betriebswirtschaft studiert und arbeite seit vier Jahren im Projektmanagement, zuletzt bei einer Firma, die internationale Transporte organisiert.",
+        "model_answer_en": "I studied business administration and have worked in project management for four years, most recently at a company that organises international shipments.",
+        "reaction_de": "Interessant, das passt ja gut zu uns.",
+        "keywords": [
+          "studieren",
+          "zuletzt",
+          "Relativsatz",
+          "Projektmanagement"
+        ],
+        "tip": "'zuletzt' = most recently. Keep the self-introduction short: education, experience, link to the job."
+      },
+      {
+        "caller_de": "Warum möchten Sie gerade bei uns arbeiten?",
+        "caller_en": "Why do you want to work for us in particular?",
+        "hint_en": "Say you're impressed by their focus on sustainable logistics, and you'd like to contribute your experience.",
+        "model_answer_de": "Mich beeindruckt, dass Sie so stark auf nachhaltige Logistik setzen. Da würde ich meine Erfahrung gern einbringen.",
+        "model_answer_en": "I'm impressed that you focus so strongly on sustainable logistics. I'd like to contribute my experience there.",
+        "reaction_de": "Freut mich, dass Sie sich informiert haben.",
+        "keywords": [
+          "beeindrucken",
+          "setzen auf",
+          "einbringen",
+          "nachhaltig"
+        ],
+        "tip": "'setzen auf' + Akkusativ = to focus on, to bet on."
+      },
+      {
+        "caller_de": "Was würden Sie als Ihre größte Schwäche bezeichnen?",
+        "caller_en": "What would you call your greatest weakness?",
+        "hint_en": "Say you sometimes find it hard to delegate tasks, but you've learned to trust your team more.",
+        "model_answer_de": "Es fällt mir manchmal schwer, Aufgaben abzugeben. Inzwischen habe ich aber gelernt, meinem Team mehr zu vertrauen.",
+        "model_answer_en": "I sometimes find it hard to delegate tasks. But in the meantime I've learned to trust my team more.",
+        "reaction_de": "Eine ehrliche Antwort, das schätze ich.",
+        "keywords": [
+          "schwerfallen",
+          "abgeben",
+          "vertrauen",
+          "inzwischen"
+        ],
+        "tip": "'Es fällt mir schwer, ... zu ...' = I find it hard to ..."
+      },
+      {
+        "caller_de": "Erzählen Sie mir von einer schwierigen Situation im Job und wie Sie sie gelöst haben.",
+        "caller_en": "Tell me about a difficult situation at work and how you solved it.",
+        "hint_en": "Say a supplier once went bankrupt shortly before a deadline; you found a replacement within two days, so the project was finished on time.",
+        "model_answer_de": "Einmal ist kurz vor einer Deadline ein Lieferant insolvent gegangen. Ich habe innerhalb von zwei Tagen Ersatz gefunden, sodass das Projekt pünktlich abgeschlossen wurde.",
+        "model_answer_en": "Once a supplier went bankrupt just before a deadline. I found a replacement within two days, so the project was completed on time.",
+        "reaction_de": "Beeindruckend, so etwas brauchen wir hier.",
+        "keywords": [
+          "Lieferant",
+          "insolvent",
+          "Ersatz",
+          "sodass"
+        ],
+        "tip": "'sodass' = so that (result). 'Deadline' is commonly used in German offices; 'Frist' is the formal word."
+      },
+      {
+        "caller_de": "Haben Sie noch Fragen an uns?",
+        "caller_en": "Do you have any questions for us?",
+        "hint_en": "Ask how the onboarding is structured, and whether there's the possibility of working from home two days a week.",
+        "model_answer_de": "Ja, wie ist die Einarbeitung strukturiert? Und gäbe es die Möglichkeit, zwei Tage pro Woche im Homeoffice zu arbeiten?",
+        "model_answer_en": "Yes, how is the onboarding structured? And would it be possible to work from home two days a week?",
+        "reaction_de": "Gute Fragen. Die Einarbeitung dauert drei Monate mit einem Paten, und Homeoffice ist bei uns bis zu drei Tage möglich.",
+        "keywords": [
+          "Einarbeitung",
+          "gäbe es",
+          "Möglichkeit"
+        ],
+        "tip": "Always prepare questions. 'Gäbe es die Möglichkeit, ...?' is a polite, indirect request."
+      }
+    ],
+    "outro_de": "Hervorragend! Wenn das echt gewesen wäre, hättest du den Job wahrscheinlich.",
+    "outro_en": "Excellent! If that had been real, you'd probably have got the job."
+  },
+  {
+    "id": "b2_meeting_statusupdate",
+    "level": "B2",
+    "category": "work",
+    "title_de": "Statusbericht im Teammeeting",
+    "title_en": "Status update in a team meeting",
+    "role": "Lena spielt deine Teamleiterin, die das Wochenmeeting leitet.",
+    "role_en": "Lena plays your team leader, who runs the weekly meeting.",
+    "intro_de": "Wochenmeeting! Du sollst über dein Projekt berichten, und leider gibt es Verzögerungen. Ich bin die Teamleiterin.",
+    "intro_en": "Weekly meeting! You have to report on your project, and unfortunately there are delays. I'm the team leader.",
+    "function": "berichten, Probleme erklären, Lösungen vorschlagen",
+    "grammar_focus": "Passiv, Konnektoren (da, deshalb, sodass), Futur",
+    "turns": [
+      {
+        "caller_de": "So, wie ist der Stand bei der neuen Kundendatenbank?",
+        "caller_en": "So, what's the status of the new customer database?",
+        "hint_en": "Say the data migration has been completed, but testing has been delayed.",
+        "model_answer_de": "Die Datenmigration ist abgeschlossen, allerdings haben sich die Tests verzögert.",
+        "model_answer_en": "The data migration is complete, however the testing has been delayed.",
+        "reaction_de": "Oh. Woran liegt das?",
+        "keywords": [
+          "Stand",
+          "abschließen",
+          "sich verzögern",
+          "allerdings"
+        ],
+        "tip": "'allerdings' = however; softer than 'aber' and can stand in the middle of the sentence."
+      },
+      {
+        "caller_de": "Woran liegt die Verzögerung?",
+        "caller_en": "What's the reason for the delay?",
+        "hint_en": "Explain that, since two colleagues were ill, fewer tests could be carried out than planned.",
+        "model_answer_de": "Da zwei Kollegen krank waren, konnten weniger Tests durchgeführt werden als geplant.",
+        "model_answer_en": "Since two colleagues were ill, fewer tests could be carried out than planned.",
+        "reaction_de": "Verstehe, das war ja auch eine Grippewelle.",
+        "keywords": [
+          "da",
+          "durchführen",
+          "Passiv mit Modalverb",
+          "als geplant"
+        ],
+        "tip": "'da' = since/as (known reason), often at the start of a sentence."
+      },
+      {
+        "caller_de": "Und was bedeutet das für den Starttermin?",
+        "caller_en": "And what does that mean for the launch date?",
+        "hint_en": "Say that the launch will probably be postponed by one week, unless you get support from another team.",
+        "model_answer_de": "Der Start wird sich voraussichtlich um eine Woche verschieben, es sei denn, wir bekommen Unterstützung von einem anderen Team.",
+        "model_answer_en": "The launch will probably be postponed by a week, unless we get support from another team.",
+        "reaction_de": "Hm, eine Woche ist schwierig, der Kunde wartet.",
+        "keywords": [
+          "voraussichtlich",
+          "sich verschieben um",
+          "es sei denn"
+        ],
+        "tip": "'es sei denn' = unless; it's followed by a main clause."
+      },
+      {
+        "caller_de": "Welche Lösung schlagen Sie vor?",
+        "caller_en": "What solution do you suggest?",
+        "hint_en": "Suggest that two people from the QA team help for three days, so that the original date could be kept.",
+        "model_answer_de": "Ich schlage vor, dass uns zwei Leute aus der Qualitätssicherung drei Tage lang helfen. Dann könnten wir den ursprünglichen Termin halten.",
+        "model_answer_en": "I suggest that two people from quality assurance help us for three days. Then we could keep the original date.",
+        "reaction_de": "Das klingt machbar. Ich spreche mit dem QS-Team.",
+        "keywords": [
+          "vorschlagen",
+          "Qualitätssicherung",
+          "ursprünglich",
+          "halten"
+        ],
+        "tip": "'einen Termin halten' = to keep a deadline."
+      },
+      {
+        "caller_de": "Gut. Können Sie bis Freitag eine kurze Zusammenfassung an alle schicken?",
+        "caller_en": "Good. Can you send everyone a short summary by Friday?",
+        "hint_en": "Agree, and say you'll also include the updated schedule.",
+        "model_answer_de": "Ja, klar. Ich schicke die Zusammenfassung zusammen mit dem aktualisierten Zeitplan herum.",
+        "model_answer_en": "Yes, sure. I'll send round the summary together with the updated schedule.",
+        "reaction_de": "Perfekt, danke. Dann zum nächsten Punkt.",
+        "keywords": [
+          "Zusammenfassung",
+          "aktualisiert",
+          "Zeitplan"
+        ],
+        "tip": "'herumschicken' = to send round (to everyone)."
+      }
+    ],
+    "outro_de": "Sehr professionell! Problem benannt, Ursache erklärt, Lösung vorgeschlagen. Genau so.",
+    "outro_en": "Very professional! Problem named, cause explained, solution suggested. Exactly right."
+  },
+  {
+    "id": "b2_elternabend_kita",
+    "level": "B2",
+    "category": "daily_life",
+    "title_de": "Elternabend in der Kita",
+    "title_en": "Parents' evening at the daycare",
+    "role": "Lena spielt eine Erzieherin, die den Elternabend leitet.",
+    "role_en": "Lena plays a nursery teacher leading the parents' evening.",
+    "intro_de": "Beim Elternabend in der Kita wird über neue Regeln diskutiert. Ich bin die Erzieherin. Bring dich ein!",
+    "intro_en": "At the daycare parents' evening, new rules are being discussed. I'm the nursery teacher. Get involved!",
+    "function": "Stellung nehmen, Bedenken äußern, Kompromisse vorschlagen",
+    "grammar_focus": "einerseits ... andererseits, Konjunktiv II, Relativsätze",
+    "turns": [
+      {
+        "caller_de": "Wir überlegen, die Abholzeit von siebzehn auf sechzehn Uhr vorzuverlegen, weil uns Personal fehlt. Was sagen Sie dazu?",
+        "caller_en": "We're considering moving pick-up time from five to four pm because we're short of staff. What do you think?",
+        "hint_en": "Say on the one hand you understand the staff shortage, on the other hand many parents work until five.",
+        "model_answer_de": "Einerseits verstehe ich, dass Personal fehlt. Andererseits arbeiten viele Eltern bis siebzehn Uhr.",
+        "model_answer_en": "On the one hand I understand that there's a staff shortage. On the other hand many parents work until five.",
+        "reaction_de": "Ja, das haben wir befürchtet.",
+        "keywords": [
+          "einerseits",
+          "andererseits",
+          "Personal",
+          "fehlen"
+        ],
+        "tip": "'einerseits ... andererseits' – each part is followed directly by the verb."
+      },
+      {
+        "caller_de": "Haben Sie eine Idee, wie wir das lösen könnten?",
+        "caller_en": "Do you have an idea how we could solve this?",
+        "hint_en": "Suggest a late group for children whose parents can prove they work longer.",
+        "model_answer_de": "Man könnte eine Spätgruppe für Kinder einrichten, deren Eltern nachweislich länger arbeiten.",
+        "model_answer_en": "One could set up a late group for children whose parents can prove they work longer.",
+        "reaction_de": "Interessanter Vorschlag. Das müssten wir mit der Leitung besprechen.",
+        "keywords": [
+          "einrichten",
+          "deren",
+          "nachweislich"
+        ],
+        "tip": "'deren' = whose (plural or feminine relative pronoun, Genitiv)."
+      },
+      {
+        "caller_de": "Ein anderes Thema: Einige Eltern wünschen sich, dass die Kinder mehr draußen sind, auch bei Regen.",
+        "caller_en": "Another topic: some parents want the children to be outside more, even when it rains.",
+        "hint_en": "Say you're in favour, as long as the children have matching rain clothes; you could also donate some for families who can't afford them.",
+        "model_answer_de": "Ich bin dafür, solange die Kinder passende Regenkleidung haben. Wir könnten auch Sachen für Familien spenden, die sich das nicht leisten können.",
+        "model_answer_en": "I'm in favour, as long as the children have suitable rain clothes. We could also donate things for families who can't afford them.",
+        "reaction_de": "Was für eine schöne Idee!",
+        "keywords": [
+          "dafür sein",
+          "solange",
+          "sich leisten",
+          "spenden"
+        ],
+        "tip": "'solange' = as long as. 'sich etwas leisten können' = to be able to afford something."
+      },
+      {
+        "caller_de": "Und wer würde die Spendenaktion organisieren?",
+        "caller_en": "And who would organise the donation drive?",
+        "hint_en": "Volunteer, and suggest putting up a list in the entrance hall.",
+        "model_answer_de": "Das kann ich gern übernehmen. Wir könnten eine Liste im Eingangsbereich aufhängen.",
+        "model_answer_en": "I'm happy to take that on. We could hang a list up in the entrance area.",
+        "reaction_de": "Wunderbar, vielen Dank für Ihr Engagement!",
+        "keywords": [
+          "übernehmen",
+          "aufhängen",
+          "Eingangsbereich"
+        ],
+        "tip": "'Das kann ich übernehmen' = I can take care of that."
+      },
+      {
+        "caller_de": "Gibt es sonst noch Anliegen von Ihrer Seite?",
+        "caller_en": "Are there any other concerns from your side?",
+        "hint_en": "Say your son sometimes comes home hungry, and ask whether there's a snack in the afternoon.",
+        "model_answer_de": "Mein Sohn kommt manchmal hungrig nach Hause. Gibt es nachmittags eigentlich noch einen Snack?",
+        "model_answer_en": "My son sometimes comes home hungry. Is there actually a snack in the afternoon?",
+        "reaction_de": "Ja, um fünfzehn Uhr gibt es Obst und Brot. Ich achte darauf, dass er auch etwas isst.",
+        "keywords": [
+          "Anliegen",
+          "hungrig",
+          "nachmittags"
+        ],
+        "tip": "In Kitas the afternoon snack is often called 'Vesper' (in the east) or 'Nachmittagssnack'."
+      }
+    ],
+    "outro_de": "Toll! Du hast dich konstruktiv eingebracht. Solche Eltern wünscht sich jede Kita.",
+    "outro_en": "Great! You contributed constructively. Every daycare wishes for parents like that."
+  },
+  {
+    "id": "b2_bahn_fahrgastrechte",
+    "level": "B2",
+    "category": "travel",
+    "title_de": "Fahrgastrechte und Zugausfall",
+    "title_en": "Passenger rights and a cancelled train",
+    "role": "Lena spielt einen Mitarbeiter der Bahn-Hotline.",
+    "role_en": "Lena plays a Deutsche Bahn hotline agent.",
+    "intro_de": "Dein Nachtzug ist ausgefallen und du musstest ein Hotel bezahlen. Jetzt willst du dein Geld zurück. Ich bin an der Hotline.",
+    "intro_en": "Your night train was cancelled and you had to pay for a hotel. Now you want your money back. I'm on the hotline.",
+    "function": "einen Sachverhalt chronologisch schildern, Ansprüche geltend machen",
+    "grammar_focus": "Plusquamperfekt, Passiv, Konjunktiv II der Vergangenheit",
+    "turns": [
+      {
+        "caller_de": "Servicehotline, guten Tag. Wie kann ich Ihnen helfen?",
+        "caller_en": "Service hotline, hello. How can I help you?",
+        "hint_en": "Say your last train from Frankfurt to Berlin was cancelled last night without replacement, so you had to stay overnight in a hotel.",
+        "model_answer_de": "Mein letzter Zug von Frankfurt nach Berlin ist gestern Abend ersatzlos ausgefallen, sodass ich im Hotel übernachten musste.",
+        "model_answer_en": "My last train from Frankfurt to Berlin was cancelled without replacement last night, so I had to stay in a hotel.",
+        "reaction_de": "Das tut mir leid. Haben Sie die Hotelrechnung aufbewahrt?",
+        "keywords": [
+          "ersatzlos",
+          "ausfallen",
+          "übernachten",
+          "sodass"
+        ],
+        "tip": "'ausfallen' = to be cancelled (train, class, event)."
+      },
+      {
+        "caller_de": "Hat Ihnen das Personal vor Ort eine Alternative angeboten?",
+        "caller_en": "Did the staff on site offer you an alternative?",
+        "hint_en": "Say no; by the time the train was cancelled, the information desk had already closed.",
+        "model_answer_de": "Nein. Als der Zug gestrichen wurde, hatte der Infoschalter schon geschlossen.",
+        "model_answer_en": "No. When the train was cancelled, the information desk had already closed.",
+        "reaction_de": "Verstehe, das ist natürlich ungünstig.",
+        "keywords": [
+          "streichen",
+          "Plusquamperfekt",
+          "Infoschalter"
+        ],
+        "tip": "Plusquamperfekt for the earlier event: hatte schon geschlossen."
+      },
+      {
+        "caller_de": "Die Hotelkosten werden in angemessener Höhe erstattet. Was hat das Zimmer gekostet?",
+        "caller_en": "Hotel costs are reimbursed up to a reasonable amount. How much did the room cost?",
+        "hint_en": "Say ninety-five euros, and that you took the cheapest room available near the station.",
+        "model_answer_de": "Fünfundneunzig Euro. Ich habe das günstigste Zimmer genommen, das in Bahnhofsnähe noch frei war.",
+        "model_answer_en": "Ninety-five euros. I took the cheapest room that was still available near the station.",
+        "reaction_de": "Das ist auf jeden Fall angemessen.",
+        "keywords": [
+          "erstatten",
+          "angemessen",
+          "Bahnhofsnähe"
+        ],
+        "tip": "Superlative + relative clause: das günstigste Zimmer, das ... frei war."
+      },
+      {
+        "caller_de": "Und Ihre Ankunft war dann heute Morgen?",
+        "caller_en": "And you arrived this morning, then?",
+        "hint_en": "Say yes, you arrived over twelve hours late, so you'd also like compensation for the ticket.",
+        "model_answer_de": "Ja, ich bin über zwölf Stunden zu spät angekommen. Deshalb möchte ich auch eine Entschädigung für das Ticket beantragen.",
+        "model_answer_en": "Yes, I arrived over twelve hours late. So I'd also like to apply for compensation for the ticket.",
+        "reaction_de": "Bei über zwei Stunden bekommen Sie fünfzig Prozent des Fahrpreises.",
+        "keywords": [
+          "Entschädigung",
+          "beantragen",
+          "zu spät"
+        ],
+        "tip": "EU passenger rights: 25 percent from 60 minutes, 50 percent from 120 minutes delay."
+      },
+      {
+        "caller_de": "Reichen Sie bitte beides zusammen über das Online-Formular ein, mit der Hotelrechnung als Anhang.",
+        "caller_en": "Please submit both together via the online form, with the hotel bill as an attachment.",
+        "hint_en": "Ask how long processing usually takes, and say you'd have preferred to be home on time.",
+        "model_answer_de": "Wie lange dauert die Bearbeitung ungefähr? Ehrlich gesagt wäre ich lieber pünktlich zu Hause gewesen.",
+        "model_answer_en": "Roughly how long does processing take? Honestly, I'd rather have been home on time.",
+        "reaction_de": "Das verstehe ich nur zu gut. Meistens dauert es zwei bis vier Wochen.",
+        "keywords": [
+          "Bearbeitung",
+          "wäre ... gewesen"
+        ],
+        "tip": "Konjunktiv II past: Ich wäre lieber ... gewesen = I'd rather have been ..."
+      }
+    ],
+    "outro_de": "Super! Du kennst jetzt deine Fahrgastrechte und kannst sie auch einfordern.",
+    "outro_en": "Great! You now know your passenger rights and can claim them."
+  },
+  {
+    "id": "b2_homeoffice_debatte",
+    "level": "B2",
+    "category": "opinion",
+    "title_de": "Homeoffice: Fluch oder Segen?",
+    "title_en": "Working from home: curse or blessing?",
+    "role": "Lena ist deine Freundin. Ihre Firma will das Homeoffice abschaffen, und sie ist dafür.",
+    "role_en": "Lena is your friend. Her company wants to abolish working from home, and she's in favour.",
+    "intro_de": "Meine Firma will, dass alle wieder ins Büro kommen. Ich finde das eigentlich gut! Mal sehen, ob du mich vom Gegenteil überzeugst.",
+    "intro_en": "My company wants everyone back in the office. I actually think that's good! Let's see if you can convince me otherwise.",
+    "function": "Argumente abwägen, Gegenargumente entkräften, Kompromiss aushandeln",
+    "grammar_focus": "Konnektoren, Konjunktiv II, Nominalisierung",
+    "turns": [
+      {
+        "caller_de": "Im Büro ist die Zusammenarbeit einfach besser. Man redet mehr miteinander.",
+        "caller_en": "Collaboration is simply better in the office. People talk to each other more.",
+        "hint_en": "Concede the point, but say that at home you can concentrate much better because there are fewer interruptions.",
+        "model_answer_de": "Da ist schon etwas dran. Allerdings kann ich mich zu Hause viel besser konzentrieren, weil ich seltener unterbrochen werde.",
+        "model_answer_en": "There's something to that. However, I can concentrate much better at home because I get interrupted less often.",
+        "reaction_de": "Hm, okay, im Großraumbüro ist es echt laut.",
+        "keywords": [
+          "Da ist etwas dran",
+          "allerdings",
+          "unterbrechen",
+          "sich konzentrieren"
+        ],
+        "tip": "'Da ist (schon) etwas dran' = there's some truth in that."
+      },
+      {
+        "caller_de": "Aber viele Leute arbeiten zu Hause doch weniger. Die machen nebenbei Wäsche!",
+        "caller_en": "But many people work less at home. They do laundry on the side!",
+        "hint_en": "Disagree: studies show productivity often doesn't fall; besides, in the office people also spend a lot of time at the coffee machine.",
+        "model_answer_de": "Das sehe ich anders. Studien zeigen, dass die Produktivität oft nicht sinkt. Außerdem verbringt man im Büro auch viel Zeit an der Kaffeemaschine.",
+        "model_answer_en": "I see it differently. Studies show that productivity often doesn't drop. Besides, in the office people also spend a lot of time at the coffee machine.",
+        "reaction_de": "Haha, ertappt! Ich trinke echt viel Kaffee im Büro.",
+        "keywords": [
+          "Produktivität",
+          "sinken",
+          "verbringen",
+          "außerdem"
+        ],
+        "tip": "Support your opinion with evidence: 'Studien zeigen, dass ...'."
+      },
+      {
+        "caller_de": "Und was ist mit neuen Kollegen? Die lernen doch im Homeoffice niemanden kennen.",
+        "caller_en": "And what about new colleagues? They don't get to know anyone when working from home.",
+        "hint_en": "Admit that's a valid point; new employees should spend more time in the office at first.",
+        "model_answer_de": "Das ist ein berechtigter Einwand. Neue Mitarbeiter sollten in der Anfangszeit tatsächlich öfter im Büro sein.",
+        "model_answer_en": "That's a valid objection. New employees should indeed be in the office more often at the beginning.",
+        "reaction_de": "Siehst du! Also bin ich doch nicht ganz im Unrecht.",
+        "keywords": [
+          "berechtigter Einwand",
+          "Anfangszeit",
+          "tatsächlich"
+        ],
+        "tip": "Acknowledging good counter-arguments makes you more convincing, not less."
+      },
+      {
+        "caller_de": "Okay, aber was wäre denn dein idealer Kompromiss?",
+        "caller_en": "Okay, but what would your ideal compromise be?",
+        "hint_en": "Suggest a hybrid model: two fixed office days for the whole team, and the rest flexible.",
+        "model_answer_de": "Ein hybrides Modell wäre ideal: zwei feste Bürotage für das ganze Team, den Rest der Woche flexibel.",
+        "model_answer_en": "A hybrid model would be ideal: two fixed office days for the whole team, the rest of the week flexible.",
+        "reaction_de": "Feste Teamtage, das ist eigentlich clever.",
+        "keywords": [
+          "hybrid",
+          "Kompromiss",
+          "fest",
+          "flexibel"
+        ],
+        "tip": "'wäre' + adjective is a soft way to propose something."
+      },
+      {
+        "caller_de": "Also gut, du hast mich halb überzeugt. Was ist für dich persönlich das wichtigste Argument?",
+        "caller_en": "All right, you've half convinced me. What's the most important argument for you personally?",
+        "hint_en": "Say for you it's the time you save: without commuting you gain over an hour a day.",
+        "model_answer_de": "Für mich ist es die Zeitersparnis. Ohne Pendeln gewinne ich über eine Stunde am Tag.",
+        "model_answer_en": "For me it's the time saved. Without commuting I gain over an hour a day.",
+        "reaction_de": "Eine Stunde am Tag, das ist echt viel. Ich überlege es mir noch mal!",
+        "keywords": [
+          "Zeitersparnis",
+          "Pendeln",
+          "gewinnen"
+        ],
+        "tip": "Nominal style: 'die Zeitersparnis' instead of 'dass ich Zeit spare'."
+      }
+    ],
+    "outro_de": "Sehr gut argumentiert! Du hast Gegenargumente ernst genommen und trotzdem überzeugt.",
+    "outro_en": "Very well argued! You took counter-arguments seriously and still convinced me."
+  },
+  {
+    "id": "b2_stadt_oder_land",
+    "level": "B2",
+    "category": "opinion",
+    "title_de": "Leben in der Stadt oder auf dem Land?",
+    "title_en": "Life in the city or the countryside?",
+    "role": "Lena ist deine Freundin. Sie überlegt, aus Berlin aufs Land nach Brandenburg zu ziehen.",
+    "role_en": "Lena is your friend. She's thinking about moving from Berlin to the countryside in Brandenburg.",
+    "intro_de": "Ich habe ein altes Haus in Brandenburg gesehen, total günstig. Soll ich aufs Land ziehen? Hilf mir beim Abwägen!",
+    "intro_en": "I saw an old house in Brandenburg, really cheap. Should I move to the countryside? Help me weigh it up!",
+    "function": "Vor- und Nachteile abwägen, raten, Bedingungen formulieren",
+    "grammar_focus": "Konjunktiv II (An deiner Stelle würde ich...), Konnektoren",
+    "turns": [
+      {
+        "caller_de": "Das Haus kostet weniger als eine Zweizimmerwohnung in Berlin. Ist das nicht verlockend?",
+        "caller_en": "The house costs less than a two-room flat in Berlin. Isn't that tempting?",
+        "hint_en": "Say it does sound tempting, but ask how she'd get to work without a car.",
+        "model_answer_de": "Das klingt wirklich verlockend. Aber wie würdest du ohne Auto zur Arbeit kommen?",
+        "model_answer_en": "That really sounds tempting. But how would you get to work without a car?",
+        "reaction_de": "Gute Frage. Der Bus fährt nur alle zwei Stunden.",
+        "keywords": [
+          "verlockend",
+          "würdest",
+          "ohne Auto"
+        ],
+        "tip": "Konjunktiv II for hypothetical situations: Wie würdest du ...?"
+      },
+      {
+        "caller_de": "Der Bus fährt nur alle zwei Stunden. Aber ich könnte ja hauptsächlich im Homeoffice arbeiten.",
+        "caller_en": "The bus only runs every two hours. But I could mainly work from home.",
+        "hint_en": "Say that works only if the internet is fast enough; in many villages it's still very slow.",
+        "model_answer_de": "Das funktioniert aber nur, wenn das Internet schnell genug ist. In vielen Dörfern ist es immer noch sehr langsam.",
+        "model_answer_en": "But that only works if the internet is fast enough. In many villages it's still very slow.",
+        "reaction_de": "Oh, daran habe ich gar nicht gedacht. Ich frage mal nach Glasfaser.",
+        "keywords": [
+          "schnell genug",
+          "Dorf",
+          "immer noch"
+        ],
+        "tip": "'Adjektiv + genug' – the word 'genug' comes after the adjective."
+      },
+      {
+        "caller_de": "Und was wären für dich die größten Vorteile vom Landleben?",
+        "caller_en": "And what would be the biggest advantages of country life for you?",
+        "hint_en": "Say the peace and nature, and that you'd have more space for less money.",
+        "model_answer_de": "Für mich wären es die Ruhe und die Natur. Außerdem hätte man für weniger Geld viel mehr Platz.",
+        "model_answer_en": "For me it would be the peace and the nature. Also, you'd have much more space for less money.",
+        "reaction_de": "Genau! Und einen Garten für Tomaten!",
+        "keywords": [
+          "Vorteil",
+          "Ruhe",
+          "Natur",
+          "Platz"
+        ],
+        "tip": "'hätte' and 'wäre' are the most important Konjunktiv II forms."
+      },
+      {
+        "caller_de": "Aber ich hätte Angst, dass ich da einsam werde. Alle meine Freunde sind in Berlin.",
+        "caller_en": "But I'd be afraid of getting lonely there. All my friends are in Berlin.",
+        "hint_en": "Say that's understandable, but in villages there are often clubs where you can quickly meet people.",
+        "model_answer_de": "Das ist verständlich. Allerdings gibt es auf dem Dorf oft Vereine, in denen man schnell Leute kennenlernt.",
+        "model_answer_en": "That's understandable. However, in villages there are often clubs where you quickly meet people.",
+        "reaction_de": "Stimmt, die freiwillige Feuerwehr! Ich als Feuerwehrfrau, haha.",
+        "keywords": [
+          "verständlich",
+          "Verein",
+          "in denen",
+          "kennenlernen"
+        ],
+        "tip": "'Verein' = club or association. German village life often revolves around them."
+      },
+      {
+        "caller_de": "Also, was würdest du an meiner Stelle machen?",
+        "caller_en": "So, what would you do in my position?",
+        "hint_en": "Advise her: in her place you'd rent something there for a few months first, before buying.",
+        "model_answer_de": "An deiner Stelle würde ich erst mal ein paar Monate dort zur Miete wohnen, bevor ich etwas kaufe.",
+        "model_answer_en": "In your position I'd rent there for a few months first, before buying anything.",
+        "reaction_de": "Das ist ein sehr vernünftiger Rat. Danke dir!",
+        "keywords": [
+          "an deiner Stelle",
+          "zur Miete wohnen",
+          "bevor"
+        ],
+        "tip": "'An deiner Stelle würde ich ...' = If I were you, I'd ..."
+      }
+    ],
+    "outro_de": "Klasse! Du hast abgewogen und einen klugen Rat gegeben. Sehr B2!",
+    "outro_en": "Great! You weighed things up and gave wise advice. Very B2!"
+  },
+  {
+    "id": "b2_nachbar_laerm",
+    "level": "B2",
+    "category": "social",
+    "title_de": "Ärger mit dem Nachbarn",
+    "title_en": "Trouble with the neighbour",
+    "role": "Lena spielt deinen Nachbarn, Herrn Kowalski, der oft spät nachts laut Musik hört.",
+    "role_en": "Lena plays your neighbour, Mr Kowalski, who often plays loud music late at night.",
+    "intro_de": "Dein Nachbar ist nachts oft laut. Du klingelst bei ihm, um das freundlich anzusprechen. Ich bin Herr Kowalski.",
+    "intro_en": "Your neighbour is often loud at night. You ring his doorbell to raise it in a friendly way. I'm Mr Kowalski.",
+    "function": "Kritik höflich anbringen, auf Ausreden reagieren, eine Vereinbarung treffen",
+    "grammar_focus": "Konjunktiv II, Modalpartikeln, wenn-Sätze",
+    "turns": [
+      {
+        "caller_de": "Ja? Ach, hallo. Was gibt's?",
+        "caller_en": "Yes? Oh, hi. What's up?",
+        "hint_en": "Introduce yourself as the neighbour from below and say you'd like to briefly talk about something that's been bothering you.",
+        "model_answer_de": "Hallo, ich wohne direkt unter Ihnen. Hätten Sie kurz Zeit? Es gibt etwas, das mich in letzter Zeit ein bisschen stört.",
+        "model_answer_en": "Hi, I live right below you. Do you have a moment? There's something that's been bothering me a bit lately.",
+        "reaction_de": "Oh, äh, klar. Worum geht's?",
+        "keywords": [
+          "stören",
+          "in letzter Zeit",
+          "hätten Sie"
+        ],
+        "tip": "Start gently: 'ein bisschen' and 'Hätten Sie kurz Zeit?' soften criticism."
+      },
+      {
+        "caller_de": "Worum geht's denn?",
+        "caller_en": "What's it about?",
+        "hint_en": "Say that in the last few weeks the music has often been very loud after midnight, and you can't sleep because you start work early.",
+        "model_answer_de": "In den letzten Wochen war die Musik nach Mitternacht oft sehr laut. Ich kann dann nicht schlafen, weil ich früh anfangen muss.",
+        "model_answer_en": "In the last few weeks the music has often been very loud after midnight. I can't sleep then, because I have to start early.",
+        "reaction_de": "Oh, echt? Das war mir gar nicht bewusst.",
+        "keywords": [
+          "Mitternacht",
+          "laut",
+          "früh anfangen"
+        ],
+        "tip": "Use 'Ich'-statements: describe the effect on you, not accusations."
+      },
+      {
+        "caller_de": "Ach, das ist doch nicht so schlimm. Ich höre ja nur ein bisschen Musik.",
+        "caller_en": "Oh, it's not that bad. I'm only listening to a bit of music.",
+        "hint_en": "Stay polite but clear: the building is old and sound carries a lot; and from ten pm it's officially quiet time.",
+        "model_answer_de": "Das glaube ich Ihnen gern, aber das Haus ist hellhörig. Und ab zweiundzwanzig Uhr gilt ja eigentlich die Nachtruhe.",
+        "model_answer_en": "I believe you, but the building is poorly soundproofed. And from ten pm quiet hours actually apply.",
+        "reaction_de": "Ja, okay, das stimmt natürlich.",
+        "keywords": [
+          "hellhörig",
+          "Nachtruhe",
+          "gelten"
+        ],
+        "tip": "'hellhörig' = thin-walled, sound travels easily. 'Nachtruhe' usually 10 pm to 6 am."
+      },
+      {
+        "caller_de": "Okay, okay. Aber am Wochenende will ich auch mal feiern dürfen.",
+        "caller_en": "Okay, okay. But at weekends I want to be allowed to party sometimes.",
+        "hint_en": "Propose a compromise: at weekends no problem, as long as he lets you know in advance; on weekdays please turn it down after ten.",
+        "model_answer_de": "Am Wochenende ist das kein Problem, solange Sie vorher kurz Bescheid sagen. Unter der Woche wäre ich aber dankbar, wenn Sie ab zehn leiser machen würden.",
+        "model_answer_en": "At weekends that's no problem, as long as you let me know beforehand. But on weekdays I'd be grateful if you'd turn it down from ten.",
+        "reaction_de": "Das ist fair. So machen wir das.",
+        "keywords": [
+          "Bescheid sagen",
+          "unter der Woche",
+          "leiser machen",
+          "solange"
+        ],
+        "tip": "'Bescheid sagen' = to let someone know."
+      },
+      {
+        "caller_de": "Tut mir leid wegen der letzten Wochen. Wollen wir vielleicht Nummern austauschen?",
+        "caller_en": "Sorry about the last few weeks. Shall we maybe exchange numbers?",
+        "hint_en": "Accept the apology, agree, and say that way you can just text each other if something comes up.",
+        "model_answer_de": "Kein Problem, danke für Ihr Verständnis. Gute Idee, dann können wir uns einfach schreiben, wenn etwas ist.",
+        "model_answer_en": "No problem, thanks for your understanding. Good idea, then we can just text each other if anything comes up.",
+        "reaction_de": "Super. Und zur nächsten Party lade ich Sie ein!",
+        "keywords": [
+          "Verständnis",
+          "austauschen",
+          "wenn etwas ist"
+        ],
+        "tip": "'wenn etwas ist' = if anything comes up; very colloquial and common."
+      }
+    ],
+    "outro_de": "Sehr diplomatisch! Aus einem Konflikt ist fast eine Freundschaft geworden.",
+    "outro_en": "Very diplomatic! A conflict almost turned into a friendship."
+  },
+  {
+    "id": "b2_funktion_unterbrechen",
+    "level": "B2",
+    "category": "functions",
+    "title_de": "Höflich unterbrechen und das Wort ergreifen",
+    "title_en": "Interrupting politely and taking the floor",
+    "role": "Lena spielt eine Kollegin, die in Meetings gern lange redet.",
+    "role_en": "Lena plays a colleague who likes to talk at length in meetings.",
+    "intro_de": "Ich bin heute die Kollegin, die nie aufhört zu reden. Du übst, wie man höflich unterbricht und zum Punkt kommt!",
+    "intro_en": "Today I'm the colleague who never stops talking. You'll practise how to interrupt politely and get to the point!",
+    "function": "unterbrechen, das Wort ergreifen, zum Thema zurückführen, sich nicht unterbrechen lassen",
+    "grammar_focus": "Redemittel, Konjunktiv II, Modalpartikeln",
+    "turns": [
+      {
+        "caller_de": "Und dann habe ich mir gedacht, wir könnten das Budget ja auch noch für die Weihnachtsfeier nutzen, und außerdem müssten wir mal über die Kaffeemaschine reden, die ist nämlich...",
+        "caller_en": "And then I thought we could also use the budget for the Christmas party, and besides we'd need to talk about the coffee machine, because it's...",
+        "hint_en": "Interrupt politely: sorry to interrupt, but you'd like to add something briefly about the budget.",
+        "model_answer_de": "Entschuldigung, wenn ich kurz unterbreche, aber ich würde gern etwas zum Budget ergänzen.",
+        "model_answer_en": "Sorry to interrupt briefly, but I'd like to add something about the budget.",
+        "reaction_de": "Oh, ja, natürlich, bitte.",
+        "keywords": [
+          "unterbrechen",
+          "ergänzen",
+          "Entschuldigung, wenn"
+        ],
+        "tip": "'Entschuldigung, wenn ich kurz unterbreche, aber ...' is the classic polite interruption."
+      },
+      {
+        "caller_de": "Ja, bitte, was wolltest du sagen?",
+        "caller_en": "Yes, please, what did you want to say?",
+        "hint_en": "Say the budget is already completely planned for the new software licences.",
+        "model_answer_de": "Das Budget ist bereits komplett für die neuen Softwarelizenzen eingeplant.",
+        "model_answer_en": "The budget is already completely allocated to the new software licences.",
+        "reaction_de": "Ach so, das wusste ich nicht. Aber die Weihnachtsfeier ist doch auch wichtig, ich meine, letztes Jahr...",
+        "keywords": [
+          "bereits",
+          "einplanen",
+          "Lizenz"
+        ],
+        "tip": "Keep interruptions short and factual, then hand back the floor."
+      },
+      {
+        "caller_de": "Aber die Weihnachtsfeier ist doch auch wichtig, ich meine, letztes Jahr war das Essen so schlecht, und dann...",
+        "caller_en": "But the Christmas party is important too, I mean, last year the food was so bad, and then...",
+        "hint_en": "Steer back to the topic: that's a good point, but suggest discussing it at the end and returning to the agenda.",
+        "model_answer_de": "Das ist ein guter Punkt, aber vielleicht könnten wir das am Ende besprechen und erst mal zur Tagesordnung zurückkommen?",
+        "model_answer_en": "That's a good point, but maybe we could discuss it at the end and return to the agenda first?",
+        "reaction_de": "Hm, ja, du hast recht. Wo waren wir?",
+        "keywords": [
+          "zurückkommen zu",
+          "Tagesordnung",
+          "am Ende"
+        ],
+        "tip": "'Lass uns / Könnten wir ... zur Tagesordnung zurückkommen?' – steering back to the topic."
+      },
+      {
+        "caller_de": "Wo waren wir? Ach ja, die Lizenzen. Also ich finde, wir brauchen gar nicht so viele, weil...",
+        "caller_en": "Where were we? Oh yes, the licences. Well, I think we don't need that many, because...",
+        "hint_en": "Before she continues, say you'd like to finish your point first: the licences are needed for the whole team.",
+        "model_answer_de": "Darf ich meinen Gedanken kurz zu Ende führen? Die Lizenzen brauchen wir für das gesamte Team.",
+        "model_answer_en": "May I finish my thought briefly? We need the licences for the whole team.",
+        "reaction_de": "Oh, entschuldige, sprich ruhig weiter.",
+        "keywords": [
+          "zu Ende führen",
+          "Gedanke",
+          "gesamt"
+        ],
+        "tip": "'Darf ich das kurz zu Ende führen?' – how to keep the floor."
+      },
+      {
+        "caller_de": "Okay. Hast du sonst noch etwas?",
+        "caller_en": "Okay. Anything else?",
+        "hint_en": "Say just one more thing: you'd suggest deciding on it by Friday.",
+        "model_answer_de": "Nur noch eine Sache: Ich würde vorschlagen, dass wir bis Freitag eine Entscheidung treffen.",
+        "model_answer_en": "Just one more thing: I'd suggest that we make a decision by Friday.",
+        "reaction_de": "Einverstanden. Und jetzt zur Kaffeemaschine!",
+        "keywords": [
+          "eine Entscheidung treffen",
+          "vorschlagen"
+        ],
+        "tip": "'eine Entscheidung treffen' = to make a decision (not 'machen')."
+      }
+    ],
+    "outro_de": "Super! Du hast dich durchgesetzt, ohne unhöflich zu sein. Das ist eine Kunst.",
+    "outro_en": "Great! You asserted yourself without being rude. That's an art."
+  },
+  {
+    "id": "b2_funktion_argumentieren",
+    "level": "B2",
+    "category": "functions",
+    "title_de": "Argumentieren, einschränken, Beispiele geben",
+    "title_en": "Arguing, qualifying, giving examples",
+    "role": "Lena ist Moderatorin einer kleinen Podcast-Diskussion über Fleischkonsum.",
+    "role_en": "Lena is the host of a small podcast discussion about meat consumption.",
+    "intro_de": "Willkommen in meinem Podcast! Heute geht's um Fleisch. Ich will strukturierte Argumente hören, mit Beispielen und Einschränkungen.",
+    "intro_en": "Welcome to my podcast! Today it's about meat. I want to hear structured arguments, with examples and qualifications.",
+    "function": "Argumente strukturieren, Beispiele anführen, einschränken, Schlussfolgerungen ziehen",
+    "grammar_focus": "Redemittel: erstens, zweitens, zum Beispiel, das gilt allerdings nur, daraus folgt",
+    "turns": [
+      {
+        "caller_de": "Sollte Fleisch in Deutschland teurer werden? Was ist Ihre Position?",
+        "caller_en": "Should meat become more expensive in Germany? What's your position?",
+        "hint_en": "State your position clearly: yes, you're in favour, mainly for two reasons.",
+        "model_answer_de": "Ich bin grundsätzlich dafür, und zwar vor allem aus zwei Gründen.",
+        "model_answer_en": "I'm basically in favour, mainly for two reasons.",
+        "reaction_de": "Da bin ich gespannt. Welche sind das?",
+        "keywords": [
+          "grundsätzlich",
+          "und zwar",
+          "Grund"
+        ],
+        "tip": "'und zwar' introduces a specification: namely."
+      },
+      {
+        "caller_de": "Welche Gründe sind das?",
+        "caller_en": "What are those reasons?",
+        "hint_en": "Firstly, animal welfare would improve; secondly, the environment would benefit, for example through less methane.",
+        "model_answer_de": "Erstens würde sich das Tierwohl verbessern. Zweitens würde die Umwelt profitieren, zum Beispiel durch weniger Methan.",
+        "model_answer_en": "Firstly, animal welfare would improve. Secondly, the environment would benefit, for example through less methane.",
+        "reaction_de": "Klar strukturiert! Aber was ist mit Familien, die wenig Geld haben?",
+        "keywords": [
+          "erstens",
+          "zweitens",
+          "profitieren",
+          "zum Beispiel"
+        ],
+        "tip": "Listing with erstens, zweitens, drittens makes arguments easy to follow."
+      },
+      {
+        "caller_de": "Aber trifft das nicht vor allem Familien mit wenig Geld?",
+        "caller_en": "But doesn't that hit families with little money above all?",
+        "hint_en": "Qualify your position: that's a real problem; it only works if low-income households get financial support.",
+        "model_answer_de": "Das ist ein echtes Problem. Das funktioniert allerdings nur, wenn Haushalte mit geringem Einkommen finanziell entlastet werden.",
+        "model_answer_en": "That's a real problem. However, it only works if low-income households get financial relief.",
+        "reaction_de": "Eine wichtige Einschränkung.",
+        "keywords": [
+          "Einschränkung",
+          "entlasten",
+          "geringes Einkommen",
+          "allerdings nur"
+        ],
+        "tip": "Qualifying: 'Das gilt allerdings nur, wenn ...' / 'Das funktioniert nur unter der Bedingung, dass ...'."
+      },
+      {
+        "caller_de": "Gibt es Länder, in denen so etwas schon funktioniert?",
+        "caller_en": "Are there countries where something like this already works?",
+        "hint_en": "Say you're not an expert, but as far as you know, some countries already have similar taxes on unhealthy products, like sugar.",
+        "model_answer_de": "Ich bin kein Experte, aber soweit ich weiß, gibt es in einigen Ländern schon ähnliche Steuern auf ungesunde Produkte, etwa auf Zucker.",
+        "model_answer_en": "I'm not an expert, but as far as I know some countries already have similar taxes on unhealthy products, such as sugar.",
+        "reaction_de": "Guter Vergleich, die Zuckersteuer in Großbritannien zum Beispiel.",
+        "keywords": [
+          "soweit ich weiß",
+          "ähnlich",
+          "etwa",
+          "Steuer auf"
+        ],
+        "tip": "Hedge when unsure: 'soweit ich weiß', 'ich bin kein Experte, aber ...'."
+      },
+      {
+        "caller_de": "Fassen Sie Ihre Position zum Schluss bitte in einem Satz zusammen.",
+        "caller_en": "To finish, please summarise your position in one sentence.",
+        "hint_en": "Conclude: meat should be more expensive, provided that it's socially fair.",
+        "model_answer_de": "Zusammenfassend lässt sich sagen: Fleisch sollte teurer werden, vorausgesetzt, das Ganze ist sozial gerecht gestaltet.",
+        "model_answer_en": "In summary: meat should become more expensive, provided the whole thing is designed to be socially fair.",
+        "reaction_de": "Perfekter Abschluss! Danke für die Diskussion.",
+        "keywords": [
+          "zusammenfassend",
+          "vorausgesetzt",
+          "gerecht"
+        ],
+        "tip": "'vorausgesetzt, ...' = provided that. 'Zusammenfassend lässt sich sagen' = in summary."
+      }
+    ],
+    "outro_de": "Das war Podcast-reif! Struktur, Beispiele, Einschränkung, Fazit. So argumentiert man auf B2.",
+    "outro_en": "That was podcast-ready! Structure, examples, qualification, conclusion. That's how you argue at B2."
+  }
+]

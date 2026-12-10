@@ -1,0 +1,1713 @@
+[
+  {
+    "id": "c1_arzt_angehoeriger",
+    "level": "C1",
+    "category": "medical",
+    "title_de": "Für einen Angehörigen sprechen",
+    "title_en": "Speaking on behalf of a relative",
+    "role": "Lena spielt eine Stationsärztin in der Geriatrie, Frau Doktor Albrecht.",
+    "role_en": "Lena plays a ward doctor in geriatrics, Dr Albrecht.",
+    "intro_de": "Dein Vater liegt im Krankenhaus, und du rufst die Stationsärztin an, weil dir einige Veränderungen Sorgen machen. Ich bin Frau Doktor Albrecht.",
+    "intro_en": "Your father is in hospital, and you're calling the ward doctor because some changes worry you. I'm Dr Albrecht.",
+    "function": "komplexe Beobachtungen schildern, Bedenken differenziert äußern, Informationen einfordern",
+    "grammar_focus": "Nominalstil, Konjunktiv I in indirekter Rede, Konnektoren (zumal, wohingegen)",
+    "turns": [
+      {
+        "caller_de": "Albrecht, Station vier B. Sie rufen wegen Herrn Sharma an, richtig? Was kann ich für Sie tun?",
+        "caller_en": "Albrecht, ward 4B. You're calling about Mr Sharma, right? What can I do for you?",
+        "hint_en": "Confirm; say you've noticed that your father has seemed increasingly confused since his admission, whereas at home he was completely oriented.",
+        "model_answer_de": "Ja, genau. Mir ist aufgefallen, dass mein Vater seit der Aufnahme zunehmend verwirrt wirkt, wohingegen er zu Hause völlig orientiert war.",
+        "model_answer_en": "Yes, exactly. I've noticed that my father has seemed increasingly confused since admission, whereas at home he was fully oriented.",
+        "reaction_de": "Danke, dass Sie das ansprechen. Solche Hinweise von Angehörigen sind für uns sehr wertvoll.",
+        "keywords": [
+          "auffallen",
+          "Aufnahme",
+          "zunehmend",
+          "verwirrt",
+          "wohingegen"
+        ],
+        "tip": "'wohingegen' = whereas; it introduces a subordinate clause, verb at the end."
+      },
+      {
+        "caller_de": "Können Sie die Verwirrtheit etwas genauer beschreiben?",
+        "caller_en": "Can you describe the confusion more precisely?",
+        "hint_en": "Say he sometimes doesn't know where he is, especially in the evenings, and yesterday he claimed he had to go to work, although he's been retired for ten years.",
+        "model_answer_de": "Er weiß vor allem abends teilweise nicht, wo er ist. Gestern behauptete er, er müsse zur Arbeit, obwohl er seit zehn Jahren in Rente ist.",
+        "model_answer_en": "Especially in the evenings he sometimes doesn't know where he is. Yesterday he claimed he had to go to work, although he's been retired for ten years.",
+        "reaction_de": "Das klingt nach einem Delir, das bei älteren Patienten im Krankenhaus nicht selten ist.",
+        "keywords": [
+          "behaupten",
+          "Konjunktiv I",
+          "in Rente sein",
+          "teilweise"
+        ],
+        "tip": "Konjunktiv I for reported speech: er behauptete, er müsse zur Arbeit."
+      },
+      {
+        "caller_de": "Das könnte ein sogenanntes Delir sein. Wissen Sie, ob seine Medikation kürzlich umgestellt wurde?",
+        "caller_en": "That could be what's called delirium. Do you know whether his medication was changed recently?",
+        "hint_en": "Say that, as far as you know, he was given a new sleeping pill on admission, and you wonder whether there might be a connection.",
+        "model_answer_de": "Soweit ich weiß, hat er bei der Aufnahme ein neues Schlafmittel bekommen. Ich frage mich, ob da möglicherweise ein Zusammenhang besteht.",
+        "model_answer_en": "As far as I know, he was given a new sleeping pill on admission. I'm wondering whether there might be a connection.",
+        "reaction_de": "Das ist ein berechtigter Gedanke. Bestimmte Schlafmittel können bei älteren Menschen genau das auslösen.",
+        "keywords": [
+          "Schlafmittel",
+          "Zusammenhang bestehen",
+          "möglicherweise",
+          "sich fragen"
+        ],
+        "tip": "'Es besteht ein Zusammenhang' – formal register, typical for C1."
+      },
+      {
+        "caller_de": "Ich werde das Präparat überprüfen und gegebenenfalls absetzen. Gibt es noch etwas, das uns helfen könnte?",
+        "caller_en": "I'll review the medication and stop it if necessary. Is there anything else that could help us?",
+        "hint_en": "Mention that he hears poorly without his hearing aid, which was left at home, and that this likely makes orientation even harder for him.",
+        "model_answer_de": "Ja, er hört ohne sein Hörgerät sehr schlecht, und das liegt noch zu Hause. Das dürfte ihm die Orientierung zusätzlich erschweren.",
+        "model_answer_en": "Yes, he hears very poorly without his hearing aid, and it's still at home. That's likely making orientation even harder for him.",
+        "reaction_de": "Ein ganz wichtiger Punkt! Bringen Sie es bitte so bald wie möglich vorbei.",
+        "keywords": [
+          "Hörgerät",
+          "erschweren",
+          "dürfte",
+          "zusätzlich"
+        ],
+        "tip": "'dürfte' expresses a probable assumption: That's probably ..."
+      },
+      {
+        "caller_de": "Bringen Sie das Hörgerät und vielleicht ein paar vertraute Dinge mit, Fotos zum Beispiel. Das kann sehr helfen.",
+        "caller_en": "Bring the hearing aid and maybe a few familiar things, photos for example. That can help a lot.",
+        "hint_en": "Agree; ask her to call you if his condition changes, and say you'd like to be involved in decisions about the discharge.",
+        "model_answer_de": "Das mache ich gleich morgen. Ich wäre Ihnen dankbar, wenn Sie mich bei Veränderungen informieren und in die Entscheidungen über die Entlassung einbeziehen würden.",
+        "model_answer_en": "I'll do that first thing tomorrow. I'd be grateful if you'd inform me of any changes and involve me in decisions about his discharge.",
+        "reaction_de": "Selbstverständlich, ich vermerke Sie als Ansprechpartner.",
+        "keywords": [
+          "einbeziehen",
+          "Entlassung",
+          "dankbar"
+        ],
+        "tip": "'jemanden in etwas einbeziehen' = to involve someone in something."
+      }
+    ],
+    "outro_de": "Das war beeindruckend. Du hast differenziert, präzise und gleichzeitig einfühlsam gesprochen.",
+    "outro_en": "That was impressive. You spoke in a nuanced, precise and empathetic way."
+  },
+  {
+    "id": "c1_zweitmeinung_operation",
+    "level": "C1",
+    "category": "medical",
+    "title_de": "Zweitmeinung vor einer Operation",
+    "title_en": "Second opinion before surgery",
+    "role": "Lena spielt einen Orthopäden, Doktor Hartmann, bei dem du eine Zweitmeinung einholst.",
+    "role_en": "Lena plays an orthopaedist, Dr Hartmann, from whom you're getting a second opinion.",
+    "intro_de": "Ein Arzt hat dir eine Bandscheiben-OP empfohlen, aber du bist unsicher. Du holst eine Zweitmeinung ein. Ich bin Doktor Hartmann.",
+    "intro_en": "A doctor recommended disc surgery, but you're unsure. You're getting a second opinion. I'm Dr Hartmann.",
+    "function": "Zweifel begründen, Risiken abwägen, kritisch nachfragen",
+    "grammar_focus": "Konjunktiv II der Vergangenheit, Nominalstil, Passiversatzformen",
+    "turns": [
+      {
+        "caller_de": "Ich habe mir Ihre MRT-Bilder angesehen. Was genau ist Ihre Frage an mich?",
+        "caller_en": "I've looked at your MRI images. What exactly is your question for me?",
+        "hint_en": "Explain that your doctor recommended surgery on a herniated disc, but since the pain has decreased slightly with physiotherapy, you're wondering whether it's really necessary.",
+        "model_answer_de": "Mein Arzt hat mir eine Operation am Bandscheibenvorfall empfohlen. Da die Schmerzen durch die Physiotherapie aber leicht nachgelassen haben, frage ich mich, ob sie tatsächlich notwendig ist.",
+        "model_answer_en": "My doctor recommended surgery on the herniated disc. But since the pain has eased slightly with physiotherapy, I'm wondering whether it's really necessary.",
+        "reaction_de": "Eine sehr berechtigte Frage. Das Nachlassen der Schmerzen ist ein gutes Zeichen.",
+        "keywords": [
+          "Bandscheibenvorfall",
+          "nachlassen",
+          "notwendig",
+          "tatsächlich"
+        ],
+        "tip": "'nachlassen' = to ease, subside (pain, rain, concentration)."
+      },
+      {
+        "caller_de": "Haben Sie Lähmungserscheinungen oder Taubheitsgefühle im Bein?",
+        "caller_en": "Do you have any signs of paralysis or numbness in the leg?",
+        "hint_en": "Say you occasionally have a slight tingling in your toes, but no weakness, and it's not getting worse.",
+        "model_answer_de": "Gelegentlich habe ich ein leichtes Kribbeln in den Zehen, aber keinerlei Kraftverlust, und es ist auch nicht schlimmer geworden.",
+        "model_answer_en": "Occasionally I have slight tingling in my toes, but no loss of strength at all, and it hasn't got worse either.",
+        "reaction_de": "Das ist beruhigend. Ohne neurologische Ausfälle besteht in der Regel kein Zeitdruck.",
+        "keywords": [
+          "gelegentlich",
+          "Kribbeln",
+          "keinerlei",
+          "Kraftverlust"
+        ],
+        "tip": "'keinerlei' = no ... whatsoever; stronger than 'kein'."
+      },
+      {
+        "caller_de": "Aus meiner Sicht spricht viel dafür, die konservative Therapie noch drei Monate fortzusetzen.",
+        "caller_en": "From my point of view, there's a lot to be said for continuing conservative treatment for another three months.",
+        "hint_en": "Ask what the risks would be if you waited, and under what circumstances surgery would become unavoidable.",
+        "model_answer_de": "Welche Risiken wären mit dem Abwarten verbunden, und unter welchen Umständen wäre eine Operation unumgänglich?",
+        "model_answer_en": "What risks would be associated with waiting, and under what circumstances would surgery become unavoidable?",
+        "reaction_de": "Gute Frage. Bei Lähmungen oder Blasenproblemen müssten wir sofort operieren.",
+        "keywords": [
+          "verbunden sein mit",
+          "Umstand",
+          "unumgänglich",
+          "Abwarten"
+        ],
+        "tip": "Nominalised verbs: 'das Abwarten' = waiting. Typical C1 nominal style."
+      },
+      {
+        "caller_de": "Bei Lähmungen oder Störungen der Blasenfunktion wäre es ein Notfall. Ansonsten ist eine Operation in Ihrem Fall eher eine Option als eine Notwendigkeit.",
+        "caller_en": "With paralysis or bladder dysfunction it would be an emergency. Otherwise, surgery in your case is more an option than a necessity.",
+        "hint_en": "Say that's reassuring; in hindsight you would have preferred to be informed about the alternatives the first time.",
+        "model_answer_de": "Das beruhigt mich. Im Nachhinein hätte ich mir gewünscht, dass ich schon beim ersten Termin über die Alternativen aufgeklärt worden wäre.",
+        "model_answer_en": "That reassures me. In hindsight, I would have liked to be informed about the alternatives at the first appointment.",
+        "reaction_de": "Das höre ich leider öfter. Deshalb ist eine Zweitmeinung immer sinnvoll.",
+        "keywords": [
+          "im Nachhinein",
+          "aufklären",
+          "hätte mir gewünscht"
+        ],
+        "tip": "Konjunktiv II past + passive: dass ich aufgeklärt worden wäre."
+      },
+      {
+        "caller_de": "Ich schreibe Ihrem Hausarzt einen Befundbericht. Haben Sie noch Fragen?",
+        "caller_en": "I'll write a report for your GP. Do you have any more questions?",
+        "hint_en": "Ask whether your health insurance covers the costs of this second opinion, and thank him for taking the time.",
+        "model_answer_de": "Übernimmt meine Krankenkasse eigentlich die Kosten für die Zweitmeinung? Und vielen Dank, dass Sie sich so viel Zeit genommen haben.",
+        "model_answer_en": "Does my health insurance actually cover the costs of the second opinion? And thank you very much for taking so much time.",
+        "reaction_de": "Bei planbaren Eingriffen wie diesem haben Sie einen gesetzlichen Anspruch darauf. Gern geschehen.",
+        "keywords": [
+          "Kosten übernehmen",
+          "sich Zeit nehmen",
+          "Zweitmeinung"
+        ],
+        "tip": "In Germany patients have a statutory right to a second opinion for certain planned operations."
+      }
+    ],
+    "outro_de": "Hervorragend! Du hast kritisch, aber respektvoll nachgefragt. Genau so trifft man gute Entscheidungen.",
+    "outro_en": "Excellent! You questioned critically but respectfully. That's how good decisions are made."
+  },
+  {
+    "id": "c1_chronische_erschoepfung",
+    "level": "C1",
+    "category": "medical",
+    "title_de": "Unklare chronische Beschwerden",
+    "title_en": "Unclear chronic symptoms",
+    "role": "Lena spielt eine Internistin, die sich viel Zeit nimmt.",
+    "role_en": "Lena plays an internist who takes a lot of time.",
+    "intro_de": "Seit Monaten bist du erschöpft, und niemand findet die Ursache. Heute schilderst du deine Situation einer neuen Ärztin. Ich bin sie.",
+    "intro_en": "You've been exhausted for months, and nobody has found the cause. Today you describe your situation to a new doctor. I'm her.",
+    "function": "einen komplexen Krankheitsverlauf schildern, sich gegen Bagatellisierung wehren",
+    "grammar_focus": "Plusquamperfekt, Nominalstil, Partizipialattribute",
+    "turns": [
+      {
+        "caller_de": "Erzählen Sie mal von Anfang an. Wann hat das alles begonnen?",
+        "caller_en": "Tell me from the beginning. When did it all start?",
+        "hint_en": "Say it started about six months ago after a seemingly harmless viral infection, from which you never fully recovered.",
+        "model_answer_de": "Angefangen hat es vor etwa einem halben Jahr nach einem scheinbar harmlosen Virusinfekt, von dem ich mich nie richtig erholt habe.",
+        "model_answer_en": "It started about six months ago after a seemingly harmless viral infection that I never really recovered from.",
+        "reaction_de": "Verstehe. Wie äußert sich die Erschöpfung im Alltag?",
+        "keywords": [
+          "scheinbar",
+          "Infekt",
+          "sich erholen von"
+        ],
+        "tip": "'scheinbar' = seemingly (but not really). 'sich erholen von' + Dativ."
+      },
+      {
+        "caller_de": "Wie macht sich die Erschöpfung im Alltag bemerkbar?",
+        "caller_en": "How does the exhaustion show itself in everyday life?",
+        "hint_en": "Say that even after minor exertion, like a short shopping trip, you need a whole day to recover, and you have trouble concentrating.",
+        "model_answer_de": "Schon nach geringer Belastung, etwa einem kurzen Einkauf, brauche ich einen ganzen Tag, um mich zu erholen. Hinzu kommen Konzentrationsstörungen.",
+        "model_answer_en": "Even after minor exertion, such as a short shopping trip, I need a whole day to recover. On top of that, I have trouble concentrating.",
+        "reaction_de": "Diese verzögerte Verschlechterung nach Belastung ist ein wichtiges Detail.",
+        "keywords": [
+          "Belastung",
+          "hinzukommen",
+          "Konzentrationsstörung"
+        ],
+        "tip": "'Hinzu kommt / kommen ...' = in addition there is ... Elegant way to add a point."
+      },
+      {
+        "caller_de": "Welche Untersuchungen wurden denn bisher gemacht?",
+        "caller_en": "Which examinations have been done so far?",
+        "hint_en": "Say blood tests and an ECG were done, all inconspicuous; your previous doctor suggested it was probably stress.",
+        "model_answer_de": "Es wurden ein großes Blutbild und ein EKG gemacht, beides unauffällig. Mein bisheriger Arzt meinte, es sei vermutlich Stress.",
+        "model_answer_en": "A full blood count and an ECG were done, both unremarkable. My previous doctor said it was probably stress.",
+        "reaction_de": "Unauffällige Standardwerte schließen leider nicht alles aus.",
+        "keywords": [
+          "unauffällig",
+          "bisherig",
+          "Konjunktiv I",
+          "vermutlich"
+        ],
+        "tip": "'unauffällig' in medicine = normal, unremarkable. Konjunktiv I: er meinte, es sei Stress."
+      },
+      {
+        "caller_de": "Glauben Sie selbst, dass Stress eine Rolle spielen könnte?",
+        "caller_en": "Do you yourself think stress could play a role?",
+        "hint_en": "Say you don't rule it out completely, but you have the impression your complaints are being dismissed too quickly, since you weren't stressed before the infection.",
+        "model_answer_de": "Ganz ausschließen möchte ich das nicht. Ich habe aber den Eindruck, dass meine Beschwerden vorschnell abgetan werden, zumal ich vor dem Infekt kaum gestresst war.",
+        "model_answer_en": "I don't want to rule it out entirely. But I have the impression my complaints are being dismissed too quickly, especially since I was hardly stressed before the infection.",
+        "reaction_de": "Ich nehme Ihre Beschwerden sehr ernst, das verspreche ich Ihnen.",
+        "keywords": [
+          "ausschließen",
+          "abtun",
+          "vorschnell",
+          "zumal"
+        ],
+        "tip": "'zumal' = especially since; adds a strong extra reason. 'etwas abtun' = to dismiss something."
+      },
+      {
+        "caller_de": "Ich würde gern weitere Untersuchungen veranlassen und Sie gegebenenfalls an eine Spezialambulanz überweisen.",
+        "caller_en": "I'd like to arrange further tests and refer you to a specialist outpatient clinic if necessary.",
+        "hint_en": "Thank her; say it's a relief to finally be taken seriously, and ask what you could do in the meantime to avoid overexerting yourself.",
+        "model_answer_de": "Vielen Dank, es ist eine Erleichterung, endlich ernst genommen zu werden. Was könnte ich in der Zwischenzeit tun, um mich nicht zu überlasten?",
+        "model_answer_en": "Thank you, it's a relief to finally be taken seriously. What could I do in the meantime to avoid overloading myself?",
+        "reaction_de": "Das Stichwort heißt Pacing: Energie bewusst einteilen und Grenzen respektieren.",
+        "keywords": [
+          "Erleichterung",
+          "ernst nehmen",
+          "sich überlasten"
+        ],
+        "tip": "Passive infinitive: ernst genommen zu werden = to be taken seriously."
+      }
+    ],
+    "outro_de": "Sehr stark. Gerade bei unklaren Beschwerden ist es entscheidend, so präzise zu formulieren.",
+    "outro_en": "Very strong. Especially with unclear symptoms, being this precise is crucial."
+  },
+  {
+    "id": "c1_entlassmanagement_pflege",
+    "level": "C1",
+    "category": "medical",
+    "title_de": "Entlassung und Pflege organisieren",
+    "title_en": "Organising discharge and care",
+    "role": "Lena spielt eine Mitarbeiterin des Sozialdienstes im Krankenhaus.",
+    "role_en": "Lena plays a hospital social worker.",
+    "intro_de": "Deine Mutter wird nach einem Schlaganfall bald entlassen und braucht Unterstützung. Ich bin vom Sozialdienst des Krankenhauses.",
+    "intro_en": "Your mother will soon be discharged after a stroke and needs support. I'm from the hospital's social services.",
+    "function": "Bedürfnisse darlegen, Optionen vergleichen, verhandeln",
+    "grammar_focus": "Nominalstil, Konjunktiv II, Partizipien als Adjektive",
+    "turns": [
+      {
+        "caller_de": "Die Entlassung Ihrer Mutter ist für nächsten Mittwoch geplant. Wie ist die Situation zu Hause?",
+        "caller_en": "Your mother's discharge is planned for next Wednesday. What's the situation at home?",
+        "hint_en": "Explain she lives alone on the third floor without a lift, and you work full time, so daily support from you isn't feasible.",
+        "model_answer_de": "Sie lebt allein im dritten Stock ohne Aufzug, und da ich Vollzeit arbeite, kann ich eine tägliche Betreuung leider nicht gewährleisten.",
+        "model_answer_en": "She lives alone on the third floor without a lift, and since I work full time, I unfortunately can't guarantee daily care.",
+        "reaction_de": "Das ist eine wichtige Information. Dann müssen wir die Entlassung sorgfältig vorbereiten.",
+        "keywords": [
+          "Betreuung",
+          "gewährleisten",
+          "Vollzeit"
+        ],
+        "tip": "'gewährleisten' = to guarantee, ensure. Formal, very useful."
+      },
+      {
+        "caller_de": "Wäre eine Kurzzeitpflege eine Option, bis die Reha beginnt?",
+        "caller_en": "Would short-term care be an option until rehab starts?",
+        "hint_en": "Say in principle yes, but ask how long the waiting time for a place would be and who would cover the costs.",
+        "model_answer_de": "Grundsätzlich ja. Wie lange wäre denn die Wartezeit auf einen Platz, und wer käme für die Kosten auf?",
+        "model_answer_en": "In principle, yes. How long would the waiting time for a place be, and who would pay the costs?",
+        "reaction_de": "Wir haben gute Kontakte zu Einrichtungen in der Nähe. Die Pflegekasse beteiligt sich an den Kosten.",
+        "keywords": [
+          "Kurzzeitpflege",
+          "grundsätzlich",
+          "aufkommen für"
+        ],
+        "tip": "'für etwas aufkommen' = to pay for, bear the costs of something."
+      },
+      {
+        "caller_de": "Dafür müsste aber zunächst ein Pflegegrad beantragt werden. Hat Ihre Mutter bereits einen?",
+        "caller_en": "But for that, a care level would first have to be applied for. Does your mother already have one?",
+        "hint_en": "Say no; ask whether the application could be made from the hospital, given the time pressure.",
+        "model_answer_de": "Nein, bisher nicht. Könnte der Antrag angesichts des Zeitdrucks direkt vom Krankenhaus aus gestellt werden?",
+        "model_answer_en": "No, not yet. Given the time pressure, could the application be submitted directly from the hospital?",
+        "reaction_de": "Ja, wir können einen Eilantrag stellen. Dann wird die Begutachtung beschleunigt.",
+        "keywords": [
+          "Pflegegrad",
+          "angesichts",
+          "Antrag stellen"
+        ],
+        "tip": "'angesichts' + Genitiv = in view of. Formal preposition."
+      },
+      {
+        "caller_de": "Langfristig: Hat Ihre Mutter schon einmal über ein betreutes Wohnen nachgedacht?",
+        "caller_en": "Long term: has your mother ever thought about assisted living?",
+        "hint_en": "Say diplomatically that this is a sensitive topic; she's very attached to her flat, and you'd want to discuss it with her calmly first.",
+        "model_answer_de": "Das ist ein heikles Thema. Sie hängt sehr an ihrer Wohnung, und ich möchte das zuerst in Ruhe mit ihr besprechen, bevor wir etwas in die Wege leiten.",
+        "model_answer_en": "That's a delicate topic. She's very attached to her flat, and I'd like to discuss it with her calmly first before we set anything in motion.",
+        "reaction_de": "Das ist absolut richtig. Die Entscheidung sollte bei ihr liegen.",
+        "keywords": [
+          "heikel",
+          "hängen an",
+          "in die Wege leiten"
+        ],
+        "tip": "'etwas in die Wege leiten' = to set something in motion."
+      },
+      {
+        "caller_de": "Ich schicke Ihnen eine Übersicht über ambulante Pflegedienste. Sollen wir einen gemeinsamen Termin mit Ihrer Mutter vereinbaren?",
+        "caller_en": "I'll send you an overview of home care services. Shall we arrange a joint appointment with your mother?",
+        "hint_en": "Agree, suggest Friday afternoon, and summarise the next steps: urgent application, short-term care, joint meeting.",
+        "model_answer_de": "Sehr gern, am besten Freitagnachmittag. Dann halte ich fest: Eilantrag auf Pflegegrad, Suche nach einem Kurzzeitpflegeplatz und ein gemeinsames Gespräch.",
+        "model_answer_en": "Gladly, ideally Friday afternoon. So to sum up: urgent application for a care level, search for a short-term care place and a joint meeting.",
+        "reaction_de": "Perfekt zusammengefasst. Dann bis Freitag.",
+        "keywords": [
+          "festhalten",
+          "vereinbaren",
+          "Kurzzeitpflegeplatz"
+        ],
+        "tip": "'Ich halte fest: ...' = Let me summarise / record: ... Great for ending complex calls."
+      }
+    ],
+    "outro_de": "Sehr souverän. Du hast eine emotional schwierige Situation sachlich und warmherzig gemeistert.",
+    "outro_en": "Very confident. You handled an emotionally difficult situation factually and warmly."
+  },
+  {
+    "id": "c1_gehaltsverhandlung",
+    "level": "C1",
+    "category": "work",
+    "title_de": "Gehaltsverhandlung",
+    "title_en": "Salary negotiation",
+    "role": "Lena spielt deinen Abteilungsleiter, Herrn Vogt, der sparen muss.",
+    "role_en": "Lena plays your head of department, Mr Vogt, who has to save money.",
+    "intro_de": "Du willst eine Gehaltserhöhung. Ich bin dein Chef, und das Budget ist knapp. Überzeug mich!",
+    "intro_en": "You want a pay rise. I'm your boss, and the budget is tight. Convince me!",
+    "function": "Forderungen begründen, verhandeln, Alternativen anbieten",
+    "grammar_focus": "Nominalstil, Konjunktiv II, Konzessivsätze",
+    "turns": [
+      {
+        "caller_de": "Sie wollten mit mir sprechen. Worum geht es?",
+        "caller_en": "You wanted to talk to me. What's it about?",
+        "hint_en": "Say you'd like to talk about your salary, since your area of responsibility has grown considerably over the past year.",
+        "model_answer_de": "Ich würde gern über mein Gehalt sprechen, da mein Verantwortungsbereich im letzten Jahr erheblich gewachsen ist.",
+        "model_answer_en": "I'd like to talk about my salary, as my area of responsibility has grown considerably over the past year.",
+        "reaction_de": "Aha. Können Sie das konkretisieren?",
+        "keywords": [
+          "Verantwortungsbereich",
+          "erheblich",
+          "wachsen"
+        ],
+        "tip": "Open with facts, not feelings: 'da ...' gives a known, objective reason."
+      },
+      {
+        "caller_de": "Können Sie das konkretisieren?",
+        "caller_en": "Can you be more specific?",
+        "hint_en": "Say since the departure of your colleague you've been leading the team of five, and under your leadership the project was completed two months early.",
+        "model_answer_de": "Seit dem Weggang meiner Kollegin leite ich das fünfköpfige Team. Unter meiner Leitung wurde das Projekt zudem zwei Monate früher abgeschlossen.",
+        "model_answer_en": "Since my colleague left I've been leading the five-person team. Under my leadership, the project was also completed two months early.",
+        "reaction_de": "Das stimmt, das war eine starke Leistung.",
+        "keywords": [
+          "Weggang",
+          "fünfköpfig",
+          "unter meiner Leitung",
+          "zudem"
+        ],
+        "tip": "Nominal style: 'seit dem Weggang' instead of 'seitdem sie gegangen ist'."
+      },
+      {
+        "caller_de": "Was stellen Sie sich denn vor?",
+        "caller_en": "What do you have in mind?",
+        "hint_en": "Say that, based on market rates for comparable positions, you consider an increase of twelve percent appropriate.",
+        "model_answer_de": "Ausgehend von den marktüblichen Gehältern für vergleichbare Positionen halte ich eine Erhöhung um zwölf Prozent für angemessen.",
+        "model_answer_en": "Based on the market rates for comparable positions, I consider a raise of twelve percent appropriate.",
+        "reaction_de": "Zwölf Prozent? Das ist eine ganze Menge.",
+        "keywords": [
+          "ausgehend von",
+          "marktüblich",
+          "vergleichbar",
+          "halten für"
+        ],
+        "tip": "Name a concrete number with a justification. 'etwas für angemessen halten' = to consider something appropriate."
+      },
+      {
+        "caller_de": "Ehrlich gesagt sind zwölf Prozent dieses Jahr nicht drin. Mehr als fünf kann ich Ihnen nicht anbieten.",
+        "caller_en": "Honestly, twelve percent isn't possible this year. I can't offer you more than five.",
+        "hint_en": "Say that although you understand the budget situation, five percent doesn't reflect your additional responsibility; propose eight percent plus an additional training budget.",
+        "model_answer_de": "Ich habe durchaus Verständnis für die Budgetlage. Fünf Prozent spiegeln die zusätzliche Verantwortung allerdings nicht wider. Wie wäre es mit acht Prozent und einem Weiterbildungsbudget?",
+        "model_answer_en": "I do understand the budget situation. However, five percent doesn't reflect the additional responsibility. How about eight percent plus a training budget?",
+        "reaction_de": "Hm. Über eine Weiterbildung kann man reden.",
+        "keywords": [
+          "Verständnis haben für",
+          "widerspiegeln",
+          "Weiterbildung"
+        ],
+        "tip": "'widerspiegeln' is separable: spiegeln ... wider. Counter-offers with a package are more persuasive."
+      },
+      {
+        "caller_de": "Sieben Prozent jetzt, ein Weiterbildungsbudget, und in einem halben Jahr sprechen wir noch einmal. Einverstanden?",
+        "caller_en": "Seven percent now, a training budget, and we'll talk again in six months. Agreed?",
+        "hint_en": "Accept on the condition that the agreement and the review date are put in writing.",
+        "model_answer_de": "Damit kann ich leben, vorausgesetzt, wir halten die Vereinbarung samt Termin für das Folgegespräch schriftlich fest.",
+        "model_answer_en": "I can live with that, provided we put the agreement, including the date for the follow-up meeting, in writing.",
+        "reaction_de": "Fair enough, wie man so schön sagt. Ich lasse das aufsetzen.",
+        "keywords": [
+          "vorausgesetzt",
+          "samt",
+          "festhalten",
+          "Folgegespräch"
+        ],
+        "tip": "'samt' + Dativ = together with, including. Formal."
+      }
+    ],
+    "outro_de": "Glückwunsch, gut verhandelt! Du bist bei sieben Prozent plus Extras gelandet und hast alles schriftlich.",
+    "outro_en": "Congratulations, well negotiated! You landed at seven percent plus extras and got it all in writing."
+  },
+  {
+    "id": "c1_praesentation_ergebnisse",
+    "level": "C1",
+    "category": "work",
+    "title_de": "Präsentation vor der Geschäftsführung",
+    "title_en": "Presentation to senior management",
+    "role": "Lena spielt die Geschäftsführerin, die kritische Fragen stellt.",
+    "role_en": "Lena plays the managing director, who asks critical questions.",
+    "intro_de": "Du präsentierst die Ergebnisse einer Kundenumfrage vor der Geschäftsführung. Ich bin die Chefin und frage gern kritisch nach.",
+    "intro_en": "You're presenting the results of a customer survey to senior management. I'm the boss and like to ask critical questions.",
+    "function": "präsentieren, strukturieren, Daten interpretieren, auf kritische Nachfragen reagieren",
+    "grammar_focus": "Redemittel der Präsentation, Passiv, Nominalstil",
+    "turns": [
+      {
+        "caller_de": "Bitte, Sie haben das Wort. Wir haben fünfzehn Minuten.",
+        "caller_en": "Please, you have the floor. We have fifteen minutes.",
+        "hint_en": "Open by giving the structure: first the key findings, then the causes, and finally three recommendations.",
+        "model_answer_de": "Vielen Dank. Ich werde zunächst die zentralen Ergebnisse vorstellen, anschließend auf die Ursachen eingehen und abschließend drei Handlungsempfehlungen geben.",
+        "model_answer_en": "Thank you. I'll first present the key findings, then go into the causes, and finally give three recommendations.",
+        "reaction_de": "Gut, klare Struktur. Legen Sie los.",
+        "keywords": [
+          "zunächst",
+          "anschließend",
+          "abschließend",
+          "eingehen auf"
+        ],
+        "tip": "Announce your structure at the start: zunächst, anschließend, abschließend."
+      },
+      {
+        "caller_de": "Was ist denn das wichtigste Ergebnis?",
+        "caller_en": "What's the most important finding?",
+        "hint_en": "Say the most striking result is that customer satisfaction with the product rose, whereas satisfaction with customer service fell by fifteen percentage points.",
+        "model_answer_de": "Am auffälligsten ist, dass die Zufriedenheit mit dem Produkt gestiegen ist, während die Zufriedenheit mit dem Kundenservice um fünfzehn Prozentpunkte gesunken ist.",
+        "model_answer_en": "Most striking is that satisfaction with the product rose, while satisfaction with customer service fell by fifteen percentage points.",
+        "reaction_de": "Fünfzehn Punkte, das ist dramatisch.",
+        "keywords": [
+          "auffällig",
+          "Zufriedenheit",
+          "Prozentpunkt",
+          "während"
+        ],
+        "tip": "'Prozentpunkte' vs 'Prozent' – be precise with data. 'während' = whereas (contrast)."
+      },
+      {
+        "caller_de": "Ist die Umfrage überhaupt repräsentativ? Wie viele Kunden haben denn teilgenommen?",
+        "caller_en": "Is the survey even representative? How many customers took part?",
+        "hint_en": "Acknowledge the question; say around two thousand customers took part, which is statistically robust, although younger customers are somewhat underrepresented.",
+        "model_answer_de": "Berechtigte Frage. Teilgenommen haben rund zweitausend Kunden, was statistisch belastbar ist. Jüngere Kunden sind allerdings etwas unterrepräsentiert.",
+        "model_answer_en": "Fair question. Around two thousand customers took part, which is statistically robust. Younger customers are, however, somewhat underrepresented.",
+        "reaction_de": "Gut, dass Sie die Schwäche selbst ansprechen.",
+        "keywords": [
+          "repräsentativ",
+          "belastbar",
+          "unterrepräsentiert",
+          "rund"
+        ],
+        "tip": "Naming limitations yourself increases credibility. 'was' refers back to the whole clause."
+      },
+      {
+        "caller_de": "Und woran liegt der Einbruch beim Service?",
+        "caller_en": "And what's behind the slump in service?",
+        "hint_en": "Say the main reason, according to the free-text answers, is long waiting times on the hotline, which have doubled since the restructuring.",
+        "model_answer_de": "Hauptursache sind laut den Freitextantworten die langen Wartezeiten an der Hotline, die sich seit der Umstrukturierung verdoppelt haben.",
+        "model_answer_en": "According to the free-text answers, the main cause is the long waiting times on the hotline, which have doubled since the restructuring.",
+        "reaction_de": "Das war zu befürchten. Und was empfehlen Sie?",
+        "keywords": [
+          "Hauptursache",
+          "laut",
+          "Umstrukturierung",
+          "sich verdoppeln"
+        ],
+        "tip": "'laut' + Dativ (or Genitiv) = according to."
+      },
+      {
+        "caller_de": "Was empfehlen Sie konkret?",
+        "caller_en": "What do you specifically recommend?",
+        "hint_en": "Recommend introducing a callback function, reinforcing the hotline at peak times, and repeating the survey in six months to measure the effect.",
+        "model_answer_de": "Ich empfehle die Einführung einer Rückruffunktion, eine Verstärkung der Hotline zu Stoßzeiten sowie eine Wiederholung der Umfrage in sechs Monaten, um die Wirkung zu überprüfen.",
+        "model_answer_en": "I recommend introducing a callback function, reinforcing the hotline at peak times, and repeating the survey in six months to check the effect.",
+        "reaction_de": "Überzeugend. Bitte schicken Sie mir die Folien.",
+        "keywords": [
+          "Einführung",
+          "Stoßzeit",
+          "sowie",
+          "Wirkung überprüfen"
+        ],
+        "tip": "Nominal style in lists: die Einführung, eine Verstärkung, eine Wiederholung. 'sowie' = as well as."
+      }
+    ],
+    "outro_de": "Exzellent präsentiert! Struktur, Zahlen, Selbstkritik und klare Empfehlungen. Das ist C1 im Beruf.",
+    "outro_en": "Excellent presentation! Structure, figures, self-criticism and clear recommendations. That's C1 at work."
+  },
+  {
+    "id": "c1_feedbackgespraech",
+    "level": "C1",
+    "category": "work",
+    "title_de": "Konstruktive Kritik an einen Kollegen",
+    "title_en": "Constructive criticism to a colleague",
+    "role": "Lena spielt deinen Kollegen Jonas, der Fristen ständig verpasst und empfindlich auf Kritik reagiert.",
+    "role_en": "Lena plays your colleague Jonas, who keeps missing deadlines and reacts sensitively to criticism.",
+    "intro_de": "Dein Kollege Jonas liefert ständig zu spät, und darunter leidet das ganze Team. Du sprichst ihn darauf an. Ich bin Jonas, und ich bin etwas empfindlich!",
+    "intro_en": "Your colleague Jonas keeps delivering late, and the whole team suffers. You raise it with him. I'm Jonas, and I'm a bit sensitive!",
+    "function": "Kritik konstruktiv formulieren, deeskalieren, Lösungen gemeinsam erarbeiten",
+    "grammar_focus": "Ich-Botschaften, Konjunktiv II, Modalpartikeln, Abtönung",
+    "turns": [
+      {
+        "caller_de": "Hey, du wolltest mich sprechen? Ist irgendwas?",
+        "caller_en": "Hey, you wanted to talk to me? Is something up?",
+        "hint_en": "Say you'd like to talk about something that's been on your mind for a while; emphasise that you value working with him.",
+        "model_answer_de": "Ja, mir liegt schon eine Weile etwas auf dem Herzen. Vorab: Ich schätze die Zusammenarbeit mit dir wirklich sehr.",
+        "model_answer_en": "Yes, something has been on my mind for a while. First of all: I really value working with you.",
+        "reaction_de": "Oh, das klingt nach einem Aber.",
+        "keywords": [
+          "auf dem Herzen liegen",
+          "vorab",
+          "schätzen"
+        ],
+        "tip": "'Mir liegt etwas auf dem Herzen' = something is on my mind/heart."
+      },
+      {
+        "caller_de": "Das klingt nach einem großen Aber. Also, raus damit.",
+        "caller_en": "That sounds like a big but. So, out with it.",
+        "hint_en": "Using an I-statement, say that in the last three sprints your parts arrived late, which put you under considerable time pressure.",
+        "model_answer_de": "In den letzten drei Sprints kamen deine Teile jeweils verspätet, und ich hatte dadurch einen erheblichen Zeitdruck. Das hat mich ehrlich gesagt ziemlich gestresst.",
+        "model_answer_en": "In the last three sprints your parts arrived late each time, and that put me under considerable time pressure. Honestly, it stressed me out quite a bit.",
+        "reaction_de": "Na ja, aber ich habe ja auch drei Projekte gleichzeitig. Das ist nicht meine Schuld!",
+        "keywords": [
+          "jeweils",
+          "dadurch",
+          "erheblich",
+          "Ich-Botschaft"
+        ],
+        "tip": "Describe concrete behaviour and its effect on you, not a judgement of the person."
+      },
+      {
+        "caller_de": "Ich habe drei Projekte gleichzeitig! Das ist doch nicht meine Schuld.",
+        "caller_en": "I have three projects at once! It's not my fault.",
+        "hint_en": "De-escalate: say it's not about blame; you can well imagine he's overloaded, and you'd like to find a solution together.",
+        "model_answer_de": "Mir geht es überhaupt nicht um Schuld. Ich kann mir gut vorstellen, dass du überlastet bist. Ich würde gern gemeinsam eine Lösung finden.",
+        "model_answer_en": "It's not about blame at all for me. I can well imagine you're overloaded. I'd like to find a solution together.",
+        "reaction_de": "Okay. Sorry, ich bin gerade einfach ziemlich am Limit.",
+        "keywords": [
+          "es geht um",
+          "überlastet",
+          "sich vorstellen",
+          "gemeinsam"
+        ],
+        "tip": "'Mir geht es nicht um ...' = for me it's not about ... Classic de-escalation phrase."
+      },
+      {
+        "caller_de": "Ich bin einfach am Limit. Was schlägst du vor?",
+        "caller_en": "I'm just at my limit. What do you suggest?",
+        "hint_en": "Suggest he flags it early when a deadline is at risk, and that it might make sense to raise his workload with the team lead.",
+        "model_answer_de": "Es wäre schon viel geholfen, wenn du frühzeitig Bescheid gibst, sobald sich eine Verzögerung abzeichnet. Und vielleicht wäre es sinnvoll, deine Auslastung mal bei der Teamleitung anzusprechen.",
+        "model_answer_en": "It would already help a lot if you let me know early as soon as a delay is looming. And maybe it would make sense to raise your workload with the team lead.",
+        "reaction_de": "Das ist fair. Eigentlich wollte ich das schon längst mal ansprechen.",
+        "keywords": [
+          "frühzeitig",
+          "sich abzeichnen",
+          "Auslastung",
+          "ansprechen"
+        ],
+        "tip": "'sich abzeichnen' = to become apparent, to loom."
+      },
+      {
+        "caller_de": "Danke, dass du das so offen angesprochen hast. Ehrlich gesagt hatte ich ein schlechtes Gewissen.",
+        "caller_en": "Thanks for raising it so openly. To be honest, I had a guilty conscience.",
+        "hint_en": "Respond warmly; suggest checking in briefly next week to see if the new arrangement works.",
+        "model_answer_de": "Gern, das freut mich wirklich. Lass uns nächste Woche kurz zusammensetzen und schauen, ob sich das bewährt.",
+        "model_answer_en": "Sure, I'm really glad. Let's sit down briefly next week and see whether it's working.",
+        "reaction_de": "Abgemacht. Und den nächsten Kaffee gebe ich aus.",
+        "keywords": [
+          "sich zusammensetzen",
+          "sich bewähren"
+        ],
+        "tip": "'sich bewähren' = to prove itself, to work out well."
+      }
+    ],
+    "outro_de": "Wunderbar. Klare Kritik, null Eskalation, gemeinsame Lösung. Das können viele Muttersprachler nicht so gut.",
+    "outro_en": "Wonderful. Clear criticism, zero escalation, a shared solution. Many native speakers can't do that this well."
+  },
+  {
+    "id": "c1_mietvertrag_verhandeln",
+    "level": "C1",
+    "category": "housing",
+    "title_de": "Einen Mietvertrag verhandeln",
+    "title_en": "Negotiating a tenancy agreement",
+    "role": "Lena spielt eine private Vermieterin, Frau von Bergen, die einen Staffelmietvertrag anbietet.",
+    "role_en": "Lena plays a private landlady, Ms von Bergen, who's offering a graduated rent contract.",
+    "intro_de": "Du hast die Wohnung fast. Aber im Vertrag stehen ein paar Klauseln, die dir nicht gefallen. Ich bin die Vermieterin. Verhandle geschickt!",
+    "intro_en": "You've almost got the flat. But the contract has a few clauses you don't like. I'm the landlady. Negotiate skilfully!",
+    "function": "Vertragsklauseln hinterfragen, Gegenvorschläge machen, diplomatisch Grenzen setzen",
+    "grammar_focus": "Konjunktiv II, Nominalstil, Konzessive (wenngleich, zwar ... jedoch)",
+    "turns": [
+      {
+        "caller_de": "Schön, dann können wir ja unterschreiben. Oder haben Sie noch Fragen zum Vertrag?",
+        "caller_en": "Great, so we can sign. Or do you have any questions about the contract?",
+        "hint_en": "Say you're very interested in the flat, but you'd like to discuss a few points first, particularly the graduated rent.",
+        "model_answer_de": "Ich bin nach wie vor sehr an der Wohnung interessiert, würde aber vorher gern noch ein paar Punkte klären, insbesondere die Staffelmiete.",
+        "model_answer_en": "I'm still very interested in the flat, but I'd like to clarify a few points first, especially the graduated rent.",
+        "reaction_de": "Natürlich, gern. Was genau stört Sie daran?",
+        "keywords": [
+          "nach wie vor",
+          "interessiert an",
+          "Staffelmiete",
+          "insbesondere"
+        ],
+        "tip": "'Staffelmiete' = rent that increases by fixed amounts at fixed intervals."
+      },
+      {
+        "caller_de": "Die Miete steigt jedes Jahr um fünf Prozent. Das ist doch transparent.",
+        "caller_en": "The rent rises by five percent every year. That's transparent.",
+        "hint_en": "Say it's transparent, admittedly, but considerably above the local average; propose three percent instead.",
+        "model_answer_de": "Transparent ist es zwar, jedoch liegt eine jährliche Steigerung von fünf Prozent deutlich über dem ortsüblichen Durchschnitt. Wären Sie mit drei Prozent einverstanden?",
+        "model_answer_en": "It's transparent, admittedly, but an annual increase of five percent is well above the local average. Would you agree to three percent?",
+        "reaction_de": "Drei Prozent? Das ist mir zu wenig. Ich habe ja auch Kosten.",
+        "keywords": [
+          "zwar ... jedoch",
+          "ortsüblich",
+          "Steigerung",
+          "Durchschnitt"
+        ],
+        "tip": "Inversion after a fronted word: 'Transparent ist es zwar, jedoch ...'. Elegant concession."
+      },
+      {
+        "caller_de": "Drei Prozent sind mir zu wenig. Ich muss auch das Dach sanieren lassen.",
+        "caller_en": "Three percent is too little for me. I have to have the roof renovated, too.",
+        "hint_en": "Show understanding; offer four percent if, in return, the clause requiring you to renovate the flat on moving out is removed.",
+        "model_answer_de": "Das verstehe ich. Ich könnte mir vier Prozent vorstellen, wenn im Gegenzug die Klausel zur Renovierung beim Auszug gestrichen wird.",
+        "model_answer_en": "I understand. I could imagine four percent if, in return, the clause about renovating on moving out is removed.",
+        "reaction_de": "Hm, die Renovierungsklausel ist mir eigentlich wichtig.",
+        "keywords": [
+          "im Gegenzug",
+          "Klausel",
+          "streichen",
+          "Auszug"
+        ],
+        "tip": "'im Gegenzug' = in return. A key negotiation phrase."
+      },
+      {
+        "caller_de": "Ohne Renovierungspflicht bekomme ich die Wohnung doch in schlechtem Zustand zurück.",
+        "caller_en": "Without an obligation to renovate, I'll get the flat back in poor condition.",
+        "hint_en": "Diplomatically point out that, as far as you know, such blanket renovation clauses are often legally invalid anyway; offer to do an exact handover protocol instead.",
+        "model_answer_de": "Ich möchte Ihnen nicht zu nahe treten, aber soweit ich informiert bin, sind pauschale Renovierungsklauseln ohnehin häufig unwirksam. Stattdessen schlage ich ein detailliertes Übergabeprotokoll vor.",
+        "model_answer_en": "I don't want to offend you, but as far as I'm aware, blanket renovation clauses are often invalid anyway. Instead, I propose a detailed handover report.",
+        "reaction_de": "Hm, mein Anwalt hat so etwas auch schon mal angedeutet.",
+        "keywords": [
+          "zu nahe treten",
+          "pauschal",
+          "unwirksam",
+          "Übergabeprotokoll"
+        ],
+        "tip": "'Ich möchte Ihnen nicht zu nahe treten, aber ...' softens a challenging remark."
+      },
+      {
+        "caller_de": "Na gut. Vier Prozent Staffel, keine Renovierungsklausel, dafür ein ausführliches Protokoll. Abgemacht?",
+        "caller_en": "All right. Four percent increments, no renovation clause, but a thorough handover report instead. Deal?",
+        "hint_en": "Accept; say you're glad you found a solution that's fair for both sides, and ask her to send the revised contract.",
+        "model_answer_de": "Abgemacht. Ich freue mich, dass wir eine Lösung gefunden haben, die für beide Seiten fair ist. Schicken Sie mir einfach den überarbeiteten Vertrag.",
+        "model_answer_en": "Deal. I'm glad we found a solution that's fair for both sides. Just send me the revised contract.",
+        "reaction_de": "Mache ich. Sie sind ein harter, aber angenehmer Verhandlungspartner.",
+        "keywords": [
+          "abgemacht",
+          "für beide Seiten",
+          "überarbeitet"
+        ],
+        "tip": "Ending on a win-win note preserves the relationship, which matters with a landlord."
+      }
+    ],
+    "outro_de": "Ausgezeichnet verhandelt! Du hast nachgegeben, wo es sinnvoll war, und standhaft geblieben, wo es zählte.",
+    "outro_en": "Excellently negotiated! You gave way where it made sense and stood firm where it counted."
+  },
+  {
+    "id": "c1_widerspruch_bescheid",
+    "level": "C1",
+    "category": "bureaucracy",
+    "title_de": "Widerspruch gegen einen Bescheid",
+    "title_en": "Objecting to an official decision",
+    "role": "Lena spielt einen Sachbearbeiter der Elterngeldstelle.",
+    "role_en": "Lena plays a caseworker at the parental allowance office.",
+    "intro_de": "Dein Elterngeld wurde falsch berechnet, und zwar zu deinem Nachteil. Du rufst an, bevor du Widerspruch einlegst. Ich bin der Sachbearbeiter.",
+    "intro_en": "Your parental allowance was calculated wrongly, to your disadvantage. You call before filing an objection. I'm the caseworker.",
+    "function": "einen Sachverhalt präzise darlegen, juristisch argumentieren, Fristen klären",
+    "grammar_focus": "Nominalstil, Passiv, Konjunktiv I, Präpositionen mit Genitiv",
+    "turns": [
+      {
+        "caller_de": "Elterngeldstelle, Bauer. Was kann ich für Sie tun?",
+        "caller_en": "Parental allowance office, Bauer. What can I do for you?",
+        "hint_en": "Give your file number and say that, in your view, the decision of the fourth of March contains a calculation error.",
+        "model_answer_de": "Guten Tag, mein Aktenzeichen lautet E vier sieben eins eins. Meines Erachtens enthält der Bescheid vom vierten März einen Berechnungsfehler.",
+        "model_answer_en": "Hello, my file number is E4711. In my view, the decision dated the fourth of March contains a calculation error.",
+        "reaction_de": "Einen Moment, ich rufe Ihre Akte auf. Was genau beanstanden Sie?",
+        "keywords": [
+          "Aktenzeichen",
+          "meines Erachtens",
+          "Bescheid",
+          "Berechnungsfehler"
+        ],
+        "tip": "'meines Erachtens' = in my view; formal and precise."
+      },
+      {
+        "caller_de": "Was genau beanstanden Sie?",
+        "caller_en": "What exactly are you objecting to?",
+        "hint_en": "Say your bonus from last November was not taken into account in the calculation, although it was paid regularly as part of your salary.",
+        "model_answer_de": "Bei der Berechnung wurde meine Prämie vom letzten November nicht berücksichtigt, obwohl sie regelmäßig als Bestandteil meines Gehalts ausgezahlt wurde.",
+        "model_answer_en": "My bonus from last November wasn't taken into account in the calculation, although it was paid out regularly as part of my salary.",
+        "reaction_de": "Hm. Einmalzahlungen werden grundsätzlich nicht angerechnet.",
+        "keywords": [
+          "berücksichtigen",
+          "Bestandteil",
+          "auszahlen",
+          "Prämie"
+        ],
+        "tip": "'berücksichtigen' = to take into account; very common in official language."
+      },
+      {
+        "caller_de": "Einmalzahlungen werden beim Elterngeld grundsätzlich nicht angerechnet.",
+        "caller_en": "One-off payments are generally not counted for parental allowance.",
+        "hint_en": "Counter: it's precisely not a one-off payment, as it's paid monthly according to your employment contract; you can submit the payslips.",
+        "model_answer_de": "Es handelt sich gerade nicht um eine Einmalzahlung, da sie laut Arbeitsvertrag monatlich gezahlt wird. Die entsprechenden Gehaltsabrechnungen kann ich gern nachreichen.",
+        "model_answer_en": "It's precisely not a one-off payment, since according to my employment contract it's paid monthly. I'm happy to submit the corresponding payslips.",
+        "reaction_de": "Ah, wenn das so ist, sieht die Sache anders aus.",
+        "keywords": [
+          "es handelt sich um",
+          "laut",
+          "entsprechend",
+          "nachreichen"
+        ],
+        "tip": "'Es handelt sich um ...' = it is a matter of / it concerns. Never 'Es handelt um'."
+      },
+      {
+        "caller_de": "Wenn das so ist, sieht die Sache anders aus. Ich kann den Bescheid aber nicht einfach so ändern.",
+        "caller_en": "If that's the case, it's a different matter. But I can't just change the decision.",
+        "hint_en": "Ask how to proceed, and specifically ask about the deadline for an objection, to make sure your rights are preserved.",
+        "model_answer_de": "Wie wäre das weitere Vorgehen? Und bis wann müsste der Widerspruch spätestens eingehen, damit die Frist gewahrt bleibt?",
+        "model_answer_en": "What would be the next step? And by when must the objection arrive at the latest so that the deadline is met?",
+        "reaction_de": "Sie haben einen Monat ab Zugang des Bescheids.",
+        "keywords": [
+          "Vorgehen",
+          "Widerspruch",
+          "Frist wahren",
+          "spätestens"
+        ],
+        "tip": "'eine Frist wahren' = to meet a deadline (formal)."
+      },
+      {
+        "caller_de": "Die Frist beträgt einen Monat ab Zugang des Bescheids. Legen Sie die Gehaltsabrechnungen bitte gleich bei.",
+        "caller_en": "The deadline is one month from receipt of the decision. Please enclose the payslips straight away.",
+        "hint_en": "Summarise to confirm: you'll file a written objection with the payslips before the end of the month; ask for his name for the record.",
+        "model_answer_de": "Dann halte ich fest: Ich lege bis Monatsende schriftlich Widerspruch ein und füge die Gehaltsabrechnungen bei. Darf ich für meine Unterlagen noch Ihren Namen notieren?",
+        "model_answer_en": "So to confirm: I'll file a written objection by the end of the month, enclosing the payslips. May I note your name for my records?",
+        "reaction_de": "Natürlich, Bauer, mit B. Viel Erfolg!",
+        "keywords": [
+          "Widerspruch einlegen",
+          "beifügen",
+          "festhalten"
+        ],
+        "tip": "Always note the name, date and time of official phone calls."
+      }
+    ],
+    "outro_de": "Hervorragend! Präzise, juristisch sauber und trotzdem freundlich. Du klingst wie ein Profi.",
+    "outro_en": "Excellent! Precise, legally sound and still friendly. You sound like a professional."
+  },
+  {
+    "id": "c1_reklamation_eskalation",
+    "level": "C1",
+    "category": "shopping",
+    "title_de": "Eine Beschwerde eskalieren",
+    "title_en": "Escalating a complaint",
+    "role": "Lena spielt einen Teamleiter im Kundenservice eines Möbelhauses, nachdem du schon dreimal vertröstet wurdest.",
+    "role_en": "Lena plays a team lead in a furniture store's customer service, after you've already been put off three times.",
+    "intro_de": "Dein Sofa ist seit acht Wochen überfällig, und du wurdest dreimal vertröstet. Jetzt verlangst du den Vorgesetzten. Ich bin der Teamleiter.",
+    "intro_en": "Your sofa is eight weeks overdue, and you've been put off three times. Now you've asked for a supervisor. I'm the team lead.",
+    "function": "Unmut sachlich ausdrücken, Konsequenzen ankündigen, Forderungen durchsetzen",
+    "grammar_focus": "Nominalstil, Konjunktiv II, Passiv, Funktionsverbgefüge",
+    "turns": [
+      {
+        "caller_de": "Guten Tag, Krause, Teamleitung. Mir wurde gesagt, Sie möchten sich beschweren?",
+        "caller_en": "Hello, Krause, team lead. I was told you'd like to complain?",
+        "hint_en": "Say yes; explain the sofa should have been delivered eight weeks ago and you've been put off three times without a binding date.",
+        "model_answer_de": "Ja. Mein Sofa hätte vor acht Wochen geliefert werden sollen, und ich bin seitdem dreimal ohne verbindlichen Termin vertröstet worden.",
+        "model_answer_en": "Yes. My sofa should have been delivered eight weeks ago, and since then I've been put off three times without a binding date.",
+        "reaction_de": "Das tut mir außerordentlich leid. Ich sehe den Vorgang gerade ein.",
+        "keywords": [
+          "hätte geliefert werden sollen",
+          "verbindlich",
+          "vertrösten"
+        ],
+        "tip": "Complex Konjunktiv II passive with modal: hätte geliefert werden sollen = should have been delivered."
+      },
+      {
+        "caller_de": "Es gibt leider Lieferengpässe bei unserem Hersteller. Das liegt nicht in unserer Hand.",
+        "caller_en": "Unfortunately there are supply bottlenecks at our manufacturer. That's out of our hands.",
+        "hint_en": "Say you understand supply problems can happen, but what bothers you is the lack of communication: nobody informed you proactively.",
+        "model_answer_de": "Dass es zu Lieferengpässen kommen kann, verstehe ich. Was mich jedoch stört, ist die mangelnde Kommunikation. Ich wurde kein einziges Mal von Ihnen aus informiert.",
+        "model_answer_en": "I understand that supply bottlenecks can happen. What bothers me, however, is the lack of communication. Not once did you inform me on your own initiative.",
+        "reaction_de": "Da haben Sie völlig recht, das ist nicht in Ordnung.",
+        "keywords": [
+          "es kommt zu",
+          "mangelnd",
+          "jedoch",
+          "kein einziges Mal"
+        ],
+        "tip": "'Was mich stört, ist ...' – focuses attention on the real issue. Very effective."
+      },
+      {
+        "caller_de": "Was würden Sie sich jetzt wünschen?",
+        "caller_en": "What would you like now?",
+        "hint_en": "Demand a binding delivery date within two weeks in writing; otherwise you'll withdraw from the contract and request a refund of the deposit.",
+        "model_answer_de": "Ich erwarte eine schriftliche Zusage für einen verbindlichen Liefertermin innerhalb von zwei Wochen. Andernfalls trete ich vom Kaufvertrag zurück und fordere die Anzahlung zurück.",
+        "model_answer_en": "I expect a written commitment to a binding delivery date within two weeks. Otherwise I'll withdraw from the purchase contract and demand the deposit back.",
+        "reaction_de": "Ich verstehe. Lassen Sie mich schauen, was ich tun kann.",
+        "keywords": [
+          "Zusage",
+          "andernfalls",
+          "zurücktreten von",
+          "Anzahlung"
+        ],
+        "tip": "'vom Vertrag zurücktreten' = to withdraw from a contract. 'andernfalls' = otherwise (formal)."
+      },
+      {
+        "caller_de": "Ich kann Ihnen einen Termin in zehn Tagen zusagen und als Entschädigung einen Gutschein über hundert Euro anbieten.",
+        "caller_en": "I can promise you a date in ten days and offer a voucher for a hundred euros as compensation.",
+        "hint_en": "Say you appreciate the gesture, but a voucher binds you to the shop again; you'd prefer the amount credited against the remaining payment.",
+        "model_answer_de": "Ich weiß die Geste zu schätzen, allerdings bindet mich ein Gutschein wieder an Ihr Haus. Mir wäre es lieber, wenn der Betrag mit der Restzahlung verrechnet würde.",
+        "model_answer_en": "I appreciate the gesture, but a voucher ties me to your store again. I'd prefer the amount to be offset against the remaining payment.",
+        "reaction_de": "Das ist nachvollziehbar. Das kann ich so veranlassen.",
+        "keywords": [
+          "zu schätzen wissen",
+          "verrechnen",
+          "Restzahlung"
+        ],
+        "tip": "'etwas zu schätzen wissen' = to appreciate something. Polite way to reject an offer."
+      },
+      {
+        "caller_de": "Gut, dann reduziert sich Ihre Restzahlung um hundert Euro. Die Bestätigung schicke ich Ihnen heute noch.",
+        "caller_en": "Okay, then your remaining payment is reduced by a hundred euros. I'll send you the confirmation today.",
+        "hint_en": "Thank him; acknowledge that he solved in five minutes what took eight weeks before, with a touch of irony but politely.",
+        "model_answer_de": "Vielen Dank. Ich muss schon sagen: Sie haben in fünf Minuten gelöst, was vorher acht Wochen gedauert hat. Das weiß ich wirklich zu schätzen.",
+        "model_answer_en": "Thank you. I must say: you solved in five minutes what previously took eight weeks. I really appreciate that.",
+        "reaction_de": "Haha, das nehme ich als Kompliment. Ich gebe es intern weiter.",
+        "keywords": [
+          "Ich muss schon sagen",
+          "lösen",
+          "intern"
+        ],
+        "tip": "Light irony, delivered politely, can make a point without burning bridges."
+      }
+    ],
+    "outro_de": "Stark! Bestimmt, sachlich und mit klaren Konsequenzen. So eskaliert man elegant.",
+    "outro_en": "Strong! Firm, factual and with clear consequences. That's how you escalate elegantly."
+  },
+  {
+    "id": "c1_ki_arbeitswelt",
+    "level": "C1",
+    "category": "opinion",
+    "title_de": "Künstliche Intelligenz und die Arbeitswelt",
+    "title_en": "Artificial intelligence and the world of work",
+    "role": "Lena ist deine Freundin und ziemlich skeptisch gegenüber KI.",
+    "role_en": "Lena is your friend and quite sceptical about AI.",
+    "intro_de": "Ich habe gelesen, dass KI in zehn Jahren die Hälfte aller Bürojobs übernimmt. Ehrlich gesagt macht mir das Angst. Wie siehst du das?",
+    "intro_en": "I read that in ten years AI will take over half of all office jobs. Honestly, that scares me. How do you see it?",
+    "function": "differenziert Stellung nehmen, Thesen relativieren, Prognosen formulieren",
+    "grammar_focus": "Konjunktiv II, Futur II, Nominalstil, Konzessivsätze",
+    "turns": [
+      {
+        "caller_de": "Die Hälfte aller Bürojobs! Glaubst du nicht auch, dass das eine Katastrophe wird?",
+        "caller_en": "Half of all office jobs! Don't you also think that'll be a disaster?",
+        "hint_en": "Relativise: such forecasts should be treated with caution; historically, technological change has destroyed jobs but also created new ones.",
+        "model_answer_de": "Solche Prognosen sollte man mit Vorsicht genießen. Historisch gesehen hat technologischer Wandel zwar Arbeitsplätze vernichtet, aber eben auch neue geschaffen.",
+        "model_answer_en": "Forecasts like that should be taken with a pinch of salt. Historically, technological change has destroyed jobs, admittedly, but it has also created new ones.",
+        "reaction_de": "Ja, schon, aber diesmal geht es so viel schneller.",
+        "keywords": [
+          "mit Vorsicht genießen",
+          "historisch gesehen",
+          "Wandel",
+          "vernichten"
+        ],
+        "tip": "'etwas mit Vorsicht genießen' = to take something with a pinch of salt."
+      },
+      {
+        "caller_de": "Aber diesmal geht es viel schneller. Die Leute haben gar keine Zeit, sich umzustellen.",
+        "caller_en": "But this time it's much faster. People have no time at all to adapt.",
+        "hint_en": "Concede that the speed is a real difference; that's exactly why politics and companies would have to invest much more in retraining.",
+        "model_answer_de": "Das Tempo ist tatsächlich ein entscheidender Unterschied. Gerade deshalb müssten Politik und Unternehmen deutlich mehr in Umschulung und Weiterbildung investieren.",
+        "model_answer_en": "The speed is indeed a crucial difference. Precisely for that reason, politics and companies would have to invest significantly more in retraining and further education.",
+        "reaction_de": "Und wer bezahlt das? Die Unternehmen sparen sich doch gerade die Leute!",
+        "keywords": [
+          "entscheidend",
+          "gerade deshalb",
+          "Umschulung",
+          "investieren in"
+        ],
+        "tip": "'gerade deshalb' = precisely for that reason. Turns the opponent's argument into yours."
+      },
+      {
+        "caller_de": "Und wer soll das bezahlen? Die Firmen sparen sich doch genau dadurch die Leute.",
+        "caller_en": "And who's supposed to pay for it? Companies save on staff precisely that way.",
+        "hint_en": "Mention a possible model: some economists suggest taxing productivity gains from automation more heavily, although that's controversial.",
+        "model_answer_de": "Einige Ökonomen schlagen vor, die durch Automatisierung erzielten Produktivitätsgewinne stärker zu besteuern, wenngleich das durchaus umstritten ist.",
+        "model_answer_en": "Some economists suggest taxing the productivity gains achieved through automation more heavily, although that is quite controversial.",
+        "reaction_de": "Eine Robotersteuer? Interessant, davon habe ich schon mal gehört.",
+        "keywords": [
+          "erzielen",
+          "Produktivitätsgewinn",
+          "besteuern",
+          "wenngleich",
+          "umstritten"
+        ],
+        "tip": "Extended participle: 'die durch Automatisierung erzielten Gewinne'. Classic C1 structure."
+      },
+      {
+        "caller_de": "Und du persönlich? Machst du dir keine Sorgen um deinen eigenen Job?",
+        "caller_en": "And you personally? Aren't you worried about your own job?",
+        "hint_en": "Say you'd be lying if you claimed to be completely unconcerned, but you see AI more as a tool that takes over routine tasks.",
+        "model_answer_de": "Ich würde lügen, wenn ich behaupten würde, es ließe mich völlig kalt. Ich sehe KI aber eher als Werkzeug, das mir Routineaufgaben abnimmt.",
+        "model_answer_en": "I'd be lying if I claimed it left me completely cold. But I see AI more as a tool that takes routine tasks off my hands.",
+        "reaction_de": "Na ja, solange es nur die langweiligen Aufgaben sind.",
+        "keywords": [
+          "kaltlassen",
+          "Werkzeug",
+          "abnehmen",
+          "Routineaufgabe"
+        ],
+        "tip": "'Das lässt mich kalt' = that leaves me cold / I don't care. 'jemandem etwas abnehmen' = to take something off someone's hands."
+      },
+      {
+        "caller_de": "Und wie wird die Arbeitswelt deiner Meinung nach in zehn Jahren aussehen?",
+        "caller_en": "And what do you think the world of work will look like in ten years?",
+        "hint_en": "Make a cautious forecast: by then many jobs will probably have changed rather than disappeared; human skills like empathy and judgement will be more valuable.",
+        "model_answer_de": "Bis dahin werden sich viele Berufe vermutlich eher verändert haben, als dass sie verschwunden sind. Menschliche Fähigkeiten wie Empathie und Urteilsvermögen dürften sogar an Wert gewinnen.",
+        "model_answer_en": "By then many jobs will probably have changed rather than disappeared. Human skills like empathy and judgement are even likely to gain in value.",
+        "reaction_de": "Das ist eine erstaunlich optimistische Sichtweise. Du hast mich etwas beruhigt.",
+        "keywords": [
+          "Futur II",
+          "eher ... als dass",
+          "Urteilsvermögen",
+          "an Wert gewinnen"
+        ],
+        "tip": "Futur II for completed future events: werden sich verändert haben. 'eher ..., als dass ...' = rather ... than ..."
+      }
+    ],
+    "outro_de": "Sehr reflektiert! Du hast relativiert, eingeräumt und eine eigene Prognose gewagt. Typisch C1.",
+    "outro_en": "Very thoughtful! You qualified, conceded and ventured your own forecast. Typical C1."
+  },
+  {
+    "id": "c1_wohnungsmarkt_debatte",
+    "level": "C1",
+    "category": "opinion",
+    "title_de": "Mietendeckel und Wohnungsnot",
+    "title_en": "Rent caps and the housing shortage",
+    "role": "Lena ist deine Freundin und vertritt eine klar linke Position: Sie will Wohnungskonzerne enteignen.",
+    "role_en": "Lena is your friend and takes a clearly left-wing stance: she wants to expropriate large housing companies.",
+    "intro_de": "Ich war heute auf einer Demo für die Enteignung großer Wohnungskonzerne. Ich finde, das ist der einzige Weg. Widersprich mir ruhig!",
+    "intro_en": "I was at a demo today for expropriating large housing companies. I think it's the only way. Feel free to disagree with me!",
+    "function": "eine Gegenposition vertreten, Ursachen analysieren, Alternativen aufzeigen",
+    "grammar_focus": "Nominalstil, Konnektoren (infolgedessen, demzufolge), Konjunktiv II",
+    "turns": [
+      {
+        "caller_de": "Die Konzerne treiben die Mieten hoch. Enteignung ist die einzige Lösung, oder?",
+        "caller_en": "The corporations are driving rents up. Expropriation is the only solution, right?",
+        "hint_en": "Say you share her concern, but doubt that expropriation would create even a single new flat.",
+        "model_answer_de": "Deine Sorge teile ich voll und ganz. Ich bezweifle allerdings, dass durch eine Enteignung auch nur eine einzige neue Wohnung entstehen würde.",
+        "model_answer_en": "I fully share your concern. However, I doubt that expropriation would create even a single new flat.",
+        "reaction_de": "Darum geht es doch gar nicht! Es geht darum, dass die bestehenden Wohnungen bezahlbar bleiben.",
+        "keywords": [
+          "teilen",
+          "bezweifeln",
+          "entstehen",
+          "auch nur"
+        ],
+        "tip": "Agree with the concern, then disagree with the solution: a classic diplomatic move."
+      },
+      {
+        "caller_de": "Es geht darum, dass die bestehenden Wohnungen bezahlbar bleiben!",
+        "caller_en": "It's about keeping existing flats affordable!",
+        "hint_en": "Argue that the root of the problem is a shortage of supply; as long as too little is built, demand will keep pushing prices up.",
+        "model_answer_de": "Die Wurzel des Problems ist doch das knappe Angebot. Solange zu wenig gebaut wird, treibt die Nachfrage die Preise zwangsläufig weiter nach oben.",
+        "model_answer_en": "The root of the problem is surely the scarce supply. As long as too little is built, demand will inevitably keep pushing prices up.",
+        "reaction_de": "Aber es wird ja gebaut, nur eben Luxuswohnungen!",
+        "keywords": [
+          "Wurzel",
+          "Angebot",
+          "Nachfrage",
+          "zwangsläufig"
+        ],
+        "tip": "'zwangsläufig' = inevitably. Supply and demand: Angebot und Nachfrage."
+      },
+      {
+        "caller_de": "Aber gebaut werden doch nur Luxuswohnungen, die sich niemand leisten kann!",
+        "caller_en": "But only luxury flats are being built, which nobody can afford!",
+        "hint_en": "Agree this is a valid point; suggest the state should therefore build much more social housing itself, as Vienna does.",
+        "model_answer_de": "Da hast du einen wunden Punkt getroffen. Demzufolge müsste der Staat selbst massiv in den sozialen Wohnungsbau investieren, so wie es Wien seit Jahrzehnten vormacht.",
+        "model_answer_en": "You've hit a sore spot there. Consequently, the state would have to invest massively in social housing itself, as Vienna has been demonstrating for decades.",
+        "reaction_de": "Wien, ja! Da zahlen die Leute wirklich viel weniger.",
+        "keywords": [
+          "wunder Punkt",
+          "demzufolge",
+          "sozialer Wohnungsbau",
+          "vormachen"
+        ],
+        "tip": "'einen wunden Punkt treffen' = to touch a sore spot. 'vormachen' = to show how it's done."
+      },
+      {
+        "caller_de": "Und was hältst du von der Mietpreisbremse?",
+        "caller_en": "And what do you think of the rent brake?",
+        "hint_en": "Say in principle it's sensible, but in practice it's often circumvented, for example via furnished flats, and violations are rarely punished.",
+        "model_answer_de": "Im Prinzip ist sie sinnvoll. In der Praxis wird sie jedoch häufig umgangen, etwa über möblierte Wohnungen, und Verstöße werden kaum geahndet.",
+        "model_answer_en": "In principle it makes sense. In practice, however, it's often circumvented, for example through furnished flats, and violations are rarely punished.",
+        "reaction_de": "Genau, mein Kollege zahlt für ein möbliertes Zimmer achthundert Euro!",
+        "keywords": [
+          "im Prinzip",
+          "in der Praxis",
+          "umgehen",
+          "ahnden",
+          "Verstoß"
+        ],
+        "tip": "'umgehen' (inseparable, stress on -geh-) = to circumvent. 'ahnden' = to punish (formal)."
+      },
+      {
+        "caller_de": "Okay, wir sind uns nicht ganz einig. Wo liegt denn unser gemeinsamer Nenner?",
+        "caller_en": "Okay, we don't completely agree. Where is our common ground?",
+        "hint_en": "Summarise the common ground: you both agree housing must not be just a commodity; you only disagree on the means.",
+        "model_answer_de": "Ich würde sagen, wir sind uns einig, dass Wohnen keine reine Ware sein darf. Uneinig sind wir uns lediglich über die Mittel.",
+        "model_answer_en": "I'd say we agree that housing must not be a mere commodity. We only disagree on the means.",
+        "reaction_de": "Schön gesagt. Darauf können wir uns einigen.",
+        "keywords": [
+          "sich einig sein",
+          "Ware",
+          "lediglich",
+          "Mittel"
+        ],
+        "tip": "Naming the common ground ends a debate constructively."
+      }
+    ],
+    "outro_de": "Wunderbar diskutiert! Du hast widersprochen, ohne zu verletzen, und am Ende Brücken gebaut.",
+    "outro_en": "Wonderfully discussed! You disagreed without hurting, and built bridges at the end."
+  },
+  {
+    "id": "c1_fachkraefte_einwanderung",
+    "level": "C1",
+    "category": "opinion",
+    "title_de": "Fachkräftemangel und Einwanderung",
+    "title_en": "Skills shortage and immigration",
+    "role": "Lena ist Moderatorin einer Radiosendung, in der Zugewanderte zu Wort kommen.",
+    "role_en": "Lena hosts a radio show where immigrants get to have their say.",
+    "intro_de": "Willkommen in unserer Sendung 'Neue Stimmen'. Heute sprechen wir über Fachkräfte aus dem Ausland, und Sie sind unser Gast.",
+    "intro_en": "Welcome to our show 'New Voices'. Today we're talking about skilled workers from abroad, and you're our guest.",
+    "function": "eigene Erfahrungen verallgemeinern, Kritik am System üben, Vorschläge machen",
+    "grammar_focus": "Passiversatzformen, Nominalstil, Konjunktiv II der Vergangenheit",
+    "turns": [
+      {
+        "caller_de": "Deutschland sucht händeringend Fachkräfte. Fühlen Sie sich hier willkommen?",
+        "caller_en": "Germany is desperately looking for skilled workers. Do you feel welcome here?",
+        "hint_en": "Answer in a nuanced way: in daily life and at work mostly yes, but the bureaucracy often sends the opposite signal.",
+        "model_answer_de": "Das ist eine vielschichtige Frage. Im Alltag und im Job überwiegend ja, aber die Bürokratie sendet oft das gegenteilige Signal.",
+        "model_answer_en": "That's a complex question. In everyday life and at work mostly yes, but the bureaucracy often sends the opposite signal.",
+        "reaction_de": "Das hören wir häufig. Können Sie ein Beispiel nennen?",
+        "keywords": [
+          "vielschichtig",
+          "überwiegend",
+          "gegenteilig",
+          "Signal senden"
+        ],
+        "tip": "'vielschichtig' = multi-layered, complex. Signals a nuanced answer."
+      },
+      {
+        "caller_de": "Können Sie ein konkretes Beispiel nennen?",
+        "caller_en": "Can you give a concrete example?",
+        "hint_en": "Say the recognition of your degree took almost a year, during which you weren't allowed to work in your profession.",
+        "model_answer_de": "Die Anerkennung meines Abschlusses hat fast ein Jahr gedauert. In dieser Zeit durfte ich nicht in meinem Beruf arbeiten, obwohl die Branche dringend Leute suchte.",
+        "model_answer_en": "The recognition of my degree took almost a year. During that time I wasn't allowed to work in my profession, although the sector was desperately looking for people.",
+        "reaction_de": "Ein Jahr, das ist absurd lang.",
+        "keywords": [
+          "Anerkennung",
+          "Abschluss",
+          "Branche",
+          "dringend"
+        ],
+        "tip": "'Anerkennung' = recognition (of qualifications)."
+      },
+      {
+        "caller_de": "Was hätte Ihnen in dieser Zeit geholfen?",
+        "caller_en": "What would have helped you during that time?",
+        "hint_en": "Say a central contact point would have helped, instead of being sent from one authority to another.",
+        "model_answer_de": "Eine zentrale Anlaufstelle hätte enorm geholfen, statt von einer Behörde zur nächsten geschickt zu werden.",
+        "model_answer_en": "A central point of contact would have helped enormously, instead of being sent from one authority to the next.",
+        "reaction_de": "Das klingt nach einem einfachen Vorschlag. Warum gibt es das nicht längst?",
+        "keywords": [
+          "Anlaufstelle",
+          "statt ... zu",
+          "Behörde",
+          "hätte geholfen"
+        ],
+        "tip": "'statt ... zu' + infinitive = instead of ...ing."
+      },
+      {
+        "caller_de": "Warum, glauben Sie, ist das noch nicht umgesetzt worden?",
+        "caller_en": "Why, do you think, hasn't that been implemented yet?",
+        "hint_en": "Say you can only speculate, but federalism plays a role: responsibilities are spread across federal states, which makes uniform solutions difficult.",
+        "model_answer_de": "Darüber kann ich nur spekulieren. Der Föderalismus dürfte eine Rolle spielen: Die Zuständigkeiten sind auf die Länder verteilt, was einheitliche Lösungen erschwert.",
+        "model_answer_en": "I can only speculate about that. Federalism probably plays a role: responsibilities are spread across the states, which makes uniform solutions difficult.",
+        "reaction_de": "Eine sehr kluge Analyse. Der deutsche Föderalismus, ein Dauerthema.",
+        "keywords": [
+          "spekulieren",
+          "Föderalismus",
+          "Zuständigkeit",
+          "einheitlich",
+          "erschweren"
+        ],
+        "tip": "Hedging: 'Darüber kann ich nur spekulieren', 'dürfte eine Rolle spielen'."
+      },
+      {
+        "caller_de": "Zum Schluss: Was würden Sie Menschen raten, die überlegen, nach Deutschland zu kommen?",
+        "caller_en": "Finally: what would you advise people considering coming to Germany?",
+        "hint_en": "Advise them to start learning German early and to bring a lot of patience; the effort is worth it, though.",
+        "model_answer_de": "Ich würde ihnen raten, möglichst früh mit dem Deutschlernen anzufangen und eine gehörige Portion Geduld mitzubringen. Die Mühe lohnt sich aber.",
+        "model_answer_en": "I'd advise them to start learning German as early as possible and bring a good dose of patience. But the effort is worth it.",
+        "reaction_de": "Ein schönes Schlusswort. Vielen Dank, dass Sie bei uns waren!",
+        "keywords": [
+          "raten",
+          "eine gehörige Portion",
+          "Geduld",
+          "sich lohnen"
+        ],
+        "tip": "'eine gehörige Portion Geduld' = a good deal of patience. Idiomatic."
+      }
+    ],
+    "outro_de": "Was für ein Radiointerview! Persönlich, analytisch und konstruktiv. Die Hörer wären begeistert.",
+    "outro_en": "What a radio interview! Personal, analytical and constructive. The listeners would be thrilled."
+  },
+  {
+    "id": "c1_flugausfall_entschaedigung",
+    "level": "C1",
+    "category": "travel",
+    "title_de": "Flugausfall und Entschädigung",
+    "title_en": "Flight cancellation and compensation",
+    "role": "Lena spielt eine Mitarbeiterin im Kundenservice einer Airline, die die Entschädigung vermeiden möchte.",
+    "role_en": "Lena plays an airline customer service agent who wants to avoid paying compensation.",
+    "intro_de": "Dein Flug nach Lissabon wurde gestrichen, angeblich wegen außergewöhnlicher Umstände. Du glaubst das nicht. Ich bin von der Airline.",
+    "intro_en": "Your flight to Lisbon was cancelled, supposedly due to extraordinary circumstances. You don't believe it. I'm from the airline.",
+    "function": "Ansprüche begründen, Ausflüchte entkräften, mit Konsequenzen drohen, ohne unhöflich zu werden",
+    "grammar_focus": "Konjunktiv I, Nominalstil, Passiv, kausale Präpositionen",
+    "turns": [
+      {
+        "caller_de": "Leider war die Annullierung auf außergewöhnliche Umstände zurückzuführen. Deshalb besteht kein Anspruch auf Entschädigung.",
+        "caller_en": "Unfortunately the cancellation was due to extraordinary circumstances. Therefore there's no right to compensation.",
+        "hint_en": "Say you were told at the gate the reason was a lack of crew; that's an organisational problem, not an extraordinary circumstance.",
+        "model_answer_de": "Am Gate wurde uns mitgeteilt, es habe an fehlendem Personal gelegen. Das ist jedoch ein organisatorisches Problem und kein außergewöhnlicher Umstand.",
+        "model_answer_en": "At the gate we were told it was due to a lack of staff. That, however, is an organisational problem and not an extraordinary circumstance.",
+        "reaction_de": "Hm, mir liegt hier eine andere Information vor.",
+        "keywords": [
+          "mitteilen",
+          "Konjunktiv I",
+          "liegen an",
+          "organisatorisch"
+        ],
+        "tip": "Konjunktiv I for reported speech: es habe an ... gelegen. Shows you're quoting, not claiming."
+      },
+      {
+        "caller_de": "In unserem System steht, es habe ein technisches Problem gegeben.",
+        "caller_en": "Our system says there was a technical problem.",
+        "hint_en": "Point out that, according to EU case law, technical defects generally don't count as extraordinary circumstances either.",
+        "model_answer_de": "Selbst dann: Nach der Rechtsprechung des Europäischen Gerichtshofs gelten technische Defekte in der Regel nicht als außergewöhnliche Umstände.",
+        "model_answer_en": "Even so: according to the case law of the European Court of Justice, technical defects generally don't count as extraordinary circumstances.",
+        "reaction_de": "Da müsste ich Rücksprache mit der Fachabteilung halten.",
+        "keywords": [
+          "Rechtsprechung",
+          "gelten als",
+          "in der Regel",
+          "Defekt"
+        ],
+        "tip": "'gelten als' = to count as, be considered."
+      },
+      {
+        "caller_de": "Ich müsste das mit der Fachabteilung klären. Das kann einige Wochen dauern.",
+        "caller_en": "I'd have to check with the department. That may take a few weeks.",
+        "hint_en": "Say you'll give them fourteen days; after that you'll pass the case to an arbitration board or a passenger rights portal.",
+        "model_answer_de": "Ich räume Ihnen dafür eine Frist von vierzehn Tagen ein. Sollte bis dahin keine Zahlung erfolgen, übergebe ich den Fall der Schlichtungsstelle.",
+        "model_answer_en": "I'll grant you a deadline of fourteen days for that. Should no payment be made by then, I'll hand the case over to the arbitration board.",
+        "reaction_de": "Das ist Ihr gutes Recht, natürlich.",
+        "keywords": [
+          "eine Frist einräumen",
+          "Sollte ...",
+          "erfolgen",
+          "Schlichtungsstelle"
+        ],
+        "tip": "Conditional with 'Sollte' at the start replaces 'Falls ...': Sollte keine Zahlung erfolgen, ..."
+      },
+      {
+        "caller_de": "Alternativ könnte ich Ihnen einen Reisegutschein über dreihundert Euro anbieten, sofort.",
+        "caller_en": "Alternatively, I could offer you a travel voucher for three hundred euros, right away.",
+        "hint_en": "Decline politely: the statutory compensation for this distance is four hundred euros and is payable in money; you insist on payment.",
+        "model_answer_de": "Danke, aber die gesetzliche Ausgleichszahlung für diese Strecke beträgt vierhundert Euro und ist in Geld zu leisten. Darauf bestehe ich.",
+        "model_answer_en": "Thank you, but the statutory compensation for this distance is four hundred euros and is payable in cash. I insist on that.",
+        "reaction_de": "Ich verstehe. Ich leite das als dringend weiter.",
+        "keywords": [
+          "Ausgleichszahlung",
+          "betragen",
+          "sein + zu",
+          "bestehen auf"
+        ],
+        "tip": "'ist zu leisten' = must be paid (Passiversatz: sein + zu + Infinitiv)."
+      },
+      {
+        "caller_de": "Ich habe den Vorgang als dringend markiert. Sie erhalten innerhalb von vierzehn Tagen eine Rückmeldung.",
+        "caller_en": "I've marked the case as urgent. You'll receive a response within fourteen days.",
+        "hint_en": "Thank her, ask for the case number, and say you'll confirm the conversation in writing by email.",
+        "model_answer_de": "Vielen Dank. Nennen Sie mir bitte noch die Vorgangsnummer? Ich werde unser Gespräch zusätzlich per E-Mail schriftlich bestätigen.",
+        "model_answer_en": "Thank you. Could you please give me the case number? I'll also confirm our conversation in writing by email.",
+        "reaction_de": "Natürlich. Die Nummer lautet L, S, null acht fünfzehn.",
+        "keywords": [
+          "Vorgangsnummer",
+          "bestätigen",
+          "zusätzlich"
+        ],
+        "tip": "Fun fact: 'null-acht-fünfzehn' (08/15) is also a German idiom for 'run-of-the-mill'."
+      }
+    ],
+    "outro_de": "Brillant! Du hast dich auf das Recht berufen und dich nicht mit einem Gutschein abspeisen lassen.",
+    "outro_en": "Brilliant! You invoked the law and didn't let yourself be fobbed off with a voucher."
+  },
+  {
+    "id": "c1_freundin_beraten",
+    "level": "C1",
+    "category": "social",
+    "title_de": "Eine Freundin in einer Lebenskrise beraten",
+    "title_en": "Advising a friend in a life crisis",
+    "role": "Lena ist deine Freundin. Sie überlegt, ihren sicheren Job zu kündigen und eine Konditorei zu eröffnen.",
+    "role_en": "Lena is your friend. She's thinking about quitting her secure job to open a patisserie.",
+    "intro_de": "Ich muss dir was erzählen. Ich überlege ernsthaft, meinen Job hinzuschmeißen und eine eigene Konditorei aufzumachen. Bin ich verrückt?",
+    "intro_en": "I have to tell you something. I'm seriously thinking of quitting my job and opening my own patisserie. Am I crazy?",
+    "function": "zuhören, empathisch reagieren, behutsam Bedenken äußern, ermutigen",
+    "grammar_focus": "Modalpartikeln, Konjunktiv II, Redewendungen",
+    "turns": [
+      {
+        "caller_de": "Bin ich verrückt? Sag ehrlich!",
+        "caller_en": "Am I crazy? Be honest!",
+        "hint_en": "Say not at all; you've noticed for ages how her eyes light up when she talks about baking.",
+        "model_answer_de": "Überhaupt nicht! Mir fällt schon ewig auf, wie deine Augen leuchten, wenn du vom Backen erzählst.",
+        "model_answer_en": "Not at all! I've noticed for ages how your eyes light up when you talk about baking.",
+        "reaction_de": "Echt? Das ist süß von dir. Aber ich habe auch total Angst.",
+        "keywords": [
+          "auffallen",
+          "ewig",
+          "leuchten"
+        ],
+        "tip": "Start with empathy before raising concerns."
+      },
+      {
+        "caller_de": "Aber ich habe Angst. Was ist, wenn es schiefgeht und ich alles verliere?",
+        "caller_en": "But I'm scared. What if it goes wrong and I lose everything?",
+        "hint_en": "Acknowledge the fear as justified; ask cautiously whether she's already drawn up a realistic business plan.",
+        "model_answer_de": "Die Angst ist ja auch berechtigt. Darf ich mal vorsichtig fragen: Hast du schon einen realistischen Businessplan aufgestellt?",
+        "model_answer_en": "The fear is justified, after all. May I ask carefully: have you already drawn up a realistic business plan?",
+        "reaction_de": "Ähm, so halb. Ich habe ein paar Zahlen auf einem Zettel.",
+        "keywords": [
+          "berechtigt",
+          "vorsichtig",
+          "Businessplan aufstellen"
+        ],
+        "tip": "Modal particles 'ja' and 'mal' make speech warmer and less direct."
+      },
+      {
+        "caller_de": "So halb. Ich habe ein paar Zahlen auf einem Zettel. Reicht das nicht?",
+        "caller_en": "Sort of. I have some numbers on a piece of paper. Isn't that enough?",
+        "hint_en": "Gently say you don't want to rain on her parade, but before she quits, she should get advice, for example from the Chamber of Commerce.",
+        "model_answer_de": "Ich will dir wirklich nicht die Suppe versalzen, aber bevor du kündigst, solltest du dich gründlich beraten lassen, zum Beispiel bei der Industrie- und Handelskammer.",
+        "model_answer_en": "I really don't want to rain on your parade, but before you quit, you should get thorough advice, for example from the Chamber of Commerce.",
+        "reaction_de": "Die Suppe versalzen, haha. Aber du hast recht.",
+        "keywords": [
+          "die Suppe versalzen",
+          "sich beraten lassen",
+          "gründlich"
+        ],
+        "tip": "'jemandem die Suppe versalzen' = to spoil someone's plans (literally: over-salt their soup)."
+      },
+      {
+        "caller_de": "Und wenn ich erst mal in Teilzeit gehe und nebenbei teste, ob die Leute meine Torten kaufen?",
+        "caller_en": "And what if I go part-time first and test on the side whether people buy my cakes?",
+        "hint_en": "Say that's a great idea: that way she wouldn't have to put all her eggs in one basket, and could test the market at a weekly market stall.",
+        "model_answer_de": "Das finde ich klasse! So müsstest du nicht alles auf eine Karte setzen und könntest den Markt zum Beispiel mit einem Stand auf dem Wochenmarkt testen.",
+        "model_answer_en": "I think that's great! That way you wouldn't have to put all your eggs in one basket and could test the market, for example with a stall at the weekly market.",
+        "reaction_de": "Ein Stand auf dem Wochenmarkt! Warum bin ich da nicht selbst drauf gekommen?",
+        "keywords": [
+          "alles auf eine Karte setzen",
+          "Wochenmarkt",
+          "testen"
+        ],
+        "tip": "'alles auf eine Karte setzen' = to put all your eggs in one basket."
+      },
+      {
+        "caller_de": "Danke dir. Du hilfst mir echt, einen klaren Kopf zu bekommen.",
+        "caller_en": "Thank you. You're really helping me get a clear head.",
+        "hint_en": "Encourage her: whatever she decides, you'll back her; and you'll buy the very first cake.",
+        "model_answer_de": "Wie auch immer du dich entscheidest, ich stehe hinter dir. Und die allererste Torte kaufe sowieso ich!",
+        "model_answer_en": "Whatever you decide, I've got your back. And I'm buying the very first cake anyway!",
+        "reaction_de": "Abgemacht! Die erste Torte geht aufs Haus.",
+        "keywords": [
+          "wie auch immer",
+          "hinter jemandem stehen",
+          "aufs Haus"
+        ],
+        "tip": "'hinter jemandem stehen' = to support someone. 'aufs Haus' = on the house."
+      }
+    ],
+    "outro_de": "So eine Freundin wünscht man sich! Einfühlsam, ehrlich und mit genau den richtigen Redewendungen.",
+    "outro_en": "Everyone wishes for a friend like that! Empathetic, honest and with exactly the right idioms."
+  },
+  {
+    "id": "c1_redewendungen_alltag",
+    "level": "C1",
+    "category": "daily_life",
+    "title_de": "Redewendungen im Alltag",
+    "title_en": "Idioms in everyday life",
+    "role": "Lena ist deine Freundin und erzählt von ihrer chaotischen Woche, voller Redewendungen.",
+    "role_en": "Lena is your friend and tells you about her chaotic week, full of idioms.",
+    "intro_de": "Heute wird's idiomatisch! Ich erzähle dir von meiner Woche, und du reagierst mit passenden Redewendungen. Bereit?",
+    "intro_en": "Today it gets idiomatic! I'll tell you about my week and you react with fitting idioms. Ready?",
+    "function": "idiomatisch reagieren, Redewendungen verstehen und anwenden",
+    "grammar_focus": "feste Wendungen, Modalpartikeln",
+    "turns": [
+      {
+        "caller_de": "Also, am Montag hat mein Chef mir ein riesiges Projekt gegeben, und ich hatte keine Ahnung, wo ich anfangen soll.",
+        "caller_en": "So, on Monday my boss gave me a huge project, and I had no idea where to start.",
+        "hint_en": "React: say that sounds like she was thrown in at the deep end.",
+        "model_answer_de": "Oh je, da wurdest du ja richtig ins kalte Wasser geworfen!",
+        "model_answer_en": "Oh dear, you were really thrown in at the deep end!",
+        "reaction_de": "Genau! Ins eiskalte Wasser sogar.",
+        "keywords": [
+          "ins kalte Wasser werfen"
+        ],
+        "tip": "'ins kalte Wasser geworfen werden' = to be thrown in at the deep end."
+      },
+      {
+        "caller_de": "Und dann hat mein Kollege beim Meeting einfach meine Idee als seine eigene präsentiert!",
+        "caller_en": "And then my colleague just presented my idea as his own in the meeting!",
+        "hint_en": "React indignantly: say that's outrageous, he adorned himself with borrowed plumes; you'd have been furious.",
+        "model_answer_de": "Das ist ja unerhört! Der hat sich mit fremden Federn geschmückt. Ich wäre an deiner Stelle auf hundertachtzig gewesen.",
+        "model_answer_en": "That's outrageous! He took credit for someone else's work. In your place I'd have been fuming.",
+        "reaction_de": "Auf hundertachtzig war ich auch! Aber ich habe mir nichts anmerken lassen.",
+        "keywords": [
+          "sich mit fremden Federn schmücken",
+          "auf hundertachtzig sein",
+          "unerhört"
+        ],
+        "tip": "'sich mit fremden Federn schmücken' = to take credit for others' work. 'auf hundertachtzig sein' = to be fuming."
+      },
+      {
+        "caller_de": "Am Ende hat es mein Chef aber gemerkt und mich öffentlich gelobt.",
+        "caller_en": "But in the end my boss noticed and praised me publicly.",
+        "hint_en": "Say that serves him right; lies have short legs, as they say.",
+        "model_answer_de": "Geschieht ihm recht! Lügen haben eben kurze Beine, wie man so schön sagt.",
+        "model_answer_en": "Serves him right! Lies don't get you far, as they say.",
+        "reaction_de": "Haha, genau. Das war Balsam für meine Seele.",
+        "keywords": [
+          "Geschieht ihm recht",
+          "Lügen haben kurze Beine"
+        ],
+        "tip": "'Lügen haben kurze Beine' = lies have short legs, the truth comes out."
+      },
+      {
+        "caller_de": "Und am Freitag habe ich dann meinen Schlüssel in der Wohnung vergessen und musste den Schlüsseldienst rufen. Hundertachtzig Euro!",
+        "caller_en": "And on Friday I left my key in the flat and had to call a locksmith. A hundred eighty euros!",
+        "hint_en": "Sympathise: that's really annoying, but say she should take it with humour; it's not the end of the world.",
+        "model_answer_de": "So ein Pech! Aber nimm's mit Humor, davon geht die Welt nicht unter.",
+        "model_answer_en": "What bad luck! But take it with humour, it's not the end of the world.",
+        "reaction_de": "Stimmt. Aber mein Konto ist jetzt im Keller.",
+        "keywords": [
+          "mit Humor nehmen",
+          "davon geht die Welt nicht unter",
+          "Pech"
+        ],
+        "tip": "'Davon geht die Welt nicht unter' = it's not the end of the world."
+      },
+      {
+        "caller_de": "Ich glaube, ich brauche jetzt erst mal ein ruhiges Wochenende. Was meinst du?",
+        "caller_en": "I think I need a quiet weekend first. What do you think?",
+        "hint_en": "Agree: she's earned it; tell her to put her feet up and let her soul dangle.",
+        "model_answer_de": "Absolut, das hast du dir redlich verdient. Leg die Füße hoch und lass mal so richtig die Seele baumeln!",
+        "model_answer_en": "Absolutely, you've truly earned it. Put your feet up and really unwind!",
+        "reaction_de": "Das mache ich. Danke, dass du mir immer so geduldig zuhörst!",
+        "keywords": [
+          "sich redlich verdienen",
+          "die Füße hochlegen",
+          "die Seele baumeln lassen"
+        ],
+        "tip": "'die Seele baumeln lassen' = to completely relax (literally: let the soul dangle)."
+      }
+    ],
+    "outro_de": "Na, du bist ja ein richtiger Redewendungs-Profi! Da bleibt kein Auge trocken.",
+    "outro_en": "Well, you're a real idiom pro! Not a dry eye in the house."
+  },
+  {
+    "id": "c1_funktion_diplomatisch_widersprechen",
+    "level": "C1",
+    "category": "functions",
+    "title_de": "Diplomatisch widersprechen",
+    "title_en": "Disagreeing diplomatically",
+    "role": "Lena spielt eine sehr selbstbewusste Projektleiterin, die keinen Widerspruch gewohnt ist.",
+    "role_en": "Lena plays a very self-confident project manager who isn't used to being contradicted.",
+    "intro_de": "Ich bin heute deine Projektleiterin, und ich habe immer recht. Glaube ich zumindest. Widersprich mir, aber so diplomatisch wie möglich!",
+    "intro_en": "Today I'm your project manager, and I'm always right. At least I think so. Contradict me, but as diplomatically as possible!",
+    "function": "diplomatisch widersprechen, Einwände abfedern, Alternativen vorschlagen",
+    "grammar_focus": "Konjunktiv II, Abtönung, Redemittel (Ich gebe zu bedenken, dass...)",
+    "turns": [
+      {
+        "caller_de": "Wir launchen die App nächste Woche, auch ohne die letzten Tests. Das wird schon gutgehen.",
+        "caller_en": "We're launching the app next week, even without the final tests. It'll be fine.",
+        "hint_en": "Raise a concern diplomatically: you'd like to point out that an untested launch could damage customer trust.",
+        "model_answer_de": "Ich gebe zu bedenken, dass ein Launch ohne abschließende Tests das Vertrauen der Kunden nachhaltig beschädigen könnte.",
+        "model_answer_en": "I'd like to point out that a launch without final testing could do lasting damage to customer trust.",
+        "reaction_de": "Ach, das ist doch übertrieben. Bugs kann man nachträglich fixen.",
+        "keywords": [
+          "zu bedenken geben",
+          "abschließend",
+          "nachhaltig",
+          "beschädigen"
+        ],
+        "tip": "'Ich gebe zu bedenken, dass ...' = I'd ask you to consider that ... Formal, diplomatic."
+      },
+      {
+        "caller_de": "Ach, das ist doch übertrieben. Bugs kann man auch nachträglich beheben.",
+        "caller_en": "Oh, that's exaggerated. Bugs can be fixed afterwards.",
+        "hint_en": "Partly agree, then counter: in principle yes, but with payment functions even a small error could have serious consequences.",
+        "model_answer_de": "Im Grunde haben Sie recht. Bei den Zahlungsfunktionen könnte allerdings schon ein kleiner Fehler gravierende Folgen haben.",
+        "model_answer_en": "Basically you're right. With the payment functions, however, even a small error could have serious consequences.",
+        "reaction_de": "Hm. Die Zahlungsfunktionen, okay, das ist ein Punkt.",
+        "keywords": [
+          "im Grunde",
+          "gravierend",
+          "Folge",
+          "allerdings"
+        ],
+        "tip": "'Ja, aber' structure: agree in principle (im Grunde), then qualify (allerdings)."
+      },
+      {
+        "caller_de": "Aber der Termin ist mit dem Vorstand abgesprochen. Den können wir nicht verschieben.",
+        "caller_en": "But the date has been agreed with the board. We can't postpone it.",
+        "hint_en": "Suggest a compromise: would it be conceivable to launch on time but without the payment function, and add it a week later?",
+        "model_answer_de": "Wäre es denkbar, termingerecht zu starten, aber die Zahlungsfunktion erst eine Woche später freizuschalten?",
+        "model_answer_en": "Would it be conceivable to launch on time but only activate the payment function a week later?",
+        "reaction_de": "Interessant. So hätten wir den Termin und trotzdem Sicherheit.",
+        "keywords": [
+          "denkbar",
+          "termingerecht",
+          "freischalten"
+        ],
+        "tip": "Phrasing a counter-proposal as a question ('Wäre es denkbar ...?') lets the other person save face."
+      },
+      {
+        "caller_de": "Und was, wenn der Vorstand das als Rückzieher sieht?",
+        "caller_en": "And what if the board sees that as backing down?",
+        "hint_en": "Suggest framing it positively: as a deliberate, staged rollout that shows responsibility, not as a delay.",
+        "model_answer_de": "Man könnte es als bewusst gestaffelten Rollout kommunizieren. Das zeugt eher von Verantwortungsbewusstsein als von einer Verzögerung.",
+        "model_answer_en": "We could communicate it as a deliberately staged rollout. That shows responsibility rather than a delay.",
+        "reaction_de": "Gestaffelter Rollout, das klingt sogar professionell. Gefällt mir.",
+        "keywords": [
+          "gestaffelt",
+          "zeugen von",
+          "Verantwortungsbewusstsein"
+        ],
+        "tip": "'von etwas zeugen' = to show, testify to something. Reframing is a key diplomatic skill."
+      },
+      {
+        "caller_de": "Gut, überzeugt. Können Sie das bis morgen für den Vorstand aufbereiten?",
+        "caller_en": "Okay, I'm convinced. Can you prepare that for the board by tomorrow?",
+        "hint_en": "Agree; offer to briefly go through the draft with her beforehand so she can bring in her perspective.",
+        "model_answer_de": "Selbstverständlich. Ich würde vorschlagen, dass wir den Entwurf vorher kurz gemeinsam durchgehen, damit Sie Ihre Sicht einbringen können.",
+        "model_answer_en": "Of course. I'd suggest we briefly go through the draft together first, so you can bring in your perspective.",
+        "reaction_de": "Sehr gut. Danke, dass Sie mir widersprochen haben. Ehrlich.",
+        "keywords": [
+          "aufbereiten",
+          "Entwurf",
+          "durchgehen",
+          "einbringen"
+        ],
+        "tip": "Involving the other person ensures your idea becomes 'our' idea."
+      }
+    ],
+    "outro_de": "Meisterhaft! Du hast widersprochen und gewonnen, und die Chefin bedankt sich sogar dafür.",
+    "outro_en": "Masterful! You disagreed and won, and the boss even thanked you for it."
+  },
+  {
+    "id": "c1_funktion_zusammenfassen_moderieren",
+    "level": "C1",
+    "category": "functions",
+    "title_de": "Zusammenfassen und moderieren",
+    "title_en": "Summarising and moderating",
+    "role": "Lena spielt zwei streitende Mitglieder einer Hausgemeinschaft. Du moderierst die Eigentümerversammlung.",
+    "role_en": "Lena plays two arguing members of a residents' association. You chair the owners' meeting.",
+    "intro_de": "Du leitest heute eine Eigentümerversammlung. Ich spiele abwechselnd Herrn Klein und Frau Groß, die sich über Fahrradstellplätze streiten. Viel Glück!",
+    "intro_en": "Today you chair an owners' meeting. I'll alternately play Mr Klein and Ms Groß, who are arguing about bike parking. Good luck!",
+    "function": "moderieren, zusammenfassen, das Wort erteilen, zu einem Ergebnis führen",
+    "grammar_focus": "Redemittel der Moderation, Konjunktiv I, Nominalstil",
+    "turns": [
+      {
+        "caller_de": "Herr Klein hier. Die Fahrräder im Hof sind eine Zumutung! Man kommt ja kaum noch zu den Mülltonnen!",
+        "caller_en": "Mr Klein here. The bikes in the courtyard are unacceptable! You can hardly get to the bins anymore!",
+        "hint_en": "Acknowledge his concern and give the floor to Ms Groß for her view.",
+        "model_answer_de": "Vielen Dank, Herr Klein, Ihr Anliegen ist angekommen. Frau Groß, wie sehen Sie das?",
+        "model_answer_en": "Thank you, Mr Klein, your concern has been heard. Ms Groß, how do you see it?",
+        "reaction_de": "Frau Groß hier. Ja, wohin denn sonst mit den Rädern? In den Keller kommt man nur über eine steile Treppe!",
+        "keywords": [
+          "Anliegen",
+          "das Wort erteilen",
+          "ankommen"
+        ],
+        "tip": "As a moderator, acknowledge each speaker before moving on."
+      },
+      {
+        "caller_de": "Frau Groß hier. In den Keller kommt man nur über eine steile Treppe! Mit einem E-Bike ist das unmöglich.",
+        "caller_en": "Ms Groß here. You can only get to the cellar via a steep staircase! With an e-bike it's impossible.",
+        "hint_en": "Summarise both positions neutrally, using reported speech.",
+        "model_answer_de": "Wenn ich kurz zusammenfassen darf: Herr Klein sagt, der Zugang zu den Mülltonnen sei blockiert. Frau Groß gibt zu bedenken, der Keller sei für schwere Räder ungeeignet.",
+        "model_answer_en": "If I may briefly summarise: Mr Klein says access to the bins is blocked. Ms Groß points out that the cellar is unsuitable for heavy bikes.",
+        "reaction_de": "Herr Klein: Ja, genau so ist es.",
+        "keywords": [
+          "zusammenfassen",
+          "Konjunktiv I",
+          "Zugang",
+          "ungeeignet"
+        ],
+        "tip": "Konjunktiv I keeps the moderator neutral: sei blockiert, sei ungeeignet."
+      },
+      {
+        "caller_de": "Herr Klein: Und überhaupt, Frau Groß hat ja auch schon letztes Jahr ihren Kinderwagen...",
+        "caller_en": "Mr Klein: And anyway, last year Ms Groß also had her pram...",
+        "hint_en": "Firmly but politely stop the digression and bring the discussion back to the actual topic.",
+        "model_answer_de": "Herr Klein, ich muss Sie hier kurz unterbrechen. Lassen Sie uns bitte beim eigentlichen Thema bleiben, sonst verzetteln wir uns.",
+        "model_answer_en": "Mr Klein, I have to interrupt you briefly here. Let's please stay on the actual topic, otherwise we'll get sidetracked.",
+        "reaction_de": "Herr Klein: Ja, ja, schon gut. Entschuldigung.",
+        "keywords": [
+          "beim Thema bleiben",
+          "sich verzetteln",
+          "eigentlich"
+        ],
+        "tip": "'sich verzetteln' = to get bogged down in details, get sidetracked."
+      },
+      {
+        "caller_de": "Frau Groß: Wir könnten ja einen überdachten Fahrradständer an der Seite des Hofs bauen. Aber wer bezahlt das?",
+        "caller_en": "Ms Groß: We could build a covered bike stand at the side of the courtyard. But who pays for it?",
+        "hint_en": "Pick up the suggestion and propose obtaining quotes and splitting the costs among the owners according to ownership shares.",
+        "model_answer_de": "Das ist ein konstruktiver Vorschlag. Ich schlage vor, dass wir zwei Angebote einholen und die Kosten anteilig nach Miteigentumsanteilen umlegen.",
+        "model_answer_en": "That's a constructive suggestion. I propose we obtain two quotes and allocate the costs proportionally according to ownership shares.",
+        "reaction_de": "Herr Klein: Hm, wenn die Mülltonnen dann frei sind, bin ich dabei.",
+        "keywords": [
+          "Angebot einholen",
+          "anteilig",
+          "umlegen",
+          "konstruktiv"
+        ],
+        "tip": "'Kosten umlegen' = to allocate/distribute costs."
+      },
+      {
+        "caller_de": "Frau Groß: Ich bin auch einverstanden. Halten Sie das fest?",
+        "caller_en": "Ms Groß: I agree, too. Will you put that on record?",
+        "hint_en": "Close: state the outcome for the minutes, and name who is responsible for the next step and by when.",
+        "model_answer_de": "Gern. Fürs Protokoll: Die Versammlung einigt sich auf einen überdachten Fahrradständer. Ich hole bis Ende des Monats zwei Angebote ein. Vielen Dank an beide für die sachliche Diskussion.",
+        "model_answer_en": "Gladly. For the minutes: the meeting agrees on a covered bike stand. I'll obtain two quotes by the end of the month. Thank you both for the objective discussion.",
+        "reaction_de": "Beide: Danke! So schnell waren wir noch nie fertig.",
+        "keywords": [
+          "fürs Protokoll",
+          "sich einigen auf",
+          "sachlich"
+        ],
+        "tip": "Good moderation ends with: result, responsibility, deadline."
+      }
+    ],
+    "outro_de": "Hervorragend moderiert! Neutral, strukturiert und lösungsorientiert. Du könntest Talkshows leiten.",
+    "outro_en": "Excellently moderated! Neutral, structured and solution-oriented. You could host talk shows."
+  },
+  {
+    "id": "c1_funktion_relativieren",
+    "level": "C1",
+    "category": "functions",
+    "title_de": "Vorsichtig formulieren und relativieren",
+    "title_en": "Hedging and qualifying",
+    "role": "Lena ist eine Journalistin, die dich zu einem heiklen Thema zitieren will und auf eine steile These hofft.",
+    "role_en": "Lena is a journalist who wants to quote you on a sensitive topic and hopes for a bold claim.",
+    "intro_de": "Ich bin Journalistin und will dir eine knackige, provokante Aussage entlocken. Deine Aufgabe: vorsichtig und differenziert bleiben!",
+    "intro_en": "I'm a journalist and want to coax a punchy, provocative statement out of you. Your task: stay cautious and nuanced!",
+    "function": "relativieren, Unsicherheit ausdrücken, sich nicht festlegen lassen, Aussagen präzisieren",
+    "grammar_focus": "Modalverben der Vermutung, Konjunktiv II, Hedging-Redemittel",
+    "turns": [
+      {
+        "caller_de": "Sie arbeiten im Gesundheitswesen. Ist das deutsche Gesundheitssystem am Ende?",
+        "caller_en": "You work in healthcare. Is the German health system finished?",
+        "hint_en": "Avoid the sweeping claim: say 'at the end' is too strong; it faces considerable challenges, though.",
+        "model_answer_de": "Am Ende wäre mir deutlich zu pauschal. Es steht allerdings zweifellos vor erheblichen Herausforderungen.",
+        "model_answer_en": "'Finished' would be far too sweeping for me. It is, however, undoubtedly facing considerable challenges.",
+        "reaction_de": "Welche Herausforderungen meinen Sie denn konkret?",
+        "keywords": [
+          "pauschal",
+          "zweifellos",
+          "vor Herausforderungen stehen"
+        ],
+        "tip": "Reject a loaded term by naming it: 'X wäre mir zu pauschal'."
+      },
+      {
+        "caller_de": "Ist der Pflegenotstand nicht einfach die Schuld der Politik?",
+        "caller_en": "Isn't the nursing crisis simply the politicians' fault?",
+        "hint_en": "Say it would be too simple to blame one side; there are several factors, including demographic change and working conditions.",
+        "model_answer_de": "Es wäre zu kurz gegriffen, die Verantwortung allein einer Seite zuzuschreiben. Da spielen mehrere Faktoren zusammen, unter anderem der demografische Wandel und die Arbeitsbedingungen.",
+        "model_answer_en": "It would be too simplistic to attribute responsibility to one side alone. Several factors interact, including demographic change and working conditions.",
+        "reaction_de": "Hm, das ist mir zu diplomatisch. Geben Sie mir eine Zahl!",
+        "keywords": [
+          "zu kurz gegriffen",
+          "zuschreiben",
+          "zusammenspielen",
+          "unter anderem"
+        ],
+        "tip": "'Das wäre zu kurz gegriffen' = that would be too simplistic."
+      },
+      {
+        "caller_de": "Wie viele Pflegekräfte fehlen denn? Geben Sie mir eine Zahl!",
+        "caller_en": "How many nurses are missing? Give me a number!",
+        "hint_en": "Say you don't want to give a precise number off the cuff; estimates vary widely depending on the source; she should check official statistics.",
+        "model_answer_de": "Eine genaue Zahl möchte ich ungern aus dem Stegreif nennen. Die Schätzungen gehen je nach Quelle weit auseinander. Da verweise ich lieber auf die offiziellen Statistiken.",
+        "model_answer_en": "I'd rather not give an exact figure off the cuff. Estimates vary widely depending on the source. I'd rather refer you to the official statistics.",
+        "reaction_de": "Sie sind aber vorsichtig.",
+        "keywords": [
+          "aus dem Stegreif",
+          "Schätzung",
+          "auseinandergehen",
+          "verweisen auf"
+        ],
+        "tip": "'aus dem Stegreif' = off the cuff, impromptu."
+      },
+      {
+        "caller_de": "Aber Sie persönlich? Würden Sie Ihren Kindern raten, in die Pflege zu gehen?",
+        "caller_en": "But you personally? Would you advise your children to go into nursing?",
+        "hint_en": "Give a personal but qualified answer: it depends on the individual; it's a very meaningful job, provided the conditions improve.",
+        "model_answer_de": "Das hinge sehr von der Person ab. Es ist ein ausgesprochen sinnstiftender Beruf, vorausgesetzt, die Rahmenbedingungen verbessern sich spürbar.",
+        "model_answer_en": "That would depend very much on the person. It's an extremely meaningful profession, provided the conditions improve noticeably.",
+        "reaction_de": "Vorausgesetzt. Also eher nein?",
+        "keywords": [
+          "abhängen von",
+          "sinnstiftend",
+          "Rahmenbedingungen",
+          "spürbar"
+        ],
+        "tip": "'Das hinge davon ab' (Konjunktiv II of hängen) = that would depend on ..."
+      },
+      {
+        "caller_de": "Also eher nein? Kann ich Sie so zitieren: 'Pflege nur, wenn sich etwas ändert'?",
+        "caller_en": "So more of a no? Can I quote you like this: 'Nursing only if something changes'?",
+        "hint_en": "Firmly decline that wording: you'd prefer not to be quoted like that because it shortens your statement too much; offer a more precise version.",
+        "model_answer_de": "So möchte ich nicht zitiert werden, das verkürzt meine Aussage zu stark. Sie könnten schreiben: Pflege ist ein wertvoller Beruf, der dringend bessere Bedingungen braucht.",
+        "model_answer_en": "I don't want to be quoted like that, it shortens my statement too much. You could write: nursing is a valuable profession that urgently needs better conditions.",
+        "reaction_de": "Na gut, das nehme ich. Sie hätten Pressesprecher werden sollen!",
+        "keywords": [
+          "zitieren",
+          "verkürzen",
+          "Aussage",
+          "Passiv mit Modalverb"
+        ],
+        "tip": "Never accept a misleading quote; always offer your own wording."
+      }
+    ],
+    "outro_de": "Perfekt! Du hast dich nicht auf eine Schlagzeile reduzieren lassen. Das ist die hohe Kunst der Sprache.",
+    "outro_en": "Perfect! You didn't let yourself be reduced to a headline. That's the high art of language."
+  }
+]

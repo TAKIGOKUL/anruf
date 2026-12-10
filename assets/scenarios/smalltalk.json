@@ -1,0 +1,123 @@
+{
+  "B1": [
+    {"de": "Hallo! Schön, dass du rangehst. Wie war dein Tag heute?", "en": "Hi! Nice that you picked up. How was your day today?", "followups": ["Ach, echt? Erzähl mal mehr!", "Das klingt anstrengend. Was hast du danach gemacht?"]},
+    {"de": "Hi, hier ist Lena! Was hast du heute gegessen?", "en": "Hi, it's Lena! What did you eat today?", "followups": ["Lecker! Hast du das selbst gekocht?", "Und was isst du am liebsten, wenn du müde bist?"]},
+    {"de": "Guten Abend! Hast du heute schon etwas Deutsch geübt?", "en": "Good evening! Have you practised any German today?", "followups": ["Sehr gut! Was war am schwierigsten?", "Kein Problem, dafür telefonieren wir ja jetzt."]},
+    {"de": "Hallo! Wie ist das Wetter bei dir? Hier in Berlin regnet es schon wieder.", "en": "Hi! How's the weather where you are? Here in Berlin it's raining again.", "followups": ["Du hast es gut! Was machst du gern bei schönem Wetter?", "Na ja, dann bleiben wir eben drinnen. Was machst du heute Abend noch?"]},
+    {"de": "Hey! Hast du gut geschlafen letzte Nacht?", "en": "Hey! Did you sleep well last night?", "followups": ["Wann gehst du normalerweise ins Bett?", "Oh nein. Warum konntest du nicht schlafen?"]},
+    {"de": "Hallo! Was hast du heute auf der Arbeit gemacht?", "en": "Hi! What did you do at work today?", "followups": ["Das klingt interessant. Arbeitest du gern im Team?", "Und wie bist du heute zur Arbeit gekommen?"]},
+    {"de": "Hi, hier ist Lena. Was hast du am Wochenende vor?", "en": "Hi, it's Lena. What are your plans for the weekend?", "followups": ["Klingt gut! Mit wem machst du das?", "Und wenn das Wetter schlecht ist, was machst du dann?"]},
+    {"de": "Guten Abend! Hast du heute Sport gemacht?", "en": "Good evening! Did you do any sport today?", "followups": ["Toll! Wie oft machst du das pro Woche?", "Ich auch nicht. Ich war heute nur spazieren."]},
+    {"de": "Hallo! Was war heute das Schönste an deinem Tag?", "en": "Hi! What was the nicest part of your day today?", "followups": ["Wie schön! Warum hat dir das so gefallen?", "Und gab es auch etwas, das nicht so gut war?"]},
+    {"de": "Hey, ich bin's, Lena! Hast du heute mit deiner Familie gesprochen?", "en": "Hey, it's me, Lena! Did you talk to your family today?", "followups": ["Wie geht es ihnen denn?", "Wo wohnt deine Familie eigentlich?"]},
+    {"de": "Hallo! Was möchtest du heute Abend noch machen?", "en": "Hi! What do you want to do this evening?", "followups": ["Gute Idee! Welche Serie schaust du gerade?", "Klingt entspannt. Das hast du dir verdient."]},
+    {"de": "Hi! Warst du heute einkaufen?", "en": "Hi! Did you go shopping today?", "followups": ["Was hast du gekauft?", "Wo kaufst du am liebsten ein?"]},
+    {"de": "Guten Abend! Wie geht es dir heute? Bist du müde?", "en": "Good evening! How are you today? Are you tired?", "followups": ["Dann machen wir es heute nicht zu lang, versprochen.", "Super, dann haben wir ja Energie zum Üben!"]},
+    {"de": "Hallo! Hast du heute etwas Neues gelernt?", "en": "Hi! Did you learn something new today?", "followups": ["Spannend! Wo hast du das gelernt?", "Macht nichts. Vielleicht lernst du gleich etwas Neues mit mir."]},
+    {"de": "Hey! Ich habe heute einen leckeren Kuchen gebacken. Kochst oder backst du gern?", "en": "Hey! I baked a tasty cake today. Do you like cooking or baking?", "followups": ["Was ist dein Lieblingsgericht?", "Hast du ein Rezept aus deiner Heimat, das du mir empfehlen kannst?"]},
+    {"de": "Hallo! Was hast du gestern Abend gemacht?", "en": "Hi! What did you do last night?", "followups": ["Und, hat es Spaß gemacht?", "Bist du lange wach geblieben?"]}
+  ],
+  "B2": [
+    {"de": "Hallo! Schön, dich zu hören. Was hat dich heute am meisten beschäftigt?", "en": "Hi! Nice to hear you. What kept you busiest today?", "followups": ["Und wie bist du damit umgegangen?", "Hättest du dir dabei mehr Unterstützung gewünscht?"]},
+    {"de": "Hey, ich bin's! Wenn du heute einen Tag frei gehabt hättest, was hättest du gemacht?", "en": "Hey, it's me! If you'd had a day off today, what would you have done?", "followups": ["Warum ausgerechnet das?", "Und was hält dich davon ab, das am Wochenende zu machen?"]},
+    {"de": "Guten Abend! Hast du in letzter Zeit etwas gelesen oder gesehen, das dich zum Nachdenken gebracht hat?", "en": "Good evening! Have you read or seen anything lately that made you think?", "followups": ["Worum ging es da genau?", "Würdest du es weiterempfehlen, obwohl es so ernst ist?"]},
+    {"de": "Hallo! Ich hatte heute einen ziemlich chaotischen Tag. Wie lief es bei dir?", "en": "Hi! I had a pretty chaotic day today. How did it go for you?", "followups": ["Was hat dich trotzdem bei Laune gehalten?", "Klingt so, als hättest du alles im Griff gehabt."]},
+    {"de": "Hi! Gibt es etwas, worauf du dich in dieser Woche besonders freust?", "en": "Hi! Is there anything you're especially looking forward to this week?", "followups": ["Wie lange hast du schon darauf gewartet?", "Und gibt es auch etwas, wovor dir ein bisschen graut?"]},
+    {"de": "Guten Abend! Was vermisst du eigentlich am meisten aus deiner Heimat?", "en": "Good evening! What do you actually miss most about your home country?", "followups": ["Kann man das hier in Deutschland irgendwie ersetzen?", "Gibt es umgekehrt etwas aus Deutschland, das du vermissen würdest?"]},
+    {"de": "Hallo! Wie hat sich dein Alltag verändert, seitdem du in Deutschland lebst?", "en": "Hi! How has your everyday life changed since you've been living in Germany?", "followups": ["Woran musstest du dich am meisten gewöhnen?", "Würdest du sagen, dass es eher eine positive Veränderung war?"]},
+    {"de": "Hey! Ich überlege, mir ein Fahrrad zu kaufen, statt immer mit der S-Bahn zu fahren. Was meinst du?", "en": "Hey! I'm thinking about buying a bike instead of always taking the S-Bahn. What do you think?", "followups": ["Aber was mache ich im Winter, wenn es glatt ist?", "Du hast recht, einerseits ist es gesünder, andererseits dauert es länger."]},
+    {"de": "Hallo! Gab es heute eine Situation, in der dir ein deutsches Wort gefehlt hat?", "en": "Hi! Was there a situation today where you were missing a German word?", "followups": ["Wie hast du es dann umschrieben?", "Das passiert mir auf Englisch auch ständig."]},
+    {"de": "Guten Abend! Was machst du, um nach der Arbeit abzuschalten?", "en": "Good evening! What do you do to switch off after work?", "followups": ["Funktioniert das immer, oder nimmst du die Arbeit trotzdem gedanklich mit nach Hause?", "Das sollte ich vielleicht auch mal ausprobieren."]},
+    {"de": "Hi! Hast du in letzter Zeit eine Entscheidung getroffen, die dir schwergefallen ist?", "en": "Hi! Have you made a decision lately that was hard for you?", "followups": ["Was hat am Ende den Ausschlag gegeben?", "Bist du im Nachhinein zufrieden damit?"]},
+    {"de": "Hallo! Ich war heute bei einer Ausstellung, die mich echt überrascht hat. Gehst du gern ins Museum?", "en": "Hi! I went to an exhibition today that really surprised me. Do you like going to museums?", "followups": ["Welche Art von Kunst spricht dich am meisten an?", "Was würdest du stattdessen an einem freien Sonntag machen?"]},
+    {"de": "Hey! Wenn du eine Sache in deiner Stadt verändern könntest, was wäre das?", "en": "Hey! If you could change one thing in your city, what would it be?", "followups": ["Warum hat das bisher noch niemand gemacht, was glaubst du?", "Das wäre wirklich eine Verbesserung für alle."]},
+    {"de": "Guten Abend! Wie war die Stimmung heute bei dir im Büro?", "en": "Good evening! How was the mood at your office today?", "followups": ["Woran lag das, deiner Meinung nach?", "Und wie gehst du mit gestressten Kollegen um?"]},
+    {"de": "Hallo! Was ist dir in letzter Zeit an den Deutschen aufgefallen, das du lustig oder seltsam findest?", "en": "Hi! What have you noticed about Germans lately that you find funny or strange?", "followups": ["Haha, da hast du leider völlig recht!", "Gibt es so etwas Ähnliches auch in deiner Kultur?"]},
+    {"de": "Hey! Ich habe gehört, dass du diese Woche viel zu tun hattest. Hast du trotzdem Zeit für dich gefunden?", "en": "Hey! I heard you had a lot to do this week. Did you still find time for yourself?", "followups": ["Wie schaffst du es, dir diese Zeit zu nehmen?", "Dann solltest du dir das Wochenende unbedingt freihalten."]}
+  ],
+  "C1": [
+    {"de": "Hallo! Na, wie ist es dir heute ergangen? Ich hoffe, du hast nicht nur gearbeitet.", "en": "Hi! So, how did today go for you? I hope you didn't just work.", "followups": ["Klingt, als hättest du dir einen ruhigen Abend redlich verdient.", "Was hat dich dabei am meisten Nerven gekostet?"]},
+    {"de": "Guten Abend! Mir geht seit heute Morgen eine Frage nicht aus dem Kopf: Macht uns das Smartphone eigentlich einsamer?", "en": "Good evening! A question has been on my mind since this morning: does the smartphone actually make us lonelier?", "followups": ["Interessanter Gedanke, aber ließe sich nicht auch das Gegenteil behaupten?", "Wie sieht das denn bei dir persönlich aus, ganz ehrlich?"]},
+    {"de": "Hey! Gab es heute einen Moment, in dem du dich so richtig in deinem Element gefühlt hast?", "en": "Hey! Was there a moment today when you felt really in your element?", "followups": ["Woran merkst du eigentlich, dass du in deinem Element bist?", "Schade. Was müsste sich ändern, damit das öfter passiert?"]},
+    {"de": "Hallo! Ich habe heute einen Artikel über die Viertagewoche gelesen. Hältst du so etwas für realistisch?", "en": "Hi! I read an article about the four-day week today. Do you think something like that is realistic?", "followups": ["Und für welche Branchen ließe sich das am ehesten umsetzen?", "Da bin ich mir nicht so sicher, ehrlich gesagt. Was ist mit der Pflege oder dem Handwerk?"]},
+    {"de": "Guten Abend! Wenn du auf das letzte Jahr zurückblickst, worauf bist du am meisten stolz?", "en": "Good evening! Looking back on the past year, what are you proudest of?", "followups": ["Hättest du damals gedacht, dass du das schaffst?", "Das ist ja keine Kleinigkeit, das darfst du ruhig auch mal würdigen."]},
+    {"de": "Hey, ich bin's! Sag mal, gibt es ein deutsches Wort, das du inzwischen richtig lieb gewonnen hast?", "en": "Hey, it's me! Tell me, is there a German word you've really grown fond of by now?", "followups": ["Und gibt es ein Gegenstück dazu in deiner Muttersprache?", "Herrlich! Welches Wort kannst du dagegen gar nicht ausstehen?"]},
+    {"de": "Hallo! Heute war bei mir so ein Tag, an dem alles schiefgegangen ist, was nur schiefgehen konnte. Kennst du das?", "en": "Hi! Today was one of those days for me where everything that could go wrong went wrong. Do you know that feeling?", "followups": ["Und wie hast du die Kurve gekriegt?", "Tröstlich zu hören, dass ich nicht die Einzige bin."]},
+    {"de": "Guten Abend! Inwiefern hat das Leben im Ausland deine Sicht auf dein Herkunftsland verändert?", "en": "Good evening! To what extent has living abroad changed your view of your home country?", "followups": ["Siehst du manche Dinge jetzt kritischer, oder eher nachsichtiger?", "Das ist eine sehr differenzierte Sichtweise."]},
+    {"de": "Hi! Mich würde mal interessieren, wie du mit Kritik umgehst. Nimmst du dir so etwas sehr zu Herzen?", "en": "Hi! I'd be interested to know how you deal with criticism. Do you take things like that very much to heart?", "followups": ["Ist dir das schon immer so leichtgefallen, oder hast du das gelernt?", "Wobei konstruktive Kritik ja durchaus auch hilfreich sein kann, oder?"]},
+    {"de": "Hallo! Was würdest du deinem jüngeren Ich raten, wenn du ihm einen einzigen Tipp geben dürftest?", "en": "Hi! What would you advise your younger self if you were allowed to give them one single tip?", "followups": ["Hätte es überhaupt auf dich gehört, was meinst du?", "Kluger Rat. Den beherzigst du hoffentlich heute noch."]},
+    {"de": "Hey! In Berlin wird gerade wieder heftig über die Mieten diskutiert. Wie erlebst du die Lage bei dir?", "en": "Hey! There's another heated debate about rents in Berlin right now. How do you experience the situation where you are?", "followups": ["Und wer sollte deiner Ansicht nach in der Verantwortung stehen, der Staat oder der Markt?", "Das ist ja ein Teufelskreis, aus dem man kaum herauskommt."]},
+    {"de": "Guten Abend! Gibt es etwas, das du schon ewig vor dir herschiebst?", "en": "Good evening! Is there something you've been putting off forever?", "followups": ["Was genau hält dich davon ab, den ersten Schritt zu machen?", "Dann machen wir doch einen Deal: Nächste Woche fragst du mich, ob ich meins erledigt habe, und ich frage dich."]},
+    {"de": "Hallo! Ich frage mich manchmal, ob man in einer Fremdsprache eigentlich eine andere Persönlichkeit hat. Wie ist das bei dir?", "en": "Hi! I sometimes wonder whether you have a different personality in a foreign language. How is it for you?", "followups": ["Spannend. In welcher Sprache fühlst du dich eher wie du selbst?", "Vielleicht liegt das auch daran, dass man vorsichtiger formuliert."]},
+    {"de": "Hey! Was hältst du von dem Vorschlag, in Innenstädten generell Tempo dreißig einzuführen?", "en": "Hey! What do you think of the proposal to introduce a general thirty kilometre per hour speed limit in city centres?", "followups": ["Und wie würdest du jemanden überzeugen, der beruflich aufs Auto angewiesen ist?", "Ein berechtigter Einwand. Gäbe es denn einen Kompromiss?"]},
+    {"de": "Guten Abend! Welche Nachricht hat dich diese Woche am meisten bewegt, und warum?", "en": "Good evening! Which news story moved you most this week, and why?", "followups": ["Wie wurde darüber in den Medien berichtet, deiner Meinung nach angemessen?", "Das gibt einem wirklich zu denken."]},
+    {"de": "Hallo! Angenommen, du könntest für ein Jahr in einem völlig anderen Beruf arbeiten, wofür würdest du dich entscheiden?", "en": "Hi! Suppose you could work in a completely different profession for a year, what would you choose?", "followups": ["Und was würde dich an diesem Beruf am meisten reizen?", "Ganz ehrlich, das hätte ich nicht von dir erwartet!"]}
+  ],
+  "reactions": {
+    "positive": [
+      "Super, das freut mich!",
+      "Wie schön, das klingt toll!",
+      "Klasse, sehr gut formuliert!",
+      "Genau so sagt man das!",
+      "Perfekt, das war richtig natürlich.",
+      "Wow, da bin ich beeindruckt!",
+      "Prima, weiter so!",
+      "Das hast du richtig gut gemacht.",
+      "Toll, deine Aussprache wird immer besser!",
+      "Ausgezeichnet, das klang fast wie ein Muttersprachler.",
+      "Sehr schön, genau das wollte ich hören."
+    ],
+    "neutral": [
+      "Aha, verstehe.",
+      "Ach so, okay.",
+      "Interessant.",
+      "Alles klar.",
+      "Hm, das kann ich nachvollziehen.",
+      "Ah, ich verstehe, was du meinst.",
+      "Okay, gut zu wissen.",
+      "Na gut, dann machen wir weiter.",
+      "Stimmt, so kann man das sehen.",
+      "In Ordnung.",
+      "Ja, das ergibt Sinn."
+    ],
+    "encourage": [
+      "Gut gesagt! Versuch's noch mal etwas langsamer.",
+      "Fast richtig! Achte noch auf die Wortstellung.",
+      "Nicht schlecht! Probier es einfach noch einmal.",
+      "Schon sehr gut! Denk an das Verb am Ende.",
+      "Keine Sorge, Fehler gehören dazu. Noch mal?",
+      "Du bist auf dem richtigen Weg! Versuch es noch etwas deutlicher.",
+      "Das war schon verständlich. Jetzt noch ein bisschen flüssiger!",
+      "Mutig! Hör dir die Musterantwort an und versuch es dann noch mal.",
+      "Gute Idee! Nur der Artikel stimmt noch nicht ganz.",
+      "Kein Stress, nimm dir Zeit. Ich warte gern.",
+      "Prima Anfang! Kannst du den Satz noch etwas länger machen?"
+    ]
+  },
+  "goodbyes": {
+    "B1": [
+      "Das war toll heute! Bis morgen um sieben, tschüss!",
+      "Danke fürs Üben! Schlaf gut und bis morgen!",
+      "Super gemacht! Ich rufe dich morgen wieder an. Tschüss!",
+      "Schönen Abend noch! Wir hören uns morgen.",
+      "Du hast heute viel gelernt. Bis bald, mach's gut!",
+      "Ich muss jetzt kochen. Bis morgen, tschüss!"
+    ],
+    "B2": [
+      "Das war ein richtig gutes Gespräch. Ich freue mich schon auf morgen!",
+      "Vielen Dank für deine Zeit! Genieß den restlichen Abend.",
+      "Du hast heute echt Fortschritte gemacht. Bis morgen um sieben!",
+      "Ich lasse dich jetzt mal in Ruhe. Erhol dich gut, bis morgen!",
+      "Schön war's! Denk an die neuen Wörter, ich frage morgen nach.",
+      "So, genug für heute. Mach's gut und bis morgen!"
+    ],
+    "C1": [
+      "Es war mir wie immer ein Vergnügen. Lass es dir gut gehen, wir hören uns morgen!",
+      "Ich will dich nicht länger aufhalten. Einen schönen Abend noch, und bis morgen!",
+      "Das war wirklich ein anregendes Gespräch. Ich bin gespannt, worüber wir morgen reden.",
+      "Hut ab, das war heute richtig souverän! Bis morgen um sieben.",
+      "Dann wünsche ich dir einen entspannten Abend. Wir lesen uns, äh, hören uns morgen!",
+      "Ich merke, wie viel sicherer du geworden bist. Weiter so, und bis morgen!"
+    ]
+  }
+}

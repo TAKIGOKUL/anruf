@@ -1,0 +1,86 @@
+[
+ {
+  "id": 1001,
+  "de": "die Batterie, -n",
+  "lemma": "Batterie",
+  "en": "battery",
+  "ipa": "batəˈʁiː",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "media_tech",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Die Fernbedienung braucht neue Batterien, sie reagiert nicht mehr.",
+    "en": "The remote needs new batteries, it's stopped responding."
+   },
+   {
+    "de": "Alte Batterien darf man nicht in den Hausmüll werfen.",
+    "en": "You mustn't throw old batteries in the household waste."
+   }
+  ]
+ },
+ {
+  "id": 1002,
+  "de": "das Ladekabel, -",
+  "lemma": "Ladekabel",
+  "en": "charging cable, charger",
+  "ipa": "ˈlaːdəˌkaːbl̩",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "media_tech",
+  "notes": "",
+  "examples": [
+   {
+    "de": "Hast du zufällig ein Ladekabel für mein Handy dabei?",
+    "en": "Do you happen to have a charger for my phone with you?"
+   },
+   {
+    "de": "Ich habe mein Ladekabel im Hotel vergessen.",
+    "en": "I left my charging cable at the hotel."
+   }
+  ]
+ },
+ {
+  "id": 1003,
+  "de": "die Webseite, -n",
+  "lemma": "Webseite",
+  "en": "website",
+  "ipa": "ˈvɛpˌzaɪ̯tə",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "media_tech",
+  "notes": "auch: die Website, die Internetseite",
+  "examples": [
+   {
+    "de": "Alle Öffnungszeiten finden Sie auf unserer Webseite.",
+    "en": "You'll find all opening times on our website."
+   },
+   {
+    "de": "Die Webseite der Stadt ist leider sehr unübersichtlich.",
+    "en": "Unfortunately the city's website is very confusing."
+   }
+  ]
+ },
+ {
+  "id": 1004,
+  "de": "der Drucker, -",
+  "lemma": "Drucker",
+  "en": "printer",
+  "ipa": "ˈdʁʊkɐ",
+  "pos": "noun",
+  "level": "B1",
+  "topic": "media_tech",
+  "notes": "drucken = to print; ausdrucken",
+  "examples": [
+   {
+    "de": "Der Drucker im Büro hat schon wieder kein Papier.",
+    "en": "The printer in the office is out of paper again."
+   },
+   {
+    "de": "Kannst du mir das Ticket bitte ausdrucken?",
+    "en": "Can you print out the ticket for me, please?"
+   }
+  ]
+ }
+]

@@ -1,0 +1,263 @@
+import 'dart:async';
+
+import 'package:flutter/foundation.dart';
+import 'package:flutter_local_notifications/flutter_local_notifications.dart';
+import 'package:flutter_timezone/flutter_timezone.dart';
+import 'package:flutter_tts/flutter_tts.dart';
+import 'package:google_mlkit_translation/google_mlkit_translation.dart';
+import 'package:permission_handler/permission_handler.dart';
+import 'package:speech_to_text/speech_recognition_result.dart';
+import 'package:speech_to_text/speech_to_text.dart';
+import 'package:timezone/data/latest_all.dart' as tzdata;
+import 'package:timezone/timezone.dart' as tz;
+
+import 'data.dart';
+
+// ───────────────────────── Voice: German TTS + STT ─────────────────────────
+
+class Voice {
+  static final Voice i = Voice._();
+  Voice._();
+
+  final FlutterTts _tts = FlutterTts();
+  final SpeechToText _stt = SpeechToText();
+  bool _sttReady = false;
+  String _sttLocale = 'de_DE';
+  List<Map<String, String>> germanVoices = [];
+  final ValueNotifier<bool> speaking = ValueNotifier(false);
+
+  Future<void> init() async {
+    await _tts.setLanguage('de-DE');
+    await _tts.awaitSpeakCompletion(true);
+    _tts.setStartHandler(() => speaking.value = true);
+    _tts.setCompletionHandler(() => speaking.value = false);
+    _tts.setCancelHandler(() => speaking.value = false);
+    _tts.setErrorHandler((_) => speaking.value = false);
+    try {
+      final all = await _tts.getVoices as List? ?? [];
+      germanVoices = [
+        for (final v in all)
+          if ('${v['locale']}'.toLowerCase().startsWith('de'))
+            {'name': '${v['name']}', 'locale': '${v['locale']}'}
+      ];
+      germanVoices.sort((a, b) => a['name']!.compareTo(b['name']!));
+    } catch (_) {}
+    await applyVoice();
+  }
+
+  Future<void> applyVoice() async {
+    final name = Store.i.voiceName;
+    final v = germanVoices.where((v) => v['name'] == name).firstOrNull ??
+        germanVoices.where((v) => v['locale']!.toLowerCase().contains('de-de') && !v['name']!.contains('network')).firstOrNull;
+    if (v != null) await _tts.setVoice(v);
+  }
+
+  /// Android TTS: rate 0.5 is natural speed.
+  Future<void> say(String text, {double? speed}) async {
+    await _tts.stop();
+    await _tts.setSpeechRate((0.5 * (speed ?? Store.i.speed)).clamp(0.1, 1.0));
+    await _tts.speak(text);
+  }
+
+  Future<void> stop() async {
+    await _tts.stop();
+    speaking.value = false;
+  }
+
+  Future<bool> ensureMic() async {
+    if (!(await Permission.microphone.request()).isGranted) return false;
+    if (!_sttReady) {
+      _sttReady = await _stt.initialize(onError: (_) {}, onStatus: (_) {});
+      if (_sttReady) {
+        final locales = await _stt.locales();
+        final de = locales.where((l) => l.localeId.toLowerCase().replaceAll('-', '_') == 'de_de').firstOrNull ??
+            locales.where((l) => l.localeId.toLowerCase().startsWith('de')).firstOrNull;
+        if (de != null) _sttLocale = de.localeId;
+      }
+    }
+    return _sttReady;
+  }
+
+  /// Listens once in German. Calls [onPartial] while the learner talks and
+  /// completes with the final transcript ('' if nothing was understood).
+  Future<String> listen({void Function(String)? onPartial, void Function(double)? onLevel}) async {
+    if (!await ensureMic()) return '';
+    await stop();
+    final done = Completer<String>();
+    var last = '';
+    void finish() {
+      if (!done.isCompleted) done.complete(last);
+    }
+
+    _stt.statusListener = (s) {
+      if (s == SpeechToText.doneStatus || s == SpeechToText.notListeningStatus) {
+        Future.delayed(const Duration(milliseconds: 300), finish);
+      }
+    };
+    _stt.errorListener = (_) => finish();
+    await _stt.listen(
+      onResult: (SpeechRecognitionResult r) {
+        last = r.recognizedWords;
+        onPartial?.call(last);
+        if (r.finalResult) finish();
+      },
+      onSoundLevelChange: onLevel,
+      listenOptions: SpeechListenOptions(
+        localeId: _sttLocale,
+        partialResults: true,
+        listenMode: ListenMode.dictation,
+        pauseFor: const Duration(seconds: 3),
+        listenFor: const Duration(seconds: 40),
+        cancelOnError: true,
+      ),
+    );
+    return done.future;
+  }
+
+  Future<void> stopListening() => _stt.stop();
+  Future<void> cancelListening() => _stt.cancel();
+}
+
+// ───────────────────────── On-device EN → DE translation ─────────────────────────
+
+class Translator {
+  static final Translator i = Translator._();
+  Translator._();
+
+  final _mgr = OnDeviceTranslatorModelManager();
+  final _tr = OnDeviceTranslator(sourceLanguage: TranslateLanguage.english, targetLanguage: TranslateLanguage.german);
+  final _back = OnDeviceTranslator(sourceLanguage: TranslateLanguage.german, targetLanguage: TranslateLanguage.english);
+  final ValueNotifier<String> status = ValueNotifier('unknown'); // unknown|missing|downloading|ready|error
+
+  Future<bool> ready() async {
+    final ok = await _mgr.isModelDownloaded(TranslateLanguage.german.bcpCode);
+    status.value = ok ? 'ready' : 'missing';
+    return ok;
+  }
+
+  Future<bool> download() async {
+    status.value = 'downloading';
+    try {
+      final ok = await _mgr.downloadModel(TranslateLanguage.german.bcpCode, isWifiRequired: false);
+      status.value = ok ? 'ready' : 'error';
+      return ok;
+    } catch (_) {
+      status.value = 'error';
+      return false;
+    }
+  }
+
+  Future<String> toGerman(String english) async {
+    if (status.value != 'ready' && !await ready()) {
+      if (!await download()) throw Exception('Übersetzungsmodell konnte nicht geladen werden');
+    }
+    return _tr.translateText(english.trim());
+  }
+
+  /// Subtitles for lines Lena improvises (no-throw; null if unavailable).
+  Future<String?> toEnglish(String german) async {
+    try {
+      if (status.value != 'ready' && !await ready()) return null;
+      return await _back.translateText(german.trim());
+    } catch (_) {
+      return null;
+    }
+  }
+}
+
+// ───────────────────────── Daily 19:00 "incoming call" ─────────────────────────
+
+typedef CallTap = void Function(bool answeredDirectly);
+
+class CallAlarm {
+  static final CallAlarm i = CallAlarm._();
+  CallAlarm._();
+
+  static const _id = 1900;
+  final plugin = FlutterLocalNotificationsPlugin();
+  CallTap? onTap;
+
+  AndroidFlutterLocalNotificationsPlugin? get _android =>
+      plugin.resolvePlatformSpecificImplementation<AndroidFlutterLocalNotificationsPlugin>();
+
+  /// Returns true when the app was cold-started by the call notification.
+  Future<bool> init() async {
+    tzdata.initializeTimeZones();
+    try {
+      tz.setLocalLocation(tz.getLocation((await FlutterTimezone.getLocalTimezone()).identifier));
+    } catch (_) {}
+    await plugin.initialize(
+      settings: const InitializationSettings(android: AndroidInitializationSettings('@mipmap/ic_launcher')),
+      onDidReceiveNotificationResponse: (r) {
+        if (r.actionId == 'decline') return;
+        onTap?.call(r.actionId == 'answer');
+      },
+    );
+    final launch = await plugin.getNotificationAppLaunchDetails();
+    return (launch?.didNotificationLaunchApp ?? false) && launch?.notificationResponse?.actionId != 'decline';
+  }
+
+  Future<void> requestPermissions() async {
+    await _android?.requestNotificationsPermission();
+    if (!(await _android?.canScheduleExactNotifications() ?? true)) {
+      await _android?.requestExactAlarmsPermission();
+    }
+    await _android?.requestFullScreenIntentPermission();
+  }
+
+  NotificationDetails get _details => NotificationDetails(
+        android: AndroidNotificationDetails(
+          'anruf_call_v1',
+          'Täglicher Anruf',
+          channelDescription: 'Lena ruft dich jeden Abend für dein Deutschtraining an.',
+          importance: Importance.max,
+          priority: Priority.max,
+          category: AndroidNotificationCategory.call,
+          fullScreenIntent: true,
+          ongoing: true,
+          autoCancel: true,
+          timeoutAfter: 60000,
+          playSound: true,
+          sound: const UriAndroidNotificationSound('content://settings/system/ringtone'),
+          audioAttributesUsage: AudioAttributesUsage.notificationRingtone,
+          enableVibration: true,
+          vibrationPattern: Int64List.fromList([0, 1000, 800, 1000, 800, 1000]),
+          additionalFlags: Int32List.fromList([4]), // FLAG_INSISTENT: keep ringing
+          actions: const [
+            AndroidNotificationAction('decline', 'Ablehnen', cancelNotification: true),
+            AndroidNotificationAction('answer', 'Annehmen', showsUserInterface: true, cancelNotification: true),
+          ],
+        ),
+      );
+
+  Future<void> schedule() async {
+    await plugin.cancel(id: _id);
+    if (!Store.i.dailyCall) return;
+    final now = tz.TZDateTime.now(tz.local);
+    var at = tz.TZDateTime(tz.local, now.year, now.month, now.day, Store.i.callHour, Store.i.callMinute);
+    if (!at.isAfter(now)) at = at.add(const Duration(days: 1));
+    final exact = await _android?.canScheduleExactNotifications() ?? false;
+    await plugin.zonedSchedule(
+      id: _id,
+      scheduledDate: at,
+      notificationDetails: _details,
+      androidScheduleMode: exact ? AndroidScheduleMode.exactAllowWhileIdle : AndroidScheduleMode.inexactAllowWhileIdle,
+      title: 'Lena 📞',
+      body: 'Eingehender Anruf – dein Deutschtraining',
+      matchDateTimeComponents: DateTimeComponents.time,
+    );
+  }
+
+  /// Rings in 10 seconds, to test the call on the lock screen.
+  Future<void> testRing() async {
+    final at = tz.TZDateTime.now(tz.local).add(const Duration(seconds: 10));
+    await plugin.zonedSchedule(
+      id: _id + 1,
+      scheduledDate: at,
+      notificationDetails: _details,
+      androidScheduleMode: AndroidScheduleMode.exactAllowWhileIdle,
+      title: 'Lena 📞',
+      body: 'Testanruf',
+    );
+  }
+}
