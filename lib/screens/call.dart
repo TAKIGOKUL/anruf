@@ -7,6 +7,7 @@ import 'package:material_ui/material_ui.dart';
 import '../brain.dart';
 import '../data.dart';
 import '../models.dart';
+import '../natural_voice.dart';
 import '../services.dart';
 import '../ui.dart';
 
@@ -159,7 +160,6 @@ class _CallScreenState extends State<CallScreen> {
   final _deCtl = TextEditingController();
   final _start = DateTime.now();
   final _watch = Stopwatch()..start();
-  Timer? _clock;
 
   Phase _phase = Phase.connecting;
   bool _paused = false, _ended = false, _interrupted = false;
@@ -183,13 +183,11 @@ class _CallScreenState extends State<CallScreen> {
   @override
   void initState() {
     super.initState();
-    _clock = Timer.periodic(const Duration(seconds: 1), (_) => setState(() {}));
     WidgetsBinding.instance.addPostFrameCallback((_) => _run());
   }
 
   @override
   void dispose() {
-    _clock?.cancel();
     _ended = true;
     Voice.i.stop();
     Voice.i.cancelListening();
@@ -269,6 +267,7 @@ class _CallScreenState extends State<CallScreen> {
     _scenario = Curriculum.pick();
     _level = _scenario?.level ?? Store.i.level;
     Brain.i.warmUp(); // load the offline model while Lena says hello
+    if (Voice.i.useNatural) NaturalVoice.i.warmUp(); // load Supertonic before the first sentence
     final st = Content.i.smallTalk;
     final openers = st.openers[Store.i.level]?.isNotEmpty == true ? st.openers[Store.i.level]! : SmallTalk.fallback.openers['B1']!;
     final opener = openers[_rng.nextInt(openers.length)];
@@ -318,7 +317,7 @@ class _CallScreenState extends State<CallScreen> {
 
     // 3) Goodbye
     final bye = st.goodbyes[Store.i.level] ?? SmallTalk.fallback.goodbyes['B1']!;
-    await _say(_pick(bye, 'Tschüss, bis morgen um sieben!'));
+    await _say(_pick(bye, 'Tschüss, bis zum nächsten Anruf!'));
     if (!_ended) _finish(completed: true);
   }
 
@@ -605,9 +604,12 @@ class _CallScreenState extends State<CallScreen> {
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text(_scenario == null ? 'Lena' : 'Lena · ${_scenario!.titleDe}',
                   style: const TextStyle(fontWeight: FontWeight.w600, fontSize: 16), maxLines: 1, overflow: TextOverflow.ellipsis),
-              Text(
-                '${fmtDuration(_watch.elapsed.inSeconds)} · ${_paused ? 'pausiert' : _phaseLabel()}${Brain.i.available ? ' · KI offline' : ''}',
-                style: const TextStyle(color: C.muted, fontSize: 12.5),
+              // Only this line ticks every second, not the whole call screen.
+              _EverySecond(
+                (_) => Text(
+                  '${fmtDuration(_watch.elapsed.inSeconds)} · ${_paused ? 'pausiert' : _phaseLabel()}${Brain.i.available ? ' · KI offline' : ''}',
+                  style: const TextStyle(color: C.muted, fontSize: 12.5),
+                ),
               ),
             ]),
           ),
@@ -877,4 +879,30 @@ class _Summary extends StatelessWidget {
           Text(k, style: const TextStyle(color: C.muted, fontSize: 11.5)),
         ]),
       );
+}
+
+/// Rebuilds its child once a second (call timer) without touching the parent.
+class _EverySecond extends StatefulWidget {
+  final WidgetBuilder builder;
+  const _EverySecond(this.builder);
+  @override
+  State<_EverySecond> createState() => _EverySecondState();
+}
+
+class _EverySecondState extends State<_EverySecond> {
+  late final Timer _t = Timer.periodic(const Duration(seconds: 1), (_) => setState(() {}));
+  @override
+  void initState() {
+    super.initState();
+    _t;
+  }
+
+  @override
+  void dispose() {
+    _t.cancel();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => widget.builder(context);
 }

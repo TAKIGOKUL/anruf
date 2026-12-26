@@ -1,4 +1,6 @@
+import 'dart:async';
 import 'dart:convert';
+import 'dart:isolate';
 import 'dart:math';
 
 import 'package:flutter/foundation.dart';
@@ -19,29 +21,55 @@ class Content {
   SmallTalk smallTalk = SmallTalk.fallback;
   late VocabIndex index;
 
+  /// Normalised "de en" text per word id, so searching 1900+ words stays instant.
+  Map<int, String> searchKey = {};
+  Map<String, List<VocabEntry>> _byLevel = {};
+  Map<String, List<VocabEntry>> _byTopic = {};
+
+  /// Reads the bundled JSON on the UI isolate (cheap) and decodes + indexes it
+  /// in a background isolate, so the first frame is not blocked.
   Future<void> load() async {
     final manifest = await AssetManifest.loadFromAssetBundle(rootBundle);
     final assets = manifest.listAssets();
-
     final vocabFiles = assets.where((a) => a.startsWith('assets/vocab/') && a.endsWith('.json')).toList()..sort();
+    final scenarioFiles = assets.where((a) => a.startsWith('assets/scenarios/') && a.endsWith('.json')).toList();
+    final vocabRaw = await Future.wait(vocabFiles.map((f) => rootBundle.loadString(f)));
+    final scenarioRaw = {for (final f in scenarioFiles) f: await rootBundle.loadString(f)};
+    final parsed = await Isolate.run(() => _parse(vocabRaw, scenarioRaw));
+    vocab = parsed.vocab;
+    scenarios = parsed.scenarios;
+    smallTalk = parsed.smallTalk ?? SmallTalk.fallback;
+    index = parsed.index;
+    searchKey = parsed.searchKey;
+    byId = {for (final v in vocab) v.id: v};
+    _byLevel = {};
+    _byTopic = {};
+    for (final v in vocab) {
+      (_byLevel[v.level] ??= []).add(v);
+      (_byTopic[v.topic] ??= []).add(v);
+    }
+  }
+
+  static _Parsed _parse(List<String> vocabRaw, Map<String, String> scenarioRaw) {
+    final vocab = <VocabEntry>[];
     final seen = <String>{};
-    for (final f in vocabFiles) {
+    for (final raw in vocabRaw) {
       try {
-        for (final e in jsonDecode(await rootBundle.loadString(f)) as List) {
+        for (final e in jsonDecode(raw) as List) {
           final v = VocabEntry.fromJson(e);
           if (seen.add(v.lemma.toLowerCase())) vocab.add(v);
         }
       } catch (e) {
-        debugPrint('vocab $f: $e');
+        debugPrint('vocab: $e');
       }
     }
     vocab.sort((a, b) => a.id.compareTo(b.id));
-    byId = {for (final v in vocab) v.id: v};
-
-    for (final f in assets.where((a) => a.startsWith('assets/scenarios/') && a.endsWith('.json'))) {
+    final scenarios = <Scenario>[];
+    SmallTalk? smallTalk;
+    for (final e in scenarioRaw.entries) {
       try {
-        final data = jsonDecode(await rootBundle.loadString(f));
-        if (f.endsWith('smalltalk.json')) {
+        final data = jsonDecode(e.value);
+        if (e.key.endsWith('smalltalk.json')) {
           smallTalk = SmallTalk.fromJson(data);
         } else {
           for (final s in data as List) {
@@ -49,15 +77,26 @@ class Content {
             if (sc.turns.isNotEmpty) scenarios.add(sc);
           }
         }
-      } catch (e) {
-        debugPrint('scenario $f: $e');
+      } catch (err) {
+        debugPrint('scenario ${e.key}: $err');
       }
     }
-    index = VocabIndex(vocab);
+    final keys = {for (final v in vocab) v.id: '${Verifier.norm(v.de)} ${v.en.toLowerCase()}'};
+    return _Parsed(vocab, scenarios, smallTalk, VocabIndex(vocab), keys);
   }
 
-  List<VocabEntry> wordsAt(String level) => vocab.where((v) => v.level == level).toList();
+  List<VocabEntry> wordsAt(String level) => _byLevel[level] ?? const [];
+  List<VocabEntry> wordsIn(String topic) => _byTopic[topic] ?? const [];
   List<Scenario> scenariosAt(String level) => scenarios.where((s) => s.level == level).toList();
+}
+
+class _Parsed {
+  final List<VocabEntry> vocab;
+  final List<Scenario> scenarios;
+  final SmallTalk? smallTalk;
+  final VocabIndex index;
+  final Map<int, String> searchKey;
+  _Parsed(this.vocab, this.scenarios, this.smallTalk, this.index, this.searchKey);
 }
 
 /// Finds which dictionary words occur in a German sentence (inflection-tolerant).
@@ -202,8 +241,15 @@ class Store extends ChangeNotifier {
 
   // Settings
   double speed = 0.85; // 1.0 = natural TTS speed
-  int callHour = 19, callMinute = 0;
+  /// Evening call times in minutes after midnight (local time).
+  /// Default: three calls between 18:30 and 23:30 – 19:00, 21:00 and 23:00.
+  static const defaultCallTimes = [19 * 60, 21 * 60, 23 * 60];
+  static const maxCalls = 5;
+  List<int> callTimes = [...defaultCallTimes];
   bool dailyCall = true;
+  bool onboarded = false;
+  String voiceEngine = 'system'; // system | natural (downloaded neural voice)
+  String naturalVoiceId = '';
   String? voiceName;
   bool showEnglish = false; // show caller subtitles by default
 
@@ -218,26 +264,43 @@ class Store extends ChangeNotifier {
       for (final e in (jsonDecode(_p.getString('words') ?? '{}') as Map).entries) int.parse(e.key): WordState.fromJson(e.value)
     };
     speed = _p.getDouble('speed') ?? 0.85;
-    callHour = _p.getInt('callHour') ?? 19;
-    callMinute = _p.getInt('callMinute') ?? 0;
+    final times = _p.getStringList('callTimes');
+    callTimes = times == null ? [...defaultCallTimes] : ([for (final t in times) int.tryParse(t) ?? 0]..sort());
+    onboarded = _p.getBool('onboarded') ?? (_p.getBool('permsAsked') ?? false); // existing users skip the tour
+    voiceEngine = _p.getString('voiceEngine') ?? 'system';
+    naturalVoiceId = _p.getString('naturalVoiceId') ?? '';
     dailyCall = _p.getBool('dailyCall') ?? true;
     voiceName = _p.getString('voiceName');
     showEnglish = _p.getBool('showEnglish') ?? false;
   }
 
+  Timer? _saveTimer;
+
+  /// Persisting serialises every call, note and word, so writes are batched:
+  /// a slider drag or a burst of word updates becomes one write.
   void _save() {
+    notifyListeners();
+    _saveTimer?.cancel();
+    _saveTimer = Timer(const Duration(milliseconds: 400), flush);
+  }
+
+  /// Writes everything now (also called when the app goes to the background).
+  void flush() {
+    _saveTimer?.cancel();
+    _saveTimer = null;
     _p.setString('level', level);
     _p.setString('levelReachedAt', jsonEncode(levelReachedAt));
     _p.setString('calls', jsonEncode([for (final c in calls) c.toJson()]));
     _p.setString('notes', jsonEncode([for (final n in notes) n.toJson()]));
     _p.setString('words', jsonEncode({for (final e in words.entries) '${e.key}': e.value.toJson()}));
     _p.setDouble('speed', speed);
-    _p.setInt('callHour', callHour);
-    _p.setInt('callMinute', callMinute);
+    _p.setStringList('callTimes', [for (final t in callTimes) '$t']);
     _p.setBool('dailyCall', dailyCall);
+    _p.setBool('onboarded', onboarded);
+    _p.setString('voiceEngine', voiceEngine);
+    _p.setString('naturalVoiceId', naturalVoiceId);
     if (voiceName != null) _p.setString('voiceName', voiceName!);
     _p.setBool('showEnglish', showEnglish);
-    notifyListeners();
   }
 
   void update(VoidCallback f) {
@@ -285,9 +348,25 @@ class Store extends ChangeNotifier {
     return n;
   }
 
-  bool get calledToday => calls.any((c) => c.completed && _day(c.start) == _day(DateTime.now()));
+  bool get calledToday => callsToday > 0;
+  int get callsToday => calls.where((c) => c.completed && _day(c.start) == _day(DateTime.now())).length;
+
+  /// The next scheduled call after [now], or null when calls are off.
+  DateTime? nextCall([DateTime? now]) {
+    if (!dailyCall || callTimes.isEmpty) return null;
+    now ??= DateTime.now();
+    for (var d = 0; d < 2; d++) {
+      for (final t in callTimes) {
+        final at = DateTime(now.year, now.month, now.day + d, t ~/ 60, t % 60);
+        if (at.isAfter(now)) return at;
+      }
+    }
+    return null;
+  }
   static DateTime _day(DateTime t) => DateTime(t.year, t.month, t.day);
 }
+
+String fmtTime(int minutes) => '${(minutes ~/ 60).toString().padLeft(2, '0')}:${(minutes % 60).toString().padLeft(2, '0')}';
 
 // ───────────────────────── Curriculum: B1 → B2 → C1 ─────────────────────────
 

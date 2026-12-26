@@ -71,7 +71,9 @@ class Brain {
     installedId = p.getString('brainModel');
     hfToken = p.getString('hfToken') ?? '';
     enabled = p.getBool('brainEnabled') ?? true;
-    await _ensureInit();
+    // Only spin up the native LLM runtime when a model is actually installed;
+    // it is otherwise initialised lazily on first install/warm-up.
+    if (installedId != null) await _ensureInit();
     if (current != null) state.value = 'ready';
   }
 

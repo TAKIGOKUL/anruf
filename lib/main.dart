@@ -3,26 +3,31 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'brain.dart';
 import 'data.dart';
+import 'natural_voice.dart';
 import 'screens/call.dart';
 import 'screens/notes.dart';
 import 'screens/progress.dart';
 import 'screens/today.dart';
 import 'screens/vocab.dart';
+import 'screens/welcome.dart';
 import 'services.dart';
 import 'ui.dart';
+import 'updater.dart';
 
 final navKey = GlobalKey<NavigatorState>();
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await Store.i.load();
-  await Content.i.load();
-  final launchedByCall = await CallAlarm.i.init();
+  // Prefs, word lists (parsed off the UI thread) and the alarm plugin load in parallel.
+  final r = await Future.wait<Object?>([Store.i.load(), Content.i.load(), CallAlarm.i.init()]);
+  final launchedByCall = r[2] as bool;
   CallAlarm.i.onTap = (answered) => openCall(answered: answered);
   runApp(AnrufApp(launchedByCall: launchedByCall));
   Voice.i.init();
   Brain.i.init();
+  NaturalVoice.i.installed();
   _firstRun();
+  Updater.i.autoCheck();
 }
 
 /// Opens the incoming-call screen (or the call directly when "Annehmen" was tapped).
@@ -43,10 +48,21 @@ class AnrufApp extends StatefulWidget {
 }
 
 class _AnrufAppState extends State<AnrufApp> {
+  late bool _onboarded = Store.i.onboarded;
+  // Write pending settings to disk whenever the app goes to the background.
+  late final _life = AppLifecycleListener(onHide: Store.i.flush, onPause: Store.i.flush, onDetach: Store.i.flush);
+
   @override
   void initState() {
     super.initState();
+    _life;
     if (widget.launchedByCall) WidgetsBinding.instance.addPostFrameCallback((_) => openCall());
+  }
+
+  @override
+  void dispose() {
+    _life.dispose();
+    super.dispose();
   }
 
   @override
@@ -55,7 +71,9 @@ class _AnrufAppState extends State<AnrufApp> {
         debugShowCheckedModeBanner: false,
         navigatorKey: navKey,
         theme: buildTheme(),
-        home: const HomeShell(),
+        home: _onboarded || widget.launchedByCall
+            ? const HomeShell()
+            : WelcomeScreen(onDone: () => setState(() => _onboarded = true)),
       );
 }
 
@@ -85,13 +103,14 @@ class _HomeShellState extends State<HomeShell> {
       );
 }
 
-/// Ask for everything the 7 pm call needs once, on the very first launch.
+/// People who used the app before the welcome tour existed skip it; new users
+/// get permissions asked at the end of the tour instead of on a cold start.
 Future<void> _firstRun() async {
   final p = await SharedPreferences.getInstance();
-  if (p.getBool('permsAsked') != true) {
+  if (Store.i.onboarded && p.getBool('permsAsked') != true) {
     await CallAlarm.i.requestPermissions();
     await Voice.i.ensureMic();
-    await p.setBool('permsAsked', true);
   }
+  await p.setBool('permsAsked', true);
   await CallAlarm.i.schedule();
 }

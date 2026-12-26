@@ -12,6 +12,7 @@ import 'package:timezone/data/latest_all.dart' as tzdata;
 import 'package:timezone/timezone.dart' as tz;
 
 import 'data.dart';
+import 'natural_voice.dart';
 
 // ───────────────────────── Voice: German TTS + STT ─────────────────────────
 
@@ -52,14 +53,29 @@ class Voice {
     if (v != null) await _tts.setVoice(v);
   }
 
+  bool get useNatural => Store.i.voiceEngine == 'natural' && NaturalVoice.i.status.value == 'ready';
+
+  NaturalVoiceStyle get naturalStyle =>
+      naturalVoices.where((v) => v.id == Store.i.naturalVoiceId).firstOrNull ?? naturalVoices.first;
+
+  /// Speaks German and completes when done. Uses the optional Supertonic voice
+  /// when it is installed and switched on, else the phone's TTS.
   /// Android TTS: rate 0.5 is natural speed.
   Future<void> say(String text, {double? speed}) async {
-    await _tts.stop();
-    await _tts.setSpeechRate((0.5 * (speed ?? Store.i.speed)).clamp(0.1, 1.0));
+    await stop();
+    final sp = speed ?? Store.i.speed;
+    if (useNatural) {
+      speaking.value = true;
+      final ok = await NaturalVoice.i.say(text, sid: naturalStyle.sid, speed: sp.clamp(0.5, 1.5).toDouble());
+      speaking.value = false;
+      if (ok) return;
+    }
+    await _tts.setSpeechRate((0.5 * sp).clamp(0.1, 1.0));
     await _tts.speak(text);
   }
 
   Future<void> stop() async {
+    await NaturalVoice.i.stop();
     await _tts.stop();
     speaking.value = false;
   }
@@ -165,7 +181,7 @@ class Translator {
   }
 }
 
-// ───────────────────────── Daily 19:00 "incoming call" ─────────────────────────
+// ───────────────────────── Evening "incoming calls" (3× by default) ─────────────────────────
 
 typedef CallTap = void Function(bool answeredDirectly);
 
@@ -173,7 +189,8 @@ class CallAlarm {
   static final CallAlarm i = CallAlarm._();
   CallAlarm._();
 
-  static const _id = 1900;
+  static const _id = 1900; // ids 1900..1909: one per daily call time
+  static const _testId = 1950;
   final plugin = FlutterLocalNotificationsPlugin();
   CallTap? onTap;
 
@@ -209,7 +226,7 @@ class CallAlarm {
         android: AndroidNotificationDetails(
           'anruf_call_v1',
           'Täglicher Anruf',
-          channelDescription: 'Lena ruft dich jeden Abend für dein Deutschtraining an.',
+          channelDescription: 'Lena ruft dich abends für dein Deutschtraining an.',
           importance: Importance.max,
           priority: Priority.max,
           category: AndroidNotificationCategory.call,
@@ -230,29 +247,41 @@ class CallAlarm {
         ),
       );
 
+  static const _bodies = [
+    'Eingehender Anruf – dein Deutschtraining',
+    'Lena ruft wieder an – kurz quatschen?',
+    'Letzter Anruf für heute – fünf Minuten Deutsch?',
+  ];
+
+  /// Schedules one repeating daily call per entry in Store.callTimes.
   Future<void> schedule() async {
-    await plugin.cancel(id: _id);
+    for (var k = 0; k < 10; k++) {
+      await plugin.cancel(id: _id + k);
+    }
     if (!Store.i.dailyCall) return;
     final now = tz.TZDateTime.now(tz.local);
-    var at = tz.TZDateTime(tz.local, now.year, now.month, now.day, Store.i.callHour, Store.i.callMinute);
-    if (!at.isAfter(now)) at = at.add(const Duration(days: 1));
     final exact = await _android?.canScheduleExactNotifications() ?? false;
-    await plugin.zonedSchedule(
-      id: _id,
-      scheduledDate: at,
-      notificationDetails: _details,
-      androidScheduleMode: exact ? AndroidScheduleMode.exactAllowWhileIdle : AndroidScheduleMode.inexactAllowWhileIdle,
-      title: 'Lena 📞',
-      body: 'Eingehender Anruf – dein Deutschtraining',
-      matchDateTimeComponents: DateTimeComponents.time,
-    );
+    final times = Store.i.callTimes.take(Store.maxCalls).toList();
+    for (var k = 0; k < times.length; k++) {
+      var at = tz.TZDateTime(tz.local, now.year, now.month, now.day, times[k] ~/ 60, times[k] % 60);
+      if (!at.isAfter(now)) at = at.add(const Duration(days: 1));
+      await plugin.zonedSchedule(
+        id: _id + k,
+        scheduledDate: at,
+        notificationDetails: _details,
+        androidScheduleMode: exact ? AndroidScheduleMode.exactAllowWhileIdle : AndroidScheduleMode.inexactAllowWhileIdle,
+        title: 'Lena 📞',
+        body: _bodies[k % _bodies.length],
+        matchDateTimeComponents: DateTimeComponents.time,
+      );
+    }
   }
 
   /// Rings in 10 seconds, to test the call on the lock screen.
   Future<void> testRing() async {
     final at = tz.TZDateTime.now(tz.local).add(const Duration(seconds: 10));
     await plugin.zonedSchedule(
-      id: _id + 1,
+      id: _testId,
       scheduledDate: at,
       notificationDetails: _details,
       androidScheduleMode: AndroidScheduleMode.exactAllowWhileIdle,

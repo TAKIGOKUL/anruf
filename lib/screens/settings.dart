@@ -3,8 +3,11 @@ import 'package:permission_handler/permission_handler.dart';
 
 import '../brain.dart';
 import '../data.dart';
+import '../natural_voice.dart';
 import '../services.dart';
 import '../ui.dart';
+import '../updater.dart';
+import 'welcome.dart';
 
 class SettingsScreen extends StatefulWidget {
   const SettingsScreen({super.key});
@@ -14,6 +17,112 @@ class SettingsScreen extends StatefulWidget {
 
 class _SettingsScreenState extends State<SettingsScreen> {
   late final _token = TextEditingController(text: Brain.i.hfToken);
+  bool _checking = false;
+
+  Future<void> _checkUpdate() async {
+    setState(() => _checking = true);
+    final r = await Updater.i.check();
+    if (!mounted) return;
+    setState(() => _checking = false);
+    if (r != null) {
+      showUpdateSheet(context, r);
+    } else {
+      _snack(Updater.i.lastError ?? 'Du hast schon die neueste Version.');
+    }
+  }
+
+  Widget _naturalVoice() => ValueListenableBuilder<String>(
+        valueListenable: NaturalVoice.i.status,
+        builder: (_, st, _) {
+          final s = Store.i;
+          return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Row(children: [
+              const Icon(Icons.auto_awesome, color: C.amber, size: 20),
+              const SizedBox(width: 8),
+              const Expanded(child: Text('Natürliche Stimme (Supertonic)', style: TextStyle(fontWeight: FontWeight.w600))),
+              if (st == 'ready')
+                TextButton(
+                  onPressed: () async {
+                    await NaturalVoice.i.remove();
+                    s.update(() => s.voiceEngine = 'system');
+                    setState(() {});
+                  },
+                  child: const Text('Entfernen', style: TextStyle(color: C.red)),
+                ),
+            ]),
+            const SizedBox(height: 4),
+            const Text(
+              'Optional: eine menschlich klingende Frauenstimme, die offline auf dem Handy läuft. '
+              'Einmaliger Download, danach ohne Internet.',
+              style: TextStyle(color: C.muted, fontSize: 13, height: 1.4),
+            ),
+            const SizedBox(height: 10),
+            if (st == 'downloading' || st == 'extracting')
+              ValueListenableBuilder<double>(
+                valueListenable: NaturalVoice.i.progress,
+                builder: (_, p, _) => Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(st == 'extracting' ? 'Wird entpackt…' : 'Lade herunter… ${(p * 100).round()} %  (WLAN empfohlen)',
+                      style: const TextStyle(fontSize: 13)),
+                  const SizedBox(height: 6),
+                  st == 'extracting' ? const LinearProgressIndicator() : Bar(p, color: C.amber, height: 6),
+                ]),
+              )
+            else if (st != 'ready') ...[
+              SizedBox(
+                width: double.infinity,
+                child: FilledButton.icon(
+                  icon: const Icon(Icons.download),
+                  label: const Text('Natürliche Stimme laden (${NaturalVoice.sizeLabel})'),
+                  onPressed: () async {
+                    final ok = await NaturalVoice.i.download();
+                    if (!mounted) return;
+                    if (ok) {
+                      s.update(() => s.voiceEngine = 'natural');
+                      _snack('Lena hat jetzt eine natürliche Stimme.');
+                    } else {
+                      _snack('Download fehlgeschlagen: ${NaturalVoice.i.error ?? 'unbekannt'}');
+                    }
+                    setState(() {});
+                  },
+                ),
+              ),
+              if (st == 'error' && NaturalVoice.i.error != null)
+                Padding(
+                  padding: const EdgeInsets.only(top: 6),
+                  child: Text(NaturalVoice.i.error!, style: const TextStyle(color: C.red, fontSize: 12)),
+                ),
+            ] else ...[
+              SwitchListTile(
+                contentPadding: EdgeInsets.zero,
+                title: const Text('Natürliche Stimme verwenden'),
+                subtitle: const Text('Aus = Systemstimme (schneller, weniger natürlich)'),
+                value: s.voiceEngine == 'natural',
+                onChanged: (v) => setState(() => s.update(() => s.voiceEngine = v ? 'natural' : 'system')),
+              ),
+              if (s.voiceEngine == 'natural')
+                RadioGroup<String>(
+                  groupValue: Voice.i.naturalStyle.id,
+                  onChanged: (v) {
+                    if (v == null) return;
+                    setState(() => s.update(() => s.naturalVoiceId = v));
+                    final st = naturalVoices.firstWhere((x) => x.id == v);
+                    NaturalVoice.i.say('Hallo, ich bin Lena. Schön, dich zu hören!', sid: st.sid, speed: s.speed);
+                  },
+                  child: Column(children: [
+                    for (final v in naturalVoices)
+                      RadioListTile<String>(
+                        dense: true,
+                        contentPadding: EdgeInsets.zero,
+                        value: v.id,
+                        title: Text(v.name),
+                        subtitle: Text(v.blurb, style: const TextStyle(fontSize: 12)),
+                      ),
+                  ]),
+                ),
+            ],
+          ]);
+        },
+      );
   String _pick = Brain.i.installedId ?? brainModels.first.id;
 
   @override
@@ -24,13 +133,32 @@ class _SettingsScreenState extends State<SettingsScreen> {
 
   void _snack(String s) => ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(s)));
 
-  Future<void> _time() async {
-    final t = await showTimePicker(context: context, initialTime: TimeOfDay(hour: Store.i.callHour, minute: Store.i.callMinute));
+  Future<void> _editTime(int? index) async {
+    final s = Store.i;
+    final cur = index == null ? (s.callTimes.isEmpty ? 20 * 60 : (s.callTimes.last + 60) % (24 * 60)) : s.callTimes[index];
+    final t = await showTimePicker(context: context, initialTime: TimeOfDay(hour: cur ~/ 60, minute: cur % 60));
     if (t == null) return;
-    Store.i.update(() {
-      Store.i.callHour = t.hour;
-      Store.i.callMinute = t.minute;
+    final m = t.hour * 60 + t.minute;
+    if (s.callTimes.contains(m) && (index == null || s.callTimes[index] != m)) {
+      _snack('Um ${fmtTime(m)} ruft Lena schon an.');
+      return;
+    }
+    s.update(() {
+      final list = [...s.callTimes];
+      if (index == null) {
+        list.add(m);
+      } else {
+        list[index] = m;
+      }
+      list.sort();
+      s.callTimes = list;
     });
+    await CallAlarm.i.schedule();
+    setState(() {});
+  }
+
+  Future<void> _setTimes(List<int> times) async {
+    Store.i.update(() => Store.i.callTimes = [...times]..sort());
     await CallAlarm.i.schedule();
     setState(() {});
   }
@@ -42,12 +170,13 @@ class _SettingsScreenState extends State<SettingsScreen> {
       appBar: AppBar(title: const Text('Einstellungen'), backgroundColor: C.bg),
       body: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 40), children: [
         // ── Daily call
-        const _Head('Täglicher Anruf'),
+        const _Head('Anrufe am Abend'),
         CardBox(
           padding: const EdgeInsets.symmetric(vertical: 4),
           child: Column(children: [
             SwitchListTile(
               title: const Text('Lena ruft täglich an'),
+              subtitle: const Text('Bis zu 5 Anrufe pro Tag. Tippe auf eine Uhrzeit, um sie zu ändern.'),
               value: s.dailyCall,
               onChanged: (v) async {
                 s.update(() => s.dailyCall = v);
@@ -55,11 +184,31 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 setState(() {});
               },
             ),
-            ListTile(
-              title: const Text('Uhrzeit'),
-              trailing: Text('${s.callHour.toString().padLeft(2, '0')}:${s.callMinute.toString().padLeft(2, '0')}',
-                  style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: C.amber)),
-              onTap: _time,
+            for (var i = 0; i < s.callTimes.length; i++)
+              ListTile(
+                leading: const Icon(Icons.schedule, color: C.muted),
+                title: Text('${i + 1}. Anruf', style: const TextStyle(color: C.muted, fontSize: 14)),
+                trailing: Row(mainAxisSize: MainAxisSize.min, children: [
+                  Text(fmtTime(s.callTimes[i]), style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: C.amber)),
+                  if (s.callTimes.length > 1)
+                    IconButton(
+                      tooltip: 'Entfernen',
+                      icon: const Icon(Icons.close, size: 18, color: C.muted),
+                      onPressed: () => _setTimes([...s.callTimes]..removeAt(i)),
+                    ),
+                ]),
+                onTap: () => _editTime(i),
+              ),
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 8),
+              child: Wrap(spacing: 8, children: [
+                if (s.callTimes.length < Store.maxCalls)
+                  TextButton.icon(icon: const Icon(Icons.add), label: const Text('Anrufzeit hinzufügen'), onPressed: () => _editTime(null)),
+                TextButton(
+                  onPressed: () => _setTimes(Store.defaultCallTimes),
+                  child: const Text('Standard: 19, 21, 23 Uhr'),
+                ),
+              ]),
             ),
             ListTile(
               title: const Text('Test-Anruf in 10 Sekunden'),
@@ -116,14 +265,38 @@ class _SettingsScreenState extends State<SettingsScreen> {
               OutlinedButton.icon(
                 icon: const Icon(Icons.play_arrow),
                 label: const Text('Probe hören'),
-                onPressed: () => Voice.i.say('Hallo, ich bin Lena. Wie war dein Tag heute?'),
+                onPressed: () => Voice.i.say('Hallo, ich bin Lena. Wie war dein Tag heute? Erzähl mir ein bisschen davon.'),
               ),
             ]),
+            const Divider(height: 28),
+            _naturalVoice(),
             SwitchListTile(
               contentPadding: EdgeInsets.zero,
               title: const Text('Englische Untertitel standardmäßig'),
               value: s.showEnglish,
               onChanged: (v) => setState(() => s.update(() => s.showEnglish = v)),
+            ),
+          ]),
+        ),
+        // ── App
+        const _Head('App'),
+        CardBox(
+          padding: const EdgeInsets.symmetric(vertical: 4),
+          child: Column(children: [
+            ValueListenableBuilder<double?>(
+              valueListenable: Updater.i.progress,
+              builder: (_, p, _) => ListTile(
+                leading: const Icon(Icons.system_update),
+                title: const Text('Nach Updates suchen'),
+                subtitle: Text(appBuild == 0 ? 'Version $appVersion (lokaler Build)' : 'Version $appVersion'),
+                trailing: _checking ? const SizedBox(width: 20, height: 20, child: CircularProgressIndicator(strokeWidth: 2)) : null,
+                onTap: _checking ? null : _checkUpdate,
+              ),
+            ),
+            ListTile(
+              leading: const Icon(Icons.school_outlined),
+              title: const Text('Einführung wiederholen'),
+              onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const WelcomeScreen(replay: true))),
             ),
           ]),
         ),

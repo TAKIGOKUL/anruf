@@ -131,7 +131,7 @@ class SmallTalk {
       'encourage': ['Gut gesagt! Versuch es noch einmal etwas langsamer.'],
     },
     {
-      'B1': ['Tschüss, bis morgen um sieben!'],
+      'B1': ['Tschüss, bis zum nächsten Anruf!'],
     },
   );
 
