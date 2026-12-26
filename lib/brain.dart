@@ -166,7 +166,7 @@ class Brain {
     _model = null;
   }
 
-  Future<String?> _ask(String prompt, {Duration timeout = const Duration(seconds: 14)}) async {
+  Future<String?> _ask(String prompt, {Duration timeout = const Duration(seconds: 9)}) async {
     if (!enabled || current == null) return null;
     if (_chat == null && !await warmUp()) return null;
     try {
@@ -214,6 +214,7 @@ class Brain {
           'You said: "$asked"\n'
           'The learner answered: "$answer"\n'
           'Reply ONLY in ${_levelStyle[level]}, in character, max 2 short sentences: react specifically to what the learner said. '
+          'If the answer is in English or shows they are confused, encourage them kindly and give one simple German example answer. '
           'Do not ask a new question.'
           '${freeSpeech ? ' If the learner made a clear grammar mistake, begin with "Kleiner Tipp:" and the corrected sentence.' : ''}');
 
@@ -222,6 +223,8 @@ class Brain {
       _ask('You are Lena, a friendly German woman from Berlin, calling your friend (a German learner) in the evening. Use "du".\n'
           'You said: "$asked"\n'
           'Your friend answered: "$answer"\n'
-          'Reply ONLY in ${_levelStyle[level]}, max 2 short sentences: react warmly and specifically to what they said'
-          '${lastRound ? ', then say that now you want to practise something together.' : ', then ask ONE short follow-up question about it.'}');
+          'Reply ONLY in ${_levelStyle[level]}, max 3 short sentences. React warmly to one concrete detail they mentioned. '
+          'If they asked you something, answer it briefly first (you live in Berlin-Kreuzberg, you are a graphic designer). '
+          'If they made a clear mistake, repeat their sentence correctly once, starting with "Kleiner Tipp:". Never lecture.'
+          '${lastRound ? ' Then say that now you want to practise something together.' : ' Then ask ONE short follow-up question about it.'}');
 }

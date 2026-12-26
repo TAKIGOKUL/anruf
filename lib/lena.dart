@@ -259,6 +259,45 @@ class Lena {
     'Ich war heute joggen im Tempelhofer Feld. Es war kalt, aber schön.',
   ];
 
+  // Lena answers simple questions about herself directly.
+  static final _questionsToLena = <(RegExp, String)>[
+    (RegExp(r'woher kommst du|wo kommst du her|wo wohnst du'), 'Ich komme aus Berlin und wohne in Kreuzberg.'),
+    (RegExp(r'wie alt bist du'), 'Ich bin 29.'),
+    (RegExp(r'was machst du beruflich|was arbeitest du|was ist dein beruf|wo arbeitest du'), 'Ich arbeite als Grafikdesignerin, meistens von zu Hause.'),
+    (RegExp(r'wie heisst du|wer bist du'), 'Ich bin Lena, deine Gesprächspartnerin aus Berlin.'),
+    (RegExp(r'was machst du (gern|gerne)|was sind deine hobbys|hast du hobbys'), 'Ich gehe gern joggen, koche viel und lese abends.'),
+    (RegExp(r'wie ist das wetter|wie ist das wetter bei dir'), 'In Berlin ist es gerade grau und kühl, typisch Winter.'),
+  ];
+
+  String? _answerQuestion(String answer) {
+    final n = norm(answer);
+    for (final (re, reply) in _questionsToLena) {
+      if (re.hasMatch(n)) return reply;
+    }
+    return null;
+  }
+
+  final _usedReactions = <String>{};
+
+  /// Picks a reaction Lena hasn't used yet in this call, so she doesn't sound like a loop.
+  String _fresh(List<String> options) {
+    final left = options.where((o) => !_usedReactions.contains(o)).toList();
+    final r = _pick(left.isEmpty ? options : left);
+    _usedReactions.add(r);
+    return r;
+  }
+
+  static const _stopNouns = {'Ich', 'Du', 'Er', 'Sie', 'Es', 'Wir', 'Ihr', 'Heute', 'Gestern', 'Morgen', 'Hause', 'Tag', 'Abend', 'Name', 'Jahre', 'Deutsch', 'Lena'};
+
+  /// A noun the learner mentioned (capitalised, not at the start of a sentence), to echo back.
+  static String? echoNoun(String answer) {
+    for (final m in RegExp(r'(?<=[a-zäöüß,]\s)([A-ZÄÖÜ][a-zäöüß]{3,})\b').allMatches(answer)) {
+      final w = m[1]!;
+      if (!_stopNouns.contains(w)) return w;
+    }
+    return null;
+  }
+
   // ───────────────────────── gentle correction (one at a time)
 
   static const _sein = {'habe': 'bin', 'hast': 'bist', 'hat': 'ist', 'haben': 'sind', 'habt': 'seid'};
@@ -314,6 +353,33 @@ class Lena {
       RegExp(r'\b(bin|war|bleibe|blieb|sind|waren)\s+nach hause\b', caseSensitive: false),
       (m) => '${m[1]} zu Hause',
       'Ort: „zu Hause“, Richtung: „nach Hause“.',
+    ),
+    (
+      'nebensatz',
+      RegExp(
+        r'\b(weil|dass|wenn|ob|obwohl)\s+(ich|du|er|sie|es|wir|ihr)\s+(bin|bist|ist|sind|seid|habe|hast|hat|haben|habt|muss|musst|kann|kannst|will|willst|war|hatte|möchte)\s+([^.,!?]+)',
+        caseSensitive: false,
+      ),
+      (m) => '${m[1]} ${m[2]} ${m[4]!.trim()} ${m[3]}',
+      'Nach „weil“, „dass“ und „wenn“ steht das Verb am Ende.',
+    ),
+    (
+      'modal-zu',
+      RegExp(r'\b([Mm]öchte|[Ww]ill|[Kk]ann|[Mm]uss|[Ss]oll|[Dd]arf|[Mm]öchten|[Ww]ollen|[Kk]önnen|[Mm]üssen)\s+zu\s+([a-zäöü]\w*en)\b'),
+      (m) => '${m[1]} ${m[2]}',
+      'Nach „möchte“, „kann“ oder „muss“ kommt der Infinitiv ohne „zu“.',
+    ),
+    (
+      'zur',
+      RegExp(r'\b(gehe|fahre|gehen|fahren|gegangen|gefahren|komme|laufe)((?:\s+(?:ich|du|er|sie|wir|ihr))?)\s+zu\s+(arbeit|schule|uni|universität|bank|post|apotheke|party)\b', caseSensitive: false),
+      (m) => '${m[1]}${m[2]} zur ${_cap(m[3]!)}',
+      'Feminin: „zu der“ wird „zur“.',
+    ),
+    (
+      'zum',
+      RegExp(r'\b(gehe|fahre|gehen|fahren|gegangen|gefahren|komme|laufe)((?:\s+(?:ich|du|er|sie|wir|ihr))?)\s+zu\s+(arzt|zahnarzt|bahnhof|supermarkt|friseur|training|essen|sport)\b', caseSensitive: false),
+      (m) => '${m[1]}${m[2]} zum ${_cap(m[3]!)}',
+      'Maskulin oder neutral: „zu dem“ wird „zum“.',
     ),
   ];
 
@@ -377,22 +443,29 @@ class Lena {
     }
     // 1) react to the mood
     final n = _learnName(answer);
+    final thanks = RegExp(r'(^| )danke').hasMatch(norm(answer));
     if (n != null) {
       parts.add('Freut mich, $n!');
     } else if (a.negative) {
-      parts.add(_pick(['Oh nein, das tut mir leid.', 'Ach, das klingt anstrengend.', 'Oh je. Hoffentlich wird der Abend entspannter.']));
+      parts.add(_fresh(['Oh nein, das tut mir leid.', 'Ach, das klingt anstrengend.', 'Oh je. Hoffentlich wird der Abend entspannter.', 'Das klingt nach einem langen Tag.']));
     } else if (a.positive) {
-      parts.add(_pick(['Wie schön, das freut mich!', 'Super, das klingt gut!', 'Toll!']));
+      parts.add(_fresh(['Wie schön, das freut mich!', 'Super, das klingt gut!', 'Toll!', 'Das höre ich gern!']));
+    } else if (thanks && a.tokens.length <= 4) {
+      parts.add('Gern geschehen!');
     } else if (a.short) {
-      parts.add(_pick(['Aha!', 'Okay!', 'Verstehe.']));
+      parts.add(_fresh(['Aha!', 'Okay!', 'Verstehe.', 'Ach so!']));
     } else {
-      parts.add(_pick(['Ah, interessant.', 'Ach so, verstehe.', 'Okay, danke dir.']));
+      final noun = a.topic == null ? echoNoun(answer) : null;
+      parts.add(noun != null ? _fresh(['$noun? Interessant!', 'Ah, $noun, spannend.', '$noun, okay, erzähl!']) : _fresh(['Ah, interessant.', 'Ach so, verstehe.', 'Okay, danke dir.', 'Spannend!']));
     }
     // 2) one gentle recast
     final c = correct(answer);
     if (c != null) parts.add('Kleiner Tipp: Man sagt „${c.fixed}“');
     // 3) mirror the topic, or answer Lena's own part
-    if (a.asksBack) {
+    final direct = _answerQuestion(answer);
+    if (direct != null) {
+      parts.add(direct);
+    } else if (a.asksBack) {
       parts.add(_aboutLena[_aboutMe++ % _aboutLena.length]);
     } else if (a.topic != null) {
       parts.add(_pick(_topics[a.topic]!.$2));
@@ -403,7 +476,9 @@ class Lena {
     } else if (a.short) {
       parts.add('Erzähl mir ein bisschen mehr. ${_followup(a, scripted)}');
     } else {
-      parts.add(_followup(a, scripted));
+      final q = _followup(a, scripted);
+      // Now and then she uses the learner's name, like a friend would.
+      parts.add(name != null && n == null && _rng.nextInt(3) == 0 ? 'Sag mal, $name: ${q[0].toLowerCase()}${q.substring(1)}' : q);
     }
     return parts.join(' ');
   }

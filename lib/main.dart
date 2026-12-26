@@ -13,13 +13,14 @@ import 'screens/welcome.dart';
 import 'services.dart';
 import 'ui.dart';
 import 'updater.dart';
+import 'i18n.dart';
 
 final navKey = GlobalKey<NavigatorState>();
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   // Prefs, word lists (parsed off the UI thread) and the alarm plugin load in parallel.
-  final r = await Future.wait<Object?>([Store.i.load(), Content.i.load(), CallAlarm.i.init()]);
+  final r = await Future.wait<Object?>([Store.i.load(), Content.i.load(), CallAlarm.i.init(), Lang.i.load()]);
   final launchedByCall = r[2] as bool;
   CallAlarm.i.onTap = (answered) => openCall(answered: answered);
   runApp(AnrufApp(launchedByCall: launchedByCall));
@@ -88,18 +89,22 @@ class _HomeShellState extends State<HomeShell> {
   static const pages = [TodayScreen(), VocabScreen(), ProgressScreen(), NotesScreen()];
 
   @override
-  Widget build(BuildContext context) => Scaffold(
-        body: SafeArea(child: IndexedStack(index: tab, children: pages)),
+  Widget build(BuildContext context) => ValueListenableBuilder(
+        valueListenable: Lang.i,
+        // Keyed by language so every tab redraws its text when the switch is flipped.
+        builder: (_, lang, _) => Scaffold(
+        body: SafeArea(child: KeyedSubtree(key: ValueKey(lang), child: IndexedStack(index: tab, children: pages))),
         bottomNavigationBar: NavigationBar(
           selectedIndex: tab,
           onDestinationSelected: (i) => setState(() => tab = i),
-          destinations: const [
-            NavigationDestination(icon: Icon(Icons.call_outlined), selectedIcon: Icon(Icons.call), label: 'Heute'),
-            NavigationDestination(icon: Icon(Icons.menu_book_outlined), selectedIcon: Icon(Icons.menu_book), label: 'Wörter'),
-            NavigationDestination(icon: Icon(Icons.insights_outlined), selectedIcon: Icon(Icons.insights), label: 'Fortschritt'),
-            NavigationDestination(icon: Icon(Icons.edit_note_outlined), selectedIcon: Icon(Icons.edit_note), label: 'Notizen'),
+          destinations: [
+            NavigationDestination(icon: Icon(Icons.call_outlined), selectedIcon: Icon(Icons.call), label: L('Heute', 'Today')),
+            NavigationDestination(icon: Icon(Icons.menu_book_outlined), selectedIcon: Icon(Icons.menu_book), label: L('Wörter', 'Words')),
+            NavigationDestination(icon: Icon(Icons.insights_outlined), selectedIcon: Icon(Icons.insights), label: L('Fortschritt', 'Progress')),
+            NavigationDestination(icon: Icon(Icons.edit_note_outlined), selectedIcon: Icon(Icons.edit_note), label: L('Notizen', 'Notes')),
           ],
         ),
+      ),
       );
 }
 

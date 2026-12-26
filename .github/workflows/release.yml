@@ -44,10 +44,22 @@ jobs:
           echo "tag=v$name" >> "$GITHUB_OUTPUT"
           echo "Building $name (${{ github.run_number }})"
 
-      # Release signing. With the four ANRUF_* repository secrets set (see
-      # README → "Signing"), every release is signed with the same private key,
-      # so the in-app updater can install each new APK over the old one.
+      # Release signing. Every APK must be signed with the same key, or Android
+      # refuses to install it over the previous one.
+      #  1. Best: repository secrets ANRUF_KEYSTORE_BASE64 + ANRUF_KEYSTORE_PASSWORD
+      #     (ANRUF_KEY_ALIAS / ANRUF_KEY_PASSWORD optional). See README → Signing.
+      #  2. Stopgap without secrets: a CI key kept in the Actions cache, so
+      #     consecutive builds share one key. The cache can expire after 7 days
+      #     without builds, so set the secrets for a key that never changes.
+      - name: Restore CI signing key
+        id: cikey
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/.anruf-signing
+          key: anruf-ci-signing-key-v1
+
       - name: Signing key
+        id: sign
         env:
           KEYSTORE_BASE64: ${{ secrets.ANRUF_KEYSTORE_BASE64 }}
           KEYSTORE_PASSWORD: ${{ secrets.ANRUF_KEYSTORE_PASSWORD }}
@@ -56,12 +68,32 @@ jobs:
         run: |
           if [ -n "$KEYSTORE_BASE64" ]; then
             echo "$KEYSTORE_BASE64" | base64 -d > android/app/release.jks
-            printf 'storeFile=release.jks\nstorePassword=%s\nkeyAlias=%s\nkeyPassword=%s\n' \
-              "$KEYSTORE_PASSWORD" "$KEY_ALIAS" "$KEY_PASSWORD" > android/key.properties
+            pw="$KEYSTORE_PASSWORD"
+            alias="$KEY_ALIAS"
+            if [ -z "$alias" ]; then
+              alias=$(keytool -list -keystore android/app/release.jks -storepass "$pw" | awk -F, '/PrivateKeyEntry/{print $1; exit}')
+            fi
+            keypw="${KEY_PASSWORD:-$pw}"
             echo "Signing with the release key from repository secrets."
           else
-            echo "::warning::No ANRUF_KEYSTORE_* secrets: this APK uses a throwaway debug key, so it cannot update an installed copy. See README → Signing."
+            mkdir -p ~/.anruf-signing
+            if [ ! -f ~/.anruf-signing/ci.jks ]; then
+              keytool -genkeypair -keystore ~/.anruf-signing/ci.jks -alias anruf -keyalg RSA -keysize 2048 -validity 10000 \
+                -storepass anruf-ci -keypass anruf-ci -dname "CN=Anruf CI" -noprompt
+              echo "new=true" >> "$GITHUB_OUTPUT"
+            fi
+            cp ~/.anruf-signing/ci.jks android/app/release.jks
+            pw=anruf-ci; alias=anruf; keypw=anruf-ci
+            echo "::warning::No ANRUF_KEYSTORE_* secrets: signing with the cached CI key. Set the secrets for a permanent key (README → Signing)."
           fi
+          printf 'storeFile=release.jks\nstorePassword=%s\nkeyAlias=%s\nkeyPassword=%s\n' "$pw" "$alias" "$keypw" > android/key.properties
+
+      - name: Save CI signing key
+        if: steps.sign.outputs.new == 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: ~/.anruf-signing
+          key: anruf-ci-signing-key-v1
 
       - run: flutter pub get
       - run: flutter analyze --no-fatal-infos

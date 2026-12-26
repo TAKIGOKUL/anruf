@@ -141,6 +141,33 @@ void main() {
       expect(l.needsRetry(t, 'Wie bitte?'), isTrue);
     });
   });
+
+  test('new recasts: verb at the end after weil, no zu after modal verbs, zur/zum', () {
+    expect(Lena().correct('Ich bin müde, weil ich habe viel gearbeitet.')!.fixed, contains('weil ich viel gearbeitet habe'));
+    expect(Lena().correct('Ich möchte zu lernen.')!.fixed, 'Ich möchte lernen.');
+    expect(Lena().correct('Ich will zu Hause bleiben.'), isNull);
+    expect(Lena().correct('Morgen gehe ich zu Arbeit.')!.fixed, contains('zur Arbeit'));
+    expect(Lena().correct('Ich gehe zu Arzt.')!.fixed, contains('zum Arzt'));
+  });
+
+  test('Lena answers direct questions about herself and echoes what you mention', () {
+    final l = Lena(Random(1));
+    expect(l.smallTalk('Gut. Woher kommst du?', last: false), contains('Berlin'));
+    expect(Lena.echoNoun('Ich habe heute eine Pizza gegessen.'), 'Pizza');
+    expect(Lena.echoNoun('Heute ich bin müde.'), isNull);
+    final reply = Lena(Random(2)).smallTalk('Ich habe mit meiner Katze gespielt.', last: false);
+    expect(reply, contains('Katze'));
+  });
+
+  test('Lena does not repeat the same reaction in one call', () {
+    final l = Lena(Random(3));
+    final seen = <String>{};
+    for (var i = 0; i < 3; i++) {
+      final r = l.smallTalk('Mein Tag war super.', last: false);
+      seen.add(r.split('!').first);
+    }
+    expect(seen.length, 3);
+  });
 }
 
 extension on Matcher {

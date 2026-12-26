@@ -10,6 +10,7 @@ import '../updater.dart';
 import 'call.dart';
 import 'help.dart';
 import 'settings.dart';
+import '../i18n.dart';
 
 class TodayScreen extends StatefulWidget {
   const TodayScreen({super.key});
@@ -33,9 +34,9 @@ class _TodayScreenState extends State<TodayScreen> {
 
   String _greeting() {
     final h = DateTime.now().hour;
-    if (h < 11) return 'Guten Morgen';
-    if (h < 17) return 'Guten Tag';
-    return 'Guten Abend';
+    if (h < 11) return L('Guten Morgen', 'Good morning');
+    if (h < 17) return L('Guten Tag', 'Good afternoon');
+    return L('Guten Abend', 'Good evening');
   }
 
   @override
@@ -49,19 +50,20 @@ class _TodayScreenState extends State<TodayScreen> {
             children: [
               Row(children: [
                 Expanded(child: Text(_greeting(), style: Theme.of(context).textTheme.headlineLarge)),
+                const LangSwitch(),
                 IconButton(
-                  tooltip: 'So funktioniert\'s',
+                  tooltip: L('So funktioniert\'s', 'How it works'),
                   icon: const Icon(Icons.help_outline, color: C.muted),
                   onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const HelpScreen())),
                 ),
                 IconButton(
-                  tooltip: 'Einstellungen',
+                  tooltip: L('Einstellungen', 'Settings'),
                   icon: const Icon(Icons.tune, color: C.muted),
                   onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const SettingsScreen())),
                 ),
               ]),
               const SizedBox(height: 4),
-              Text('Lena ruft dich abends an – ${s.callTimes.length}× am Tag ein kurzes Gespräch auf Deutsch.',
+              Text(L('Lena ruft dich abends an – ${s.callTimes.length}× am Tag ein kurzes Gespräch auf Deutsch.', 'Lena calls you in the evening: ${s.callTimes.length} short German chats a day.'),
                   style: const TextStyle(color: C.muted)),
               const _UpdateBanner(),
               const SizedBox(height: 20),
@@ -74,39 +76,39 @@ class _TodayScreenState extends State<TodayScreen> {
               const _WordOfDay(),
               const SizedBox(height: 14),
               Row(children: [
-                Expanded(child: _Stat(icon: Icons.local_fire_department, color: C.amber, value: '${s.streak}', label: 'Tage in Folge')),
+                Expanded(child: _Stat(icon: Icons.local_fire_department, color: C.amber, value: '${s.streak}', label: L('Tage in Folge', 'Day streak'))),
                 const SizedBox(width: 10),
-                Expanded(child: _Stat(icon: Icons.call, color: C.green, value: '${s.calls.where((c) => c.completed).length}', label: 'Anrufe')),
+                Expanded(child: _Stat(icon: Icons.call, color: C.green, value: '${s.calls.where((c) => c.completed).length}', label: L('Anrufe', 'Calls'))),
                 const SizedBox(width: 10),
-                Expanded(child: _Stat(icon: Icons.translate, color: C.blue, value: '${s.learnedCount()}', label: 'Wörter gelernt')),
+                Expanded(child: _Stat(icon: Icons.translate, color: C.blue, value: '${s.learnedCount()}', label: L('Wörter gelernt', 'Words learned'))),
               ]),
               const SizedBox(height: 14),
               CardBox(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Row(children: [
-                    const Label('Dein Weg'),
+                    Label(L('Dein Weg', 'Your path')),
                     const Spacer(),
                     LevelChip(s.level),
                   ]),
                   const SizedBox(height: 14),
                   _Journey(),
                   const SizedBox(height: 16),
-                  Text('Niveau ${s.level}: ${(p.mastery * 100).round()} % gemeistert',
+                  Text(L('Niveau ${s.level}: ${(p.mastery * 100).round()} % gemeistert', 'Level ${s.level}: ${(p.mastery * 100).round()} % mastered'),
                       style: const TextStyle(fontWeight: FontWeight.w600)),
                   const SizedBox(height: 8),
                   Bar(p.mastery, color: C.levelColors[s.level]!),
                   const SizedBox(height: 8),
                   Text(
                     p.ready
-                        ? 'Bereit für ${Curriculum.nextLevel(s.level) ?? 'mehr'}! Steig im Fortschritt-Tab auf.'
-                        : 'Noch ${(p.callsTarget - p.callsDone).clamp(0, 999)} Anrufe · ${(p.wordsTarget - p.wordsLearned).clamp(0, 9999)} Wörter bis zum nächsten Niveau',
+                        ? L('Bereit für ${Curriculum.nextLevel(s.level) ?? 'mehr'}! Steig im Fortschritt-Tab auf.', 'Ready for ${Curriculum.nextLevel(s.level) ?? 'more'}! Move up in the Progress tab.')
+                        : L('Noch ${(p.callsTarget - p.callsDone).clamp(0, 999)} Anrufe · ${(p.wordsTarget - p.wordsLearned).clamp(0, 9999)} Wörter bis zum nächsten Niveau', '${(p.callsTarget - p.callsDone).clamp(0, 999)} calls · ${(p.wordsTarget - p.wordsLearned).clamp(0, 9999)} words to the next level'),
                     style: const TextStyle(color: C.muted, fontSize: 13),
                   ),
                 ]),
               ),
               if (s.calls.isNotEmpty) ...[
                 const SizedBox(height: 22),
-                const Label('Letzte Anrufe'),
+                Label(L('Letzte Anrufe', 'Recent calls')),
                 const SizedBox(height: 10),
                 for (final c in s.calls.reversed.take(4)) _CallRow(c),
               ],
@@ -126,14 +128,14 @@ class _NextCallCard extends StatelessWidget {
     final total = s.callTimes.length;
     String line;
     if (!s.dailyCall || next == null) {
-      line = 'Tägliche Anrufe sind ausgeschaltet';
+      line = L('Tägliche Anrufe sind ausgeschaltet', 'Daily calls are switched off');
     } else {
       final diff = next.difference(now);
       final hh = fmtTime(next.hour * 60 + next.minute);
-      final when = next.day == now.day ? 'um $hh' : 'morgen um $hh';
+      final when = next.day == now.day ? L('um $hh', 'at $hh') : L('morgen um $hh', 'tomorrow at $hh');
       line = diff.inMinutes < 60
-          ? 'Lena ruft in ${diff.inMinutes} Min. an ($hh)'
-          : 'Nächster Anruf $when · in ${diff.inHours} Std. ${diff.inMinutes % 60} Min.';
+          ? L('Lena ruft in ${diff.inMinutes} Min. an ($hh)', 'Lena calls in ${diff.inMinutes} min ($hh)')
+          : L('Nächster Anruf $when · in ${diff.inHours} Std. ${diff.inMinutes % 60} Min.', 'Next call $when · in ${diff.inHours} h ${diff.inMinutes % 60} min');
     }
     return Container(
       decoration: BoxDecoration(
@@ -151,7 +153,7 @@ class _NextCallCard extends StatelessWidget {
           const SizedBox(width: 14),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              const Text('Lena aus Berlin', style: TextStyle(fontSize: 17, fontWeight: FontWeight.w600)),
+              Text(L('Lena aus Berlin', 'Lena from Berlin'), style: TextStyle(fontSize: 17, fontWeight: FontWeight.w600)),
               const SizedBox(height: 2),
               Text(line, style: const TextStyle(color: C.muted, fontSize: 13)),
             ]),
@@ -173,7 +175,7 @@ class _NextCallCard extends StatelessWidget {
               if (i < total - 1) const SizedBox(width: 6),
             ],
             const SizedBox(width: 10),
-            Text('Heute ${done.clamp(0, 99)}/$total', style: const TextStyle(color: C.muted, fontSize: 12, fontWeight: FontWeight.w600)),
+            Text(L('Heute ${done.clamp(0, 99)}/$total', 'Today ${done.clamp(0, 99)}/$total'), style: const TextStyle(color: C.muted, fontSize: 12, fontWeight: FontWeight.w600)),
           ]),
         ],
         const SizedBox(height: 18),
@@ -187,7 +189,7 @@ class _NextCallCard extends StatelessWidget {
               shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
             ),
             icon: const Icon(Icons.call),
-            label: const Text('Jetzt anrufen', style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600)),
+            label: Text(L('Jetzt anrufen', 'Call now'), style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600)),
             onPressed: () => Navigator.push(context, MaterialPageRoute(fullscreenDialog: true, builder: (_) => const CallScreen())),
           ),
         ),
@@ -260,7 +262,7 @@ class _CallRow extends StatelessWidget {
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(c.scenarioTitle, style: const TextStyle(fontWeight: FontWeight.w600), maxLines: 1, overflow: TextOverflow.ellipsis),
-                Text('${c.start.day}.${c.start.month}. · ${fmtDuration(c.seconds)} · ${c.turnsDone}/${c.turnsTotal} Antworten',
+                Text(L('${c.start.day}.${c.start.month}. · ${fmtDuration(c.seconds)} · ${c.turnsDone}/${c.turnsTotal} Antworten', '${c.start.day}.${c.start.month}. · ${fmtDuration(c.seconds)} · ${c.turnsDone}/${c.turnsTotal} answers'),
                     style: const TextStyle(color: C.muted, fontSize: 12)),
               ]),
             ),
@@ -286,8 +288,8 @@ class _UpdateBanner extends StatelessWidget {
                   borderRadius: BorderRadius.circular(16),
                   child: ListTile(
                     leading: const Icon(Icons.system_update, color: C.blue),
-                    title: Text('Update ${r.tag} verfügbar', style: const TextStyle(fontWeight: FontWeight.w600)),
-                    subtitle: const Text('Tippe zum Herunterladen und Installieren.'),
+                    title: Text(L('Update ${r.tag} verfügbar', 'Update ${r.tag} available'), style: const TextStyle(fontWeight: FontWeight.w600)),
+                    subtitle: Text(L('Tippe zum Herunterladen und Installieren.', 'Tap to download and install.')),
                     onTap: () => showUpdateSheet(context, r),
                   ),
                 ),
@@ -304,9 +306,11 @@ class _FirstCallTip extends StatelessWidget {
           const SizedBox(width: 12),
           Expanded(
             child: Text(
-              'Erster Anruf? Tippe auf „Jetzt anrufen“. Lena spricht langsam, du antwortest mit dem Mikrofon. '
-              'Wenn du nicht weiterweißt, tippe auf „Hilfe“ – dann zeigt sie dir eine Beispielantwort.\n'
-              'First call? Just tap “Jetzt anrufen”. Stuck? Tap “Hilfe” for a sample answer.',
+              Lang.i.en
+                  ? 'First call? Tap “Call now”. Lena speaks slowly and you answer with the microphone. '
+                      'If you get stuck, tap “Help” and she shows you a sample answer.'
+                  : 'Erster Anruf? Tippe auf „Jetzt anrufen“. Lena spricht langsam, du antwortest mit dem Mikrofon. '
+                      'Wenn du nicht weiterweißt, tippe auf „Hilfe“ – dann zeigt sie dir eine Beispielantwort.',
               style: const TextStyle(fontSize: 13, height: 1.4),
             ),
           ),
@@ -328,7 +332,7 @@ class _WordOfDay extends StatelessWidget {
     return CardBox(
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
         Row(children: [
-          const Label('Wort des Tages'),
+          Label(L('Wort des Tages', 'Word of the day')),
           const Spacer(),
           IconButton(
             visualDensity: VisualDensity.compact,

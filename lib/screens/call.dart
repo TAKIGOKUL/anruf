@@ -12,6 +12,7 @@ import '../models.dart';
 import '../natural_voice.dart';
 import '../services.dart';
 import '../ui.dart';
+import '../i18n.dart';
 
 // ───────────────────────── Incoming call (ringing) ─────────────────────────
 
@@ -52,7 +53,7 @@ class _IncomingCallScreenState extends State<IncomingCallScreen> with SingleTick
           child: SafeArea(
             child: Column(children: [
               const SizedBox(height: 70),
-              const Text('Eingehender Anruf', style: TextStyle(color: C.muted, letterSpacing: 1.2)),
+              Text(L('Eingehender Anruf', 'Incoming call'), style: TextStyle(color: C.muted, letterSpacing: 1.2)),
               const SizedBox(height: 40),
               AnimatedBuilder(
                 animation: _pulse,
@@ -73,7 +74,7 @@ class _IncomingCallScreenState extends State<IncomingCallScreen> with SingleTick
               const SizedBox(height: 36),
               Text('Lena', style: Theme.of(context).textTheme.headlineLarge),
               const SizedBox(height: 6),
-              Text('Dein Deutschtraining · ${Store.i.level}', style: const TextStyle(color: C.muted)),
+              Text(L('Dein Deutschtraining · ${Store.i.level}', 'Your German practice · ${Store.i.level}'), style: const TextStyle(color: C.muted)),
               const Spacer(),
               Padding(
                 padding: const EdgeInsets.fromLTRB(48, 0, 48, 60),
@@ -81,7 +82,7 @@ class _IncomingCallScreenState extends State<IncomingCallScreen> with SingleTick
                   _RoundButton(
                     color: C.red,
                     icon: Icons.call_end,
-                    label: 'Ablehnen',
+                    label: L('Ablehnen', 'Decline'),
                     onTap: () {
                       _stopRinging();
                       Navigator.pop(context);
@@ -90,7 +91,7 @@ class _IncomingCallScreenState extends State<IncomingCallScreen> with SingleTick
                   _RoundButton(
                     color: C.green,
                     icon: Icons.call,
-                    label: 'Annehmen',
+                    label: L('Annehmen', 'Answer'),
                     onTap: () {
                       _stopRinging();
                       Navigator.pushReplacement(context, MaterialPageRoute(builder: (_) => const CallScreen()));
@@ -368,7 +369,7 @@ class _CallScreenState extends State<CallScreen> {
     try {
       _deCtl.text = await Translator.i.toGerman(en);
     } catch (e) {
-      _snack('Übersetzung nicht möglich: $e');
+      _snack(L('Übersetzung nicht möglich: $e', 'Couldn\'t translate: $e'));
     }
     if (mounted) setState(() => _translating = false);
   }
@@ -380,7 +381,7 @@ class _CallScreenState extends State<CallScreen> {
     }
     FocusScope.of(context).unfocus();
     if (!await Voice.i.ensureMic()) {
-      _snack('Mikrofon oder deutsche Spracherkennung nicht verfügbar.');
+      _snack(L('Mikrofon oder deutsche Spracherkennung nicht verfügbar.', 'Microphone or German speech recognition not available.'));
       return;
     }
     setState(() {
@@ -403,7 +404,7 @@ class _CallScreenState extends State<CallScreen> {
       if (ok) {
         _accept(heard, 1.0, null);
       } else {
-        _snack('Ich habe dich nicht verstanden. Noch einmal, bitte!');
+        _snack(L('Ich habe dich nicht verstanden. Noch einmal, bitte!', 'I didn\'t catch that. Once more, please!'));
       }
       return;
     }
@@ -464,11 +465,11 @@ class _CallScreenState extends State<CallScreen> {
       context: context,
       builder: (c) => AlertDialog(
         backgroundColor: C.surface,
-        title: const Text('Auflegen?'),
-        content: Text(_turnsDone < _turnsTotal ? 'Der Anruf ist noch nicht fertig. Dein Fortschritt bis hier wird gespeichert.' : 'Anruf beenden.'),
+        title: Text(L('Auflegen?', 'Hang up?')),
+        content: Text(_turnsDone < _turnsTotal ? L('Der Anruf ist noch nicht fertig. Dein Fortschritt bis hier wird gespeichert.', 'The call isn\'t finished yet. Your progress so far will be saved.') : L('Anruf beenden.', 'End the call.')),
         actions: [
-          TextButton(onPressed: () => Navigator.pop(c, false), child: const Text('Weiter telefonieren')),
-          FilledButton(style: FilledButton.styleFrom(backgroundColor: C.red), onPressed: () => Navigator.pop(c, true), child: const Text('Auflegen')),
+          TextButton(onPressed: () => Navigator.pop(c, false), child: Text(L('Weiter telefonieren', 'Keep talking'))),
+          FilledButton(style: FilledButton.styleFrom(backgroundColor: C.red), onPressed: () => Navigator.pop(c, true), child: Text(L('Auflegen', 'Hang up'))),
         ],
       ),
     );
@@ -526,18 +527,18 @@ class _CallScreenState extends State<CallScreen> {
       builder: (c) => Padding(
         padding: EdgeInsets.fromLTRB(20, 20, 20, 20 + MediaQuery.of(c).viewInsets.bottom),
         child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
-          const Label('Notiz · Anruf pausiert'),
+          Label(L('Notiz · Anruf pausiert', 'Note · call paused')),
           if (quoteDe != null) ...[
             const SizedBox(height: 10),
             Text('„$quoteDe“', style: const TextStyle(fontStyle: FontStyle.italic)),
             if (quoteEn != null) Text(quoteEn, style: const TextStyle(color: C.muted, fontSize: 13)),
           ],
           const SizedBox(height: 12),
-          TextField(controller: ctl, autofocus: true, minLines: 3, maxLines: 6, decoration: const InputDecoration(hintText: 'Was willst du dir merken?')),
+          TextField(controller: ctl, autofocus: true, minLines: 3, maxLines: 6, decoration: InputDecoration(hintText: L('Was willst du dir merken?', 'What do you want to remember?'))),
           const SizedBox(height: 12),
           SizedBox(
             width: double.infinity,
-            child: FilledButton(onPressed: () => Navigator.pop(c, ctl.text), child: const Text('Speichern')),
+            child: FilledButton(onPressed: () => Navigator.pop(c, ctl.text), child: Text(L('Speichern', 'Save'))),
           ),
         ]),
       ),
@@ -551,7 +552,7 @@ class _CallScreenState extends State<CallScreen> {
         quoteDe: quoteDe,
         quoteEn: quoteEn,
       ));
-      _snack('Notiz gespeichert');
+      _snack(L('Notiz gespeichert', 'Note saved'));
     }
     if (!wasPaused && _paused && mounted) _togglePause();
   }
@@ -566,7 +567,7 @@ class _CallScreenState extends State<CallScreen> {
             padding: const EdgeInsets.all(22),
             child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
               Row(children: [
-                const Label('Sprechtempo'),
+                Label(L('Sprechtempo', 'Speaking speed')),
                 const Spacer(),
                 Text('${Store.i.speed.toStringAsFixed(2)}×', style: const TextStyle(fontWeight: FontWeight.w700, color: C.amber)),
               ]),
@@ -588,7 +589,7 @@ class _CallScreenState extends State<CallScreen> {
               const SizedBox(height: 12),
               OutlinedButton.icon(
                 icon: const Icon(Icons.replay),
-                label: const Text('Letzten Satz wiederholen'),
+                label: Text(L('Letzten Satz wiederholen', 'Repeat last line')),
                 onPressed: _currentLena.isEmpty ? null : () => Voice.i.say(_currentLena),
               ),
             ]),
@@ -658,7 +659,7 @@ class _CallScreenState extends State<CallScreen> {
               // Only this line ticks every second, not the whole call screen.
               _EverySecond(
                 (_) => Text(
-                  '${fmtDuration(_watch.elapsed.inSeconds)} · ${_paused ? 'pausiert' : _phaseLabel()}${Brain.i.available ? ' · KI offline' : ''}',
+                  '${fmtDuration(_watch.elapsed.inSeconds)} · ${_paused ? L('pausiert', 'paused') : _phaseLabel()}${Brain.i.available ? L(' · KI offline', ' · offline AI') : ''}',
                   style: const TextStyle(color: C.muted, fontSize: 12.5),
                 ),
               ),
@@ -670,10 +671,10 @@ class _CallScreenState extends State<CallScreen> {
 
   String _phaseLabel() => switch (_phase) {
         Phase.connecting => 'verbinde…',
-        Phase.lena => 'Lena spricht',
-        Phase.thinking => 'Lena denkt nach…',
-        Phase.yourTurn => 'Du bist dran',
-        Phase.listening => 'Ich höre zu…',
+        Phase.lena => L('Lena spricht', 'Lena is speaking'),
+        Phase.thinking => L('Lena denkt nach…', 'Lena is thinking…'),
+        Phase.yourTurn => L('Du bist dran', 'Your turn'),
+        Phase.listening => L('Ich höre zu…', 'Listening…'),
         Phase.ended => 'beendet',
       };
 
@@ -706,7 +707,7 @@ class _CallScreenState extends State<CallScreen> {
               ],
               if (l.match != null) ...[
                 const SizedBox(height: 4),
-                Text('Aussprache ${(l.match!.score * 100).round()} %',
+                Text(L('Aussprache ${(l.match!.score * 100).round()} %', 'Pronunciation ${(l.match!.score * 100).round()} %'),
                     style: TextStyle(color: l.match!.passed ? C.green : C.amber, fontSize: 12, fontWeight: FontWeight.w600)),
               ],
             ]),
@@ -716,12 +717,12 @@ class _CallScreenState extends State<CallScreen> {
     );
   }
 
-  Widget _typing() => const Padding(
+  Widget _typing() => Padding(
         padding: EdgeInsets.only(bottom: 10),
         child: Row(children: [
           SizedBox(width: 18, height: 18, child: CircularProgressIndicator(strokeWidth: 2, color: C.amber)),
           SizedBox(width: 10),
-          Text('Lena denkt nach…', style: TextStyle(color: C.muted)),
+          Text(L('Lena denkt nach…', 'Lena is thinking…'), style: TextStyle(color: C.muted)),
         ]),
       );
 
@@ -732,14 +733,14 @@ class _CallScreenState extends State<CallScreen> {
           child: Column(mainAxisSize: MainAxisSize.min, children: [
             const Icon(Icons.pause_circle_outline, size: 64, color: C.amber),
             const SizedBox(height: 10),
-            Text('Anruf pausiert', style: Theme.of(context).textTheme.titleLarge),
+            Text(L('Anruf pausiert', 'Call paused'), style: Theme.of(context).textTheme.titleLarge),
             const SizedBox(height: 6),
-            const Text('Lass dir Zeit. Mach dir Notizen.', style: TextStyle(color: C.muted)),
+            Text(L('Lass dir Zeit. Mach dir Notizen.', 'Take your time. Make some notes.'), style: TextStyle(color: C.muted)),
             const SizedBox(height: 20),
             Row(mainAxisSize: MainAxisSize.min, children: [
-              OutlinedButton.icon(onPressed: () => _addNote(), icon: const Icon(Icons.edit_note), label: const Text('Notiz')),
+              OutlinedButton.icon(onPressed: () => _addNote(), icon: const Icon(Icons.edit_note), label: Text(L('Notiz', 'Note'))),
               const SizedBox(width: 12),
-              FilledButton.icon(onPressed: _togglePause, icon: const Icon(Icons.play_arrow), label: const Text('Fortsetzen')),
+              FilledButton.icon(onPressed: _togglePause, icon: const Icon(Icons.play_arrow), label: Text(L('Fortsetzen', 'Resume'))),
             ]),
           ]),
         ),
@@ -761,7 +762,7 @@ class _CallScreenState extends State<CallScreen> {
                 Row(children: [
                   const Icon(Icons.lightbulb_outline, size: 16, color: C.amber),
                   const SizedBox(width: 6),
-                  Expanded(child: Text(_hintEn.isEmpty ? 'Hilfe anzeigen' : _hintEn, style: const TextStyle(color: C.muted, fontSize: 13))),
+                  Expanded(child: Text(_hintEn.isEmpty ? L('Hilfe anzeigen', 'Show help') : _hintEn, style: const TextStyle(color: C.muted, fontSize: 13))),
                   if (_modelDe.isNotEmpty) Icon(_showHint ? Icons.expand_less : Icons.expand_more, size: 18, color: C.muted),
                 ]),
                 if (_showHint && _modelDe.isNotEmpty) ...[
@@ -769,7 +770,7 @@ class _CallScreenState extends State<CallScreen> {
                   Row(children: [
                     Expanded(
                       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                        Text('Beispiel: $_modelDe', style: const TextStyle(fontSize: 14)),
+                        Text(L('Beispiel: $_modelDe', 'Example: $_modelDe'), style: const TextStyle(fontSize: 14)),
                         if (_modelEn.isNotEmpty) Text(_modelEn, style: const TextStyle(color: C.muted, fontSize: 12)),
                         if (_tip.isNotEmpty) Text('💡 $_tip', style: const TextStyle(color: C.amber, fontSize: 12)),
                       ]),
@@ -777,7 +778,7 @@ class _CallScreenState extends State<CallScreen> {
                     IconButton(icon: const Icon(Icons.volume_up, size: 20), onPressed: () => Voice.i.say(_modelDe)),
                     IconButton(
                       icon: const Icon(Icons.north_west, size: 20),
-                      tooltip: 'Übernehmen',
+                      tooltip: L('Übernehmen', 'Use this'),
                       onPressed: () => setState(() => _deCtl.text = _modelDe),
                     ),
                   ]),
@@ -791,7 +792,7 @@ class _CallScreenState extends State<CallScreen> {
               controller: _enCtl,
               textInputAction: TextInputAction.done,
               onSubmitted: (_) => _translate(),
-              decoration: const InputDecoration(hintText: 'Auf Englisch tippen…', isDense: true),
+              decoration: InputDecoration(hintText: L('Auf Englisch tippen…', 'Type in English…'), isDense: true),
             ),
           ),
           const SizedBox(width: 8),
@@ -808,7 +809,7 @@ class _CallScreenState extends State<CallScreen> {
           onChanged: (_) => setState(() => _result = null),
           style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w500),
           decoration: InputDecoration(
-            hintText: 'Deutsch tippen und senden, oder frei sprechen',
+            hintText: L('Deutsch tippen und senden, oder frei sprechen', 'Type German and send, or just speak'),
             isDense: true,
             suffixIcon: _deCtl.text.isEmpty
                 ? null
@@ -816,7 +817,7 @@ class _CallScreenState extends State<CallScreen> {
                     IconButton(icon: const Icon(Icons.volume_up, size: 20), onPressed: () => Voice.i.say(_deCtl.text)),
                     IconButton(
                       icon: const Icon(Icons.send, size: 20, color: C.amber),
-                      tooltip: 'Ohne Sprechen senden',
+                      tooltip: L('Ohne Sprechen senden', 'Send without speaking'),
                       onPressed: listening ? null : _sendTyped,
                     ),
                   ]),
@@ -830,16 +831,16 @@ class _CallScreenState extends State<CallScreen> {
                 Text(r.targetWords[k], style: TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: r.targetHits[k] ? C.green : C.red)),
             ]),
           Text(
-            listening ? (_heard.isEmpty ? 'Sprich jetzt…' : _heard) : 'Gehört: ${_heard.isEmpty ? '—' : _heard}',
+            listening ? (_heard.isEmpty ? L('Sprich jetzt…', 'Speak now…') : _heard) : L('Gehört: ', 'Heard: ') + (_heard.isEmpty ? '—' : _heard),
             style: const TextStyle(color: C.muted, fontSize: 13, fontStyle: FontStyle.italic),
           ),
           if (r != null && !r.passed)
-            Text('${(r.score * 100).round()} %: rot markierte Wörter noch einmal deutlich sagen.', style: const TextStyle(color: C.amber, fontSize: 12.5)),
+            Text(L('${(r.score * 100).round()} %: rot markierte Wörter noch einmal deutlich sagen.', '${(r.score * 100).round()} %: say the words in red again, clearly.'), style: const TextStyle(color: C.amber, fontSize: 12.5)),
         ],
         const SizedBox(height: 10),
         Row(children: [
           if (_tries >= 2)
-            TextButton(onPressed: _skip, child: const Text('Weiter', style: TextStyle(color: C.muted)))
+            TextButton(onPressed: _skip, child: Text(L('Weiter', 'Next'), style: TextStyle(color: C.muted)))
           else
             const SizedBox(width: 64),
           const Spacer(),
@@ -852,7 +853,7 @@ class _CallScreenState extends State<CallScreen> {
               child: Row(mainAxisSize: MainAxisSize.min, children: [
                 Icon(listening ? Icons.stop : Icons.mic, color: C.bg),
                 const SizedBox(width: 8),
-                Text(listening ? 'Fertig' : (_deCtl.text.isEmpty ? 'Frei sprechen' : 'Laut sagen'),
+                Text(listening ? L('Fertig', 'Done') : (_deCtl.text.isEmpty ? L('Frei sprechen', 'Speak freely') : L('Laut sagen', 'Say it aloud')),
                     style: const TextStyle(color: C.bg, fontWeight: FontWeight.w700)),
               ]),
             ),
@@ -863,11 +864,11 @@ class _CallScreenState extends State<CallScreen> {
             child: InkWell(
               onTap: listening ? null : _repeatSlow,
               borderRadius: BorderRadius.circular(12),
-              child: const Padding(
+              child: Padding(
                 padding: EdgeInsets.symmetric(vertical: 4),
                 child: Column(mainAxisSize: MainAxisSize.min, children: [
                   Icon(Icons.replay, size: 20, color: C.muted),
-                  Text('Langsam', style: TextStyle(color: C.muted, fontSize: 11)),
+                  Text(L('Langsam', 'Slower'), style: TextStyle(color: C.muted, fontSize: 11)),
                 ]),
               ),
             ),
@@ -881,10 +882,10 @@ class _CallScreenState extends State<CallScreen> {
         padding: const EdgeInsets.fromLTRB(12, 8, 12, 12),
         child: Row(mainAxisAlignment: MainAxisAlignment.spaceEvenly, children: [
           _Ctl(icon: Icons.speed, label: '${Store.i.speed.toStringAsFixed(1)}×', onTap: _speedSheet),
-          _Ctl(icon: _paused ? Icons.play_arrow : Icons.pause, label: _paused ? 'Weiter' : 'Pause', onTap: _ended ? null : _togglePause, active: _paused),
-          _Ctl(icon: Icons.subtitles_outlined, label: 'Englisch', active: _showEn, onTap: () => setState(() => _showEn = !_showEn)),
-          _Ctl(icon: Icons.edit_note, label: 'Notiz', onTap: _ended ? null : () => _addNote()),
-          _RoundButton(color: C.red, icon: Icons.call_end, label: 'Auflegen', size: 54, onTap: _ended ? null : _hangUp),
+          _Ctl(icon: _paused ? Icons.play_arrow : Icons.pause, label: _paused ? L('Weiter', 'Resume') : 'Pause', onTap: _ended ? null : _togglePause, active: _paused),
+          _Ctl(icon: Icons.subtitles_outlined, label: L('Englisch', 'English'), active: _showEn, onTap: () => setState(() => _showEn = !_showEn)),
+          _Ctl(icon: Icons.edit_note, label: L('Notiz', 'Note'), onTap: _ended ? null : () => _addNote()),
+          _RoundButton(color: C.red, icon: Icons.call_end, label: L('Auflegen', 'Hang up'), size: 54, onTap: _ended ? null : _hangUp),
         ]),
       );
 }
@@ -922,26 +923,26 @@ class _Summary extends StatelessWidget {
     return Padding(
       padding: const EdgeInsets.all(24),
       child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
-        Text(rec.completed ? 'Toll gemacht! 🎉' : 'Anruf beendet', style: Theme.of(context).textTheme.headlineMedium),
+        Text(rec.completed ? L('Toll gemacht! 🎉', 'Well done! 🎉') : L('Anruf beendet', 'Call ended'), style: Theme.of(context).textTheme.headlineMedium),
         const SizedBox(height: 4),
         Text(rec.scenarioTitle, style: const TextStyle(color: C.muted)),
         const SizedBox(height: 18),
         Row(children: [
-          _kv('Dauer', fmtDuration(rec.seconds)),
-          _kv('Antworten', '${rec.turnsDone}/${rec.turnsTotal}'),
-          _kv('Aussprache', '${(rec.accuracy * 100).round()} %'),
-          _kv('Neue Wörter', '$newWords'),
+          _kv(L('Dauer', 'Duration'), fmtDuration(rec.seconds)),
+          _kv(L('Antworten', 'Answers'), '${rec.turnsDone}/${rec.turnsTotal}'),
+          _kv(L('Aussprache', 'Pronunciation'), '${(rec.accuracy * 100).round()} %'),
+          _kv(L('Neue Wörter', 'New words'), '$newWords'),
         ]),
         const SizedBox(height: 18),
-        Text('Niveau ${Store.i.level}: ${(p.mastery * 100).round()} %', style: const TextStyle(fontWeight: FontWeight.w600)),
+        Text(L('Niveau ${Store.i.level}: ${(p.mastery * 100).round()} %', 'Level ${Store.i.level}: ${(p.mastery * 100).round()} %'), style: const TextStyle(fontWeight: FontWeight.w600)),
         const SizedBox(height: 6),
         Bar(p.mastery, color: C.levelColors[Store.i.level]!),
         if (usedBrain) ...[
           const SizedBox(height: 10),
-          const Text('Lena hat mit dem Offline-KI-Modell auf deine Antworten reagiert.', style: TextStyle(color: C.muted, fontSize: 12)),
+          Text(L('Lena hat mit dem Offline-KI-Modell auf deine Antworten reagiert.', 'Lena answered you with the offline AI model.'), style: TextStyle(color: C.muted, fontSize: 12)),
         ],
         const SizedBox(height: 20),
-        SizedBox(width: double.infinity, child: FilledButton(onPressed: () => Navigator.pop(context), child: const Text('Fertig'))),
+        SizedBox(width: double.infinity, child: FilledButton(onPressed: () => Navigator.pop(context), child: Text(L('Fertig', 'Done')))),
       ]),
     );
   }

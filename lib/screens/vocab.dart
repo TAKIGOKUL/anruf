@@ -4,6 +4,7 @@ import '../data.dart';
 import '../models.dart';
 import '../services.dart';
 import '../ui.dart';
+import '../i18n.dart';
 
 /// Words, organised: a search box, a level filter, a "practise now" card and a
 /// grid of topics. Each topic opens a list grouped by word type, and any set of
@@ -16,13 +17,13 @@ class VocabScreen extends StatefulWidget {
 
 const _levelFilters = ['Alle', 'A1', 'A2', 'B1', 'B2', 'C1'];
 
-const posGroups = [
-  ('Nomen', {'noun'}),
-  ('Verben', {'verb'}),
-  ('Adjektive', {'adj'}),
-  ('Adverbien', {'adv'}),
-  ('Redewendungen', {'phrase'}),
-  ('Kleine Wörter', {'conj', 'prep', 'pron', 'det', 'particle', 'num'}),
+List<(String, Set<String>)> get posGroups => [
+  (L('Nomen', 'Nouns'), {'noun'}),
+  (L('Verben', 'Verbs'), {'verb'}),
+  (L('Adjektive', 'Adjectives'), {'adj'}),
+  (L('Adverbien', 'Adverbs'), {'adv'}),
+  (L('Redewendungen', 'Phrases'), {'phrase'}),
+  (L('Kleine Wörter', 'Small words'), {'conj', 'prep', 'pron', 'det', 'particle', 'num'}),
 ];
 
 class _VocabScreenState extends State<VocabScreen> {
@@ -73,9 +74,9 @@ class _VocabScreenState extends State<VocabScreen> {
             SliverPadding(
               padding: const EdgeInsets.fromLTRB(20, 12, 20, 0),
               sliver: SliverList.list(children: [
-                Text('Wörter', style: Theme.of(context).textTheme.headlineLarge),
+                Text(L('Wörter', 'Words'), style: Theme.of(context).textTheme.headlineLarge),
                 const SizedBox(height: 4),
-                Text('$learned von $total Wörtern gelernt', style: const TextStyle(color: C.muted)),
+                Text(L('$learned von $total Wörtern gelernt', '$learned of $total words learned'), style: const TextStyle(color: C.muted)),
                 const SizedBox(height: 8),
                 Bar(total == 0 ? 0 : learned / total, color: C.blue, height: 6),
                 const SizedBox(height: 14),
@@ -83,7 +84,7 @@ class _VocabScreenState extends State<VocabScreen> {
                   controller: _search,
                   onChanged: (v) => setState(() => _q = v),
                   decoration: InputDecoration(
-                    hintText: 'Suchen: Deutsch oder Englisch',
+                    hintText: L('Suchen: Deutsch oder Englisch', 'Search: German or English'),
                     prefixIcon: const Icon(Icons.search),
                     isDense: true,
                     suffixIcon: _q.isEmpty
@@ -101,15 +102,15 @@ class _VocabScreenState extends State<VocabScreen> {
               ]),
             ),
             if (total == 0)
-              const SliverFillRemaining(
+              SliverFillRemaining(
                 hasScrollBody: false,
-                child: Center(child: Text('Die Wortliste wird noch geladen.', style: TextStyle(color: C.muted))),
+                child: Center(child: Text(L('Die Wortliste wird noch geladen.', 'The word list is still loading.'), style: TextStyle(color: C.muted))),
               )
             else if (_q.trim().isNotEmpty) ...[
               if (results.isEmpty)
-                const SliverFillRemaining(
+                SliverFillRemaining(
                   hasScrollBody: false,
-                  child: Center(child: Text('Keine Treffer', style: TextStyle(color: C.muted))),
+                  child: Center(child: Text(L('Keine Treffer', 'No matches'), style: TextStyle(color: C.muted))),
                 )
               else
                 SliverPadding(
@@ -124,13 +125,13 @@ class _VocabScreenState extends State<VocabScreen> {
                     for (final f in _levelFilters)
                       Padding(
                         padding: const EdgeInsets.only(right: 6),
-                        child: ChoiceChip(label: Text(f), selected: _level == f, onSelected: (_) => setState(() => _level = f)),
+                        child: ChoiceChip(label: Text(f == 'Alle' ? L('Alle', 'All') : f), selected: _level == f, onSelected: (_) => setState(() => _level = f)),
                       ),
                   ]),
                 ),
               ),
               SliverPadding(padding: const EdgeInsets.fromLTRB(16, 4, 16, 0), sliver: SliverToBoxAdapter(child: _practiceCard())),
-              const SliverPadding(padding: EdgeInsets.fromLTRB(20, 22, 20, 10), sliver: SliverToBoxAdapter(child: Label('Themen'))),
+              SliverPadding(padding: EdgeInsets.fromLTRB(20, 22, 20, 10), sliver: SliverToBoxAdapter(child: Label(L('Themen', 'Topics')))),
               SliverPadding(
                 padding: const EdgeInsets.fromLTRB(16, 0, 16, 24),
                 sliver: SliverGrid.builder(
@@ -165,19 +166,19 @@ class _VocabScreenState extends State<VocabScreen> {
         const SizedBox(width: 14),
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            const Text('Karteikarten', style: TextStyle(fontSize: 17, fontWeight: FontWeight.w600)),
+            Text(L('Karteikarten', 'Flashcards'), style: TextStyle(fontSize: 17, fontWeight: FontWeight.w600)),
             const SizedBox(height: 2),
             Text(
               review.isEmpty
-                  ? '${set.length} neue Wörter auf deinem Niveau'
-                  : '${review.length} Wörter aus deinen Anrufen zum Wiederholen',
+                  ? L('${set.length} neue Wörter auf deinem Niveau', '${set.length} new words at your level')
+                  : L('${review.length} Wörter aus deinen Anrufen zum Wiederholen', '${review.length} words from your calls to review'),
               style: const TextStyle(color: C.muted, fontSize: 13),
             ),
           ]),
         ),
         FilledButton(
-          onPressed: set.isEmpty ? null : () => openFlashcards(context, set, 'Üben'),
-          child: const Text('Üben'),
+          onPressed: set.isEmpty ? null : () => openFlashcards(context, set, L('Üben', 'Practise')),
+          child: Text(L('Üben', 'Practise')),
         ),
       ]),
     );
@@ -201,7 +202,7 @@ class _VocabScreenState extends State<VocabScreen> {
               Text('$done/${words.length}', style: const TextStyle(color: C.muted, fontSize: 12)),
             ]),
             const Spacer(),
-            Text(topicLabels[t] ?? t, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w600, height: 1.2)),
+            Text(topicLabelOf(topicLabels, t) ?? t, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w600, height: 1.2)),
             const SizedBox(height: 8),
             Bar(words.isEmpty ? 0 : done / words.length, color: done == words.length && words.isNotEmpty ? C.green : C.blue, height: 4),
           ]),
@@ -258,25 +259,25 @@ class _TopicScreenState extends State<TopicScreen> {
             rows.addAll(g);
           }
           final other = words.where((v) => !posGroups.any((p) => p.$2.contains(v.pos))).toList();
-          if (other.isNotEmpty) rows..add('Sonstiges · ${other.length}')..addAll(other);
+          if (other.isNotEmpty) rows..add(L('Sonstiges · ${other.length}', 'Other · ${other.length}'))..addAll(other);
           final unlearned = all.where((v) => !Store.i.word(v.id).learned).toList();
           return Scaffold(
-            appBar: AppBar(title: Text(topicLabels[widget.topic] ?? widget.topic)),
+            appBar: AppBar(title: Text(topicLabelOf(topicLabels, widget.topic) ?? widget.topic)),
             floatingActionButton: unlearned.isEmpty
                 ? null
                 : FloatingActionButton.extended(
-                    onPressed: () => openFlashcards(context, unlearned.take(15).toList(), topicLabels[widget.topic] ?? ''),
+                    onPressed: () => openFlashcards(context, unlearned.take(15).toList(), topicLabelOf(topicLabels, widget.topic) ?? ''),
                     icon: const Icon(Icons.style_outlined),
-                    label: const Text('Karteikarten'),
+                    label: Text(L('Karteikarten', 'Flashcards')),
                   ),
             body: Column(children: [
               Padding(
                 padding: const EdgeInsets.fromLTRB(16, 4, 16, 8),
                 child: SegmentedButton<String>(
                   segments: [
-                    ButtonSegment(value: 'Alle', label: Text('Alle ${all.length}')),
-                    ButtonSegment(value: 'Neu', label: Text('Neu ${unlearned.length}')),
-                    ButtonSegment(value: 'Gelernt', label: Text('Gelernt ${all.length - unlearned.length}')),
+                    ButtonSegment(value: 'Alle', label: Text(L('Alle ${all.length}', 'All ${all.length}'))),
+                    ButtonSegment(value: 'Neu', label: Text(L('Neu ${unlearned.length}', 'New ${unlearned.length}'))),
+                    ButtonSegment(value: 'Gelernt', label: Text(L('Gelernt ${all.length - unlearned.length}', 'Learned ${all.length - unlearned.length}'))),
                   ],
                   selected: {_show},
                   showSelectedIcon: false,
@@ -285,7 +286,7 @@ class _TopicScreenState extends State<TopicScreen> {
               ),
               Expanded(
                 child: rows.isEmpty
-                    ? const Center(child: Text('Nichts hier', style: TextStyle(color: C.muted)))
+                    ? Center(child: Text(L('Nichts hier', 'Nothing here'), style: TextStyle(color: C.muted)))
                     : ListView.builder(
                         padding: const EdgeInsets.fromLTRB(16, 0, 16, 90),
                         itemCount: rows.length,
@@ -354,7 +355,7 @@ class _FlashcardScreenState extends State<FlashcardScreen> {
     final v = _cur;
     final total = widget.words.length;
     return Scaffold(
-      appBar: AppBar(title: Text('Karteikarten · ${widget.title}')),
+      appBar: AppBar(title: Text(L('Karteikarten · ${widget.title}', 'Flashcards · ${widget.title}'))),
       body: SafeArea(
         child: v == null
             ? _finished(total)
@@ -394,7 +395,7 @@ class _FlashcardScreenState extends State<FlashcardScreen> {
                                 Text(v.examples.first.en, textAlign: TextAlign.center, style: const TextStyle(color: C.muted, fontSize: 13)),
                               ],
                             ] else
-                              const Text('Tippen zum Umdrehen', style: TextStyle(color: C.muted, fontSize: 13)),
+                              Text(L('Tippen zum Umdrehen', 'Tap to flip'), style: TextStyle(color: C.muted, fontSize: 13)),
                           ]),
                         ),
                       ),
@@ -407,7 +408,7 @@ class _FlashcardScreenState extends State<FlashcardScreen> {
                         style: OutlinedButton.styleFrom(padding: const EdgeInsets.symmetric(vertical: 16), foregroundColor: C.amber),
                         onPressed: () => _answer(false),
                         icon: const Icon(Icons.replay),
-                        label: const Text('Noch nicht'),
+                        label: Text(L('Noch nicht', 'Not yet')),
                       ),
                     ),
                     const SizedBox(width: 12),
@@ -416,7 +417,7 @@ class _FlashcardScreenState extends State<FlashcardScreen> {
                         style: FilledButton.styleFrom(padding: const EdgeInsets.symmetric(vertical: 16), backgroundColor: C.green),
                         onPressed: () => _answer(true),
                         icon: const Icon(Icons.check),
-                        label: const Text('Kann ich'),
+                        label: Text(L('Kann ich', 'I know it')),
                       ),
                     ),
                   ]),
@@ -431,11 +432,11 @@ class _FlashcardScreenState extends State<FlashcardScreen> {
         child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
           const Icon(Icons.emoji_events_outlined, size: 72, color: C.amber),
           const SizedBox(height: 16),
-          Text('Runde geschafft!', style: Theme.of(context).textTheme.headlineMedium),
+          Text(L('Runde geschafft!', 'Round done!'), style: Theme.of(context).textTheme.headlineMedium),
           const SizedBox(height: 8),
-          Text('$_known von $total Wörtern kannst du jetzt.', style: const TextStyle(color: C.muted)),
+          Text(L('$_known von $total Wörtern kannst du jetzt.', 'You now know $_known of $total words.'), style: const TextStyle(color: C.muted)),
           const SizedBox(height: 28),
-          FilledButton(onPressed: () => Navigator.pop(context), child: const Text('Fertig')),
+          FilledButton(onPressed: () => Navigator.pop(context), child: Text(L('Fertig', 'Done'))),
         ]),
       );
 }
@@ -474,12 +475,12 @@ class _WordTileState extends State<WordTile> {
               ]),
             ),
             IconButton(
-              tooltip: 'Aussprache',
+              tooltip: L('Aussprache', 'Pronunciation'),
               icon: const Icon(Icons.volume_up, color: C.amber),
               onPressed: () => Voice.i.say(v.spoken),
             ),
             IconButton(
-              tooltip: learned ? 'Gelernt' : 'Als gelernt markieren',
+              tooltip: learned ? L('Gelernt', 'Learned') : L('Als gelernt markieren', 'Mark as learned'),
               icon: Icon(learned ? Icons.check_circle : Icons.radio_button_unchecked, color: learned ? C.green : C.muted),
               onPressed: () => Store.i.toggleLearned(v.id),
             ),
@@ -490,13 +491,13 @@ class _WordTileState extends State<WordTile> {
               style: TextButton.styleFrom(padding: EdgeInsets.zero, visualDensity: VisualDensity.compact),
               onPressed: () => setState(() => _open = !_open),
               icon: Icon(_open ? Icons.expand_less : Icons.format_quote, size: 18),
-              label: Text(_open ? 'Beispiele ausblenden' : 'Beispiele zeigen'),
+              label: Text(_open ? L('Beispiele ausblenden', 'Hide examples') : L('Beispiele zeigen', 'Show examples')),
             ),
             const Spacer(),
             if (st != null && (st.seen > 0 || st.spoken > 0))
               Padding(
                 padding: const EdgeInsets.only(right: 8),
-                child: Text('gehört ${st.seen}× · gesagt ${st.spoken}×', style: const TextStyle(color: C.muted, fontSize: 11.5)),
+                child: Text(L('gehört ${st.seen}× · gesagt ${st.spoken}×', 'heard ${st.seen}× · said ${st.spoken}×'), style: const TextStyle(color: C.muted, fontSize: 11.5)),
               ),
           ]),
           if (_open)

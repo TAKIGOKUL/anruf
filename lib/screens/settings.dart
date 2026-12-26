@@ -8,6 +8,7 @@ import '../services.dart';
 import '../ui.dart';
 import '../updater.dart';
 import 'welcome.dart';
+import '../i18n.dart';
 
 class SettingsScreen extends StatefulWidget {
   const SettingsScreen({super.key});
@@ -27,7 +28,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
     if (r != null) {
       showUpdateSheet(context, r);
     } else {
-      _snack(Updater.i.lastError ?? 'Du hast schon die neueste Version.');
+      _snack(Updater.i.lastError ?? L('Du hast schon die neueste Version.', 'You already have the latest version.'));
     }
   }
 
@@ -39,7 +40,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
             Row(children: [
               const Icon(Icons.auto_awesome, color: C.amber, size: 20),
               const SizedBox(width: 8),
-              const Expanded(child: Text('Natürliche Stimme (Supertonic)', style: TextStyle(fontWeight: FontWeight.w600))),
+              Expanded(child: Text(L('Natürliche Stimme (Supertonic)', 'Natural voice (Supertonic)'), style: TextStyle(fontWeight: FontWeight.w600))),
               if (st == 'ready')
                 TextButton(
                   onPressed: () async {
@@ -47,13 +48,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     s.update(() => s.voiceEngine = 'system');
                     setState(() {});
                   },
-                  child: const Text('Entfernen', style: TextStyle(color: C.red)),
+                  child: Text(L('Entfernen', 'Remove'), style: TextStyle(color: C.red)),
                 ),
             ]),
             const SizedBox(height: 4),
-            const Text(
-              'Optional: eine menschlich klingende Frauenstimme, die offline auf dem Handy läuft. '
-              'Einmaliger Download, danach ohne Internet.',
+            Text(
+              L('Optional: eine menschlich klingende Frauenstimme, die offline auf dem Handy läuft. '
+                  'Einmaliger Download, danach ohne Internet.',
+                  'Optional: a human-sounding female voice that runs offline on your phone. One download, then no internet needed.'),
               style: TextStyle(color: C.muted, fontSize: 13, height: 1.4),
             ),
             const SizedBox(height: 10),
@@ -61,7 +63,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
               ValueListenableBuilder<double>(
                 valueListenable: NaturalVoice.i.progress,
                 builder: (_, p, _) => Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text(st == 'extracting' ? 'Wird entpackt…' : 'Lade herunter… ${(p * 100).round()} %  (WLAN empfohlen)',
+                  Text(st == 'extracting' ? L('Wird entpackt…', 'Unpacking…') : L('Lade herunter… ${(p * 100).round()} %  (WLAN empfohlen)', 'Downloading… ${(p * 100).round()} %  (Wi-Fi recommended)'),
                       style: const TextStyle(fontSize: 13)),
                   const SizedBox(height: 6),
                   st == 'extracting' ? const LinearProgressIndicator() : Bar(p, color: C.amber, height: 6),
@@ -72,15 +74,15 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 width: double.infinity,
                 child: FilledButton.icon(
                   icon: const Icon(Icons.download),
-                  label: const Text('Natürliche Stimme laden (${NaturalVoice.sizeLabel})'),
+                  label: Text(L('Natürliche Stimme laden (${NaturalVoice.sizeLabel})', 'Download natural voice (${NaturalVoice.sizeLabel})')),
                   onPressed: () async {
                     final ok = await NaturalVoice.i.download();
                     if (!mounted) return;
                     if (ok) {
                       s.update(() => s.voiceEngine = 'natural');
-                      _snack('Lena hat jetzt eine natürliche Stimme.');
+                      _snack(L('Lena hat jetzt eine natürliche Stimme.', 'Lena now has a natural voice.'));
                     } else {
-                      _snack('Download fehlgeschlagen: ${NaturalVoice.i.error ?? 'unbekannt'}');
+                      _snack(L('Download fehlgeschlagen: ', 'Download failed: ') + (NaturalVoice.i.error ?? L('unbekannt', 'unknown')));
                     }
                     setState(() {});
                   },
@@ -94,8 +96,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
             ] else ...[
               SwitchListTile(
                 contentPadding: EdgeInsets.zero,
-                title: const Text('Natürliche Stimme verwenden'),
-                subtitle: const Text('Aus = Systemstimme (schneller, weniger natürlich)'),
+                title: Text(L('Natürliche Stimme verwenden', 'Use natural voice')),
+                subtitle: Text(L('Aus = Systemstimme (schneller, weniger natürlich)', 'Off = system voice (faster, less natural)')),
                 value: s.voiceEngine == 'natural',
                 onChanged: (v) => setState(() => s.update(() => s.voiceEngine = v ? 'natural' : 'system')),
               ),
@@ -140,7 +142,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
     if (t == null) return;
     final m = t.hour * 60 + t.minute;
     if (s.callTimes.contains(m) && (index == null || s.callTimes[index] != m)) {
-      _snack('Um ${fmtTime(m)} ruft Lena schon an.');
+      _snack(L('Um ${fmtTime(m)} ruft Lena schon an.', 'Lena already calls at ${fmtTime(m)}.'));
       return;
     }
     s.update(() {
@@ -167,16 +169,16 @@ class _SettingsScreenState extends State<SettingsScreen> {
   Widget build(BuildContext context) {
     final s = Store.i;
     return Scaffold(
-      appBar: AppBar(title: const Text('Einstellungen'), backgroundColor: C.bg),
+      appBar: AppBar(title: Text(L('Einstellungen', 'Settings')), backgroundColor: C.bg),
       body: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 40), children: [
         // ── Daily call
-        const _Head('Anrufe am Abend'),
+        _Head(L('Anrufe am Abend', 'Evening calls')),
         CardBox(
           padding: const EdgeInsets.symmetric(vertical: 4),
           child: Column(children: [
             SwitchListTile(
-              title: const Text('Lena ruft täglich an'),
-              subtitle: const Text('Bis zu 5 Anrufe pro Tag. Tippe auf eine Uhrzeit, um sie zu ändern.'),
+              title: Text(L('Lena ruft täglich an', 'Lena calls every day')),
+              subtitle: Text(L('Bis zu 5 Anrufe pro Tag. Tippe auf eine Uhrzeit, um sie zu ändern.', 'Up to 5 calls a day. Tap a time to change it.')),
               value: s.dailyCall,
               onChanged: (v) async {
                 s.update(() => s.dailyCall = v);
@@ -187,12 +189,12 @@ class _SettingsScreenState extends State<SettingsScreen> {
             for (var i = 0; i < s.callTimes.length; i++)
               ListTile(
                 leading: const Icon(Icons.schedule, color: C.muted),
-                title: Text('${i + 1}. Anruf', style: const TextStyle(color: C.muted, fontSize: 14)),
+                title: Text(L('${i + 1}. Anruf', 'Call ${i + 1}'), style: const TextStyle(color: C.muted, fontSize: 14)),
                 trailing: Row(mainAxisSize: MainAxisSize.min, children: [
                   Text(fmtTime(s.callTimes[i]), style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: C.amber)),
                   if (s.callTimes.length > 1)
                     IconButton(
-                      tooltip: 'Entfernen',
+                      tooltip: L('Entfernen', 'Remove'),
                       icon: const Icon(Icons.close, size: 18, color: C.muted),
                       onPressed: () => _setTimes([...s.callTimes]..removeAt(i)),
                     ),
@@ -203,41 +205,41 @@ class _SettingsScreenState extends State<SettingsScreen> {
               padding: const EdgeInsets.symmetric(horizontal: 8),
               child: Wrap(spacing: 8, children: [
                 if (s.callTimes.length < Store.maxCalls)
-                  TextButton.icon(icon: const Icon(Icons.add), label: const Text('Anrufzeit hinzufügen'), onPressed: () => _editTime(null)),
+                  TextButton.icon(icon: const Icon(Icons.add), label: Text(L('Anrufzeit hinzufügen', 'Add call time')), onPressed: () => _editTime(null)),
                 TextButton(
                   onPressed: () => _setTimes(Store.defaultCallTimes),
-                  child: const Text('Standard: 19, 21, 23 Uhr'),
+                  child: Text(L('Standard: 19, 21, 23 Uhr', 'Default: 7, 9 and 11 pm')),
                 ),
               ]),
             ),
             ListTile(
-              title: const Text('Test-Anruf in 10 Sekunden'),
-              subtitle: const Text('Sperre das Handy, um den Klingelbildschirm zu sehen.'),
+              title: Text(L('Test-Anruf in 10 Sekunden', 'Test call in 10 seconds')),
+              subtitle: Text(L('Sperre das Handy, um den Klingelbildschirm zu sehen.', 'Lock your phone to see the ringing screen.')),
               trailing: const Icon(Icons.ring_volume),
               onTap: () async {
                 await CallAlarm.i.testRing();
-                _snack('Lena ruft in 10 Sekunden an…');
+                _snack(L('Lena ruft in 10 Sekunden an…', 'Lena calls in 10 seconds…'));
               },
             ),
             ListTile(
-              title: const Text('Berechtigungen prüfen'),
-              subtitle: const Text('Benachrichtigungen, exakte Wecker, Vollbild-Anruf, Mikrofon'),
+              title: Text(L('Berechtigungen prüfen', 'Check permissions')),
+              subtitle: Text(L('Benachrichtigungen, exakte Wecker, Vollbild-Anruf, Mikrofon', 'Notifications, exact alarms, full-screen call, microphone')),
               trailing: const Icon(Icons.verified_user_outlined),
               onTap: () async {
                 await CallAlarm.i.requestPermissions();
                 await Permission.microphone.request();
                 await CallAlarm.i.schedule();
-                _snack('Erledigt. Fehlende Rechte bitte in den Systemeinstellungen erlauben.');
+                _snack(L('Erledigt. Fehlende Rechte bitte in den Systemeinstellungen erlauben.', 'Done. Please allow any missing permissions in system settings.'));
               },
             ),
           ]),
         ),
         // ── Voice
-        const _Head('Stimme & Tempo'),
+        _Head(L('Stimme & Tempo', 'Voice & speed')),
         CardBox(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Row(children: [
-              const Text('Sprechtempo'),
+              Text(L('Sprechtempo', 'Speaking speed')),
               const Spacer(),
               Text('${s.speed.toStringAsFixed(2)}×', style: const TextStyle(color: C.amber, fontWeight: FontWeight.w700)),
             ]),
@@ -247,7 +249,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
               DropdownButtonFormField<String>(
                 initialValue: Voice.i.germanVoices.any((v) => v['name'] == s.voiceName) ? s.voiceName : null,
                 isExpanded: true,
-                decoration: const InputDecoration(labelText: 'Deutsche Stimme', isDense: true),
+                decoration: InputDecoration(labelText: L('Deutsche Stimme', 'German voice'), isDense: true),
                 items: [
                   for (final v in Voice.i.germanVoices)
                     DropdownMenuItem(value: v['name'], child: Text('${v['name']}', overflow: TextOverflow.ellipsis)),
@@ -258,13 +260,13 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 },
               ),
             ] else
-              const Text('Keine deutsche Stimme gefunden: Installiere in den Android-Einstellungen unter „Sprachausgabe“ Deutsch.',
+              Text(L('Keine deutsche Stimme gefunden: Installiere in den Android-Einstellungen unter „Sprachausgabe“ Deutsch.', 'No German voice found: install German under “Text-to-speech” in Android settings.'),
                   style: TextStyle(color: C.amber, fontSize: 13)),
             const SizedBox(height: 8),
             Row(children: [
               OutlinedButton.icon(
                 icon: const Icon(Icons.play_arrow),
-                label: const Text('Probe hören'),
+                label: Text(L('Probe hören', 'Play sample')),
                 onPressed: () => Voice.i.say('Hallo, ich bin Lena. Wie war dein Tag heute? Erzähl mir ein bisschen davon.'),
               ),
             ]),
@@ -272,14 +274,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
             _naturalVoice(),
             SwitchListTile(
               contentPadding: EdgeInsets.zero,
-              title: const Text('Englische Untertitel standardmäßig'),
+              title: Text(L('Englische Untertitel standardmäßig', 'English subtitles by default')),
               value: s.showEnglish,
               onChanged: (v) => setState(() => s.update(() => s.showEnglish = v)),
             ),
           ]),
         ),
         // ── App
-        const _Head('App'),
+        _Head(L('App', 'App')),
         CardBox(
           padding: const EdgeInsets.symmetric(vertical: 4),
           child: Column(children: [
@@ -287,21 +289,41 @@ class _SettingsScreenState extends State<SettingsScreen> {
               valueListenable: Updater.i.progress,
               builder: (_, p, _) => ListTile(
                 leading: const Icon(Icons.system_update),
-                title: const Text('Nach Updates suchen'),
-                subtitle: Text(appBuild == 0 ? 'Version $appVersion (lokaler Build)' : 'Version $appVersion'),
+                title: Text(L('Nach Updates suchen', 'Check for updates')),
+                subtitle: Text(appBuild == 0 ? L('Version $appVersion (lokaler Build)', 'Version $appVersion (local build)') : 'Version $appVersion'),
                 trailing: _checking ? const SizedBox(width: 20, height: 20, child: CircularProgressIndicator(strokeWidth: 2)) : null,
                 onTap: _checking ? null : _checkUpdate,
               ),
             ),
             ListTile(
               leading: const Icon(Icons.school_outlined),
-              title: const Text('Einführung wiederholen'),
+              title: Text(L('Einführung wiederholen', 'Replay introduction')),
               onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => const WelcomeScreen(replay: true))),
+            ),
+            ListTile(
+              leading: const Icon(Icons.save_alt),
+              title: Text(L('Fortschritt sichern', 'Back up progress')),
+              subtitle: Text(L('Als Datei, z. B. vor einer Neuinstallation', 'As a file, e.g. before reinstalling')),
+              onTap: () async {
+                final m = await Backup.save();
+                if (mounted) _snack(m);
+              },
+            ),
+            ListTile(
+              leading: const Icon(Icons.settings_backup_restore),
+              title: Text(L('Fortschritt wiederherstellen', 'Restore progress')),
+              onTap: () async {
+                final m = await Backup.restore();
+                if (m != null && mounted) {
+                  setState(() {});
+                  _snack(m);
+                }
+              },
             ),
           ]),
         ),
         // ── Offline translation
-        const _Head('Offline-Übersetzung (Englisch → Deutsch)'),
+        _Head(L('Offline-Übersetzung (Englisch → Deutsch)', 'Offline translation (English → German)')),
         CardBox(
           child: ValueListenableBuilder(
             valueListenable: Translator.i.status,
@@ -310,24 +332,24 @@ class _SettingsScreenState extends State<SettingsScreen> {
               const SizedBox(width: 12),
               Expanded(
                 child: Text(switch (st) {
-                  'ready' => 'Sprachpaket installiert (~30 MB)',
-                  'downloading' => 'Wird heruntergeladen…',
-                  'error' => 'Download fehlgeschlagen',
-                  _ => 'Sprachpaket fehlt (~30 MB, einmalig)',
+                  'ready' => L('Sprachpaket installiert (~30 MB)', 'Language pack installed (~30 MB)'),
+                  'downloading' => L('Wird heruntergeladen…', 'Downloading…'),
+                  'error' => L('Download fehlgeschlagen', 'Download failed'),
+                  _ => L('Sprachpaket fehlt (~30 MB, einmalig)', 'Language pack missing (~30 MB, one-time)'),
                 }),
               ),
               if (st != 'ready')
                 st == 'downloading'
                     ? const SizedBox(width: 20, height: 20, child: CircularProgressIndicator(strokeWidth: 2))
-                    : FilledButton(onPressed: () => Translator.i.download(), child: const Text('Laden')),
+                    : FilledButton(onPressed: () => Translator.i.download(), child: Text(L('Laden', 'Download'))),
             ]),
           ),
         ),
         // ── Offline AI
-        const _Head('Lenas Gehirn: Offline-KI'),
+        _Head(L('Lenas Gehirn: Offline-KI', 'Lena\'s brain: offline AI')),
         _brainCard(),
         const SizedBox(height: 24),
-        Center(child: Text('Anruf · ${Content.i.vocab.length} Wörter · ${Content.i.scenarios.length} Szenarien', style: const TextStyle(color: C.muted, fontSize: 12))),
+        Center(child: Text(L('Anruf · ${Content.i.vocab.length} Wörter · ${Content.i.scenarios.length} Szenarien', 'Anruf · ${Content.i.vocab.length} words · ${Content.i.scenarios.length} scenarios'), style: const TextStyle(color: C.muted, fontSize: 12))),
       ]),
     );
   }
@@ -339,9 +361,11 @@ class _SettingsScreenState extends State<SettingsScreen> {
           final pick = brainModels.firstWhere((m) => m.id == _pick);
           return CardBox(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              const Text(
-                'Ein kleines Sprachmodell läuft komplett auf dem Handy: Lena reagiert dann frei auf das, was du sagst, ohne Internet. '
-                'Ohne Modell antwortet sie mit vorbereiteten Sätzen.',
+              Text(
+                L('Ein kleines Sprachmodell läuft komplett auf dem Handy: Lena reagiert dann frei auf das, was du sagst, ohne Internet. '
+                    'Ohne Modell antwortet sie mit vorbereiteten Sätzen.',
+                    'A small language model runs entirely on your phone, so Lena reacts freely to what you say, with no internet. '
+                    'Without a model she answers with prepared sentences.'),
                 style: TextStyle(color: C.muted, fontSize: 13, height: 1.4),
               ),
               const SizedBox(height: 12),
@@ -352,12 +376,12 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   Expanded(child: Text('${installed.name} · ${installed.size}', style: const TextStyle(fontWeight: FontWeight.w600))),
                   TextButton(
                     onPressed: st == 'downloading' ? null : () async => {await Brain.i.remove(), setState(() {})},
-                    child: const Text('Entfernen', style: TextStyle(color: C.red)),
+                    child: Text(L('Entfernen', 'Remove'), style: TextStyle(color: C.red)),
                   ),
                 ]),
                 SwitchListTile(
                   contentPadding: EdgeInsets.zero,
-                  title: const Text('KI-Antworten verwenden'),
+                  title: Text(L('KI-Antworten verwenden', 'Use AI replies')),
                   value: Brain.i.enabled,
                   onChanged: (v) async {
                     Brain.i.enabled = v;
@@ -383,9 +407,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   TextField(
                     controller: _token,
                     obscureText: true,
-                    decoration: const InputDecoration(
-                      labelText: 'Hugging Face Token (für Gemma nötig)',
-                      helperText: 'huggingface.co → Settings → Access Tokens; Gemma-Lizenz vorher akzeptieren',
+                    decoration: InputDecoration(
+                      labelText: L('Hugging Face Token (für Gemma nötig)', 'Hugging Face token (needed for Gemma)'),
+                      helperText: L('huggingface.co → Settings → Access Tokens; Gemma-Lizenz vorher akzeptieren', 'huggingface.co → Settings → Access Tokens; accept the Gemma licence first'),
                       isDense: true,
                     ),
                   ),
@@ -395,7 +419,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   ValueListenableBuilder(
                     valueListenable: Brain.i.progress,
                     builder: (_, p, _) => Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      Text('Lade herunter… $p %  (WLAN empfohlen)', style: const TextStyle(fontSize: 13)),
+                      Text(L('Lade herunter… $p %  (WLAN empfohlen)', 'Downloading… $p %  (Wi-Fi recommended)'), style: const TextStyle(fontSize: 13)),
                       const SizedBox(height: 6),
                       Bar(p / 100, color: C.amber, height: 6),
                     ]),
@@ -405,10 +429,10 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     width: double.infinity,
                     child: FilledButton.icon(
                       icon: const Icon(Icons.download),
-                      label: Text('${pick.name} herunterladen (${pick.size})'),
+                      label: Text(L('${pick.name} herunterladen (${pick.size})', 'Download ${pick.name} (${pick.size})')),
                       onPressed: () async {
                         if (pick.needsToken && _token.text.trim().isEmpty) {
-                          _snack('Bitte zuerst einen Hugging Face Token eingeben.');
+                          _snack(L('Bitte zuerst einen Hugging Face Token eingeben.', 'Please enter a Hugging Face token first.'));
                           return;
                         }
                         Brain.i.hfToken = _token.text.trim();
@@ -416,7 +440,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                         final ok = await Brain.i.install(pick);
                         if (mounted) {
                           setState(() {});
-                          _snack(ok ? 'Lena ist jetzt schlauer! 🧠' : 'Fehler: ${Brain.i.error ?? 'unbekannt'}');
+                          _snack(ok ? L('Lena ist jetzt schlauer! 🧠', 'Lena is smarter now! 🧠') : L('Fehler: ', 'Error: ') + (Brain.i.error ?? L('unbekannt', 'unknown')));
                         }
                       },
                     ),

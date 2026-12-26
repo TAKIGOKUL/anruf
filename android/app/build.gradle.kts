@@ -42,6 +42,9 @@ android {
     // Lena only needs text generation: drop flutter_gemma's RAG / vision / image-gen natives (~85 MB)
     packaging {
         jniLibs {
+            // Store native libraries compressed: the APK (and every in-app update download)
+            // shrinks from ~121 MB to ~50 MB. Android unpacks them once at install time.
+            useLegacyPackaging = true
             excludes += listOf(
                 "**/libgemma_embedding_model_jni.so",
                 "**/libgecko_embedding_model_jni.so",

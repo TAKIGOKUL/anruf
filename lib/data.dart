@@ -308,6 +308,53 @@ class Store extends ChangeNotifier {
     _save();
   }
 
+  // ── backup (survives an uninstall, e.g. when an update is signed with a new key)
+  String exportBackup() => const JsonEncoder.withIndent(' ').convert({
+        'app': 'anruf',
+        'backup': 1,
+        'at': DateTime.now().toIso8601String(),
+        'level': level,
+        'levelReachedAt': levelReachedAt,
+        'calls': [for (final c in calls) c.toJson()],
+        'notes': [for (final n in notes) n.toJson()],
+        'words': {for (final e in words.entries) '${e.key}': e.value.toJson()},
+        'speed': speed,
+        'callTimes': callTimes,
+        'dailyCall': dailyCall,
+        'showEnglish': showEnglish,
+      });
+
+  /// Restores a backup made by [exportBackup]. Returns false if the text isn't one.
+  bool importBackup(String text) {
+    final Map j;
+    try {
+      j = jsonDecode(text) as Map;
+    } catch (_) {
+      return false;
+    }
+    if (j['app'] != 'anruf' || j['backup'] == null) return false;
+    try {
+      final newCalls = [for (final c in (j['calls'] as List? ?? [])) CallRecord.fromJson(c)];
+      final newNotes = [for (final n in (j['notes'] as List? ?? [])) Note.fromJson(n)];
+      final newWords = {for (final e in (j['words'] as Map? ?? {}).entries) int.parse('${e.key}'): WordState.fromJson(e.value)};
+      level = '${j['level'] ?? level}';
+      levelReachedAt = Map<String, String>.from(j['levelReachedAt'] ?? levelReachedAt);
+      calls = newCalls;
+      notes = newNotes;
+      words = newWords;
+      speed = (j['speed'] as num?)?.toDouble() ?? speed;
+      callTimes = [for (final t in (j['callTimes'] as List? ?? callTimes)) (t as num).toInt()]..sort();
+      dailyCall = j['dailyCall'] as bool? ?? dailyCall;
+      showEnglish = j['showEnglish'] as bool? ?? showEnglish;
+      onboarded = true;
+    } catch (_) {
+      return false;
+    }
+    notifyListeners();
+    flush();
+    return true;
+  }
+
   // ── words
   WordState word(int id) => words.putIfAbsent(id, () => WordState());
   void markSeen(Iterable<int> ids) => update(() {

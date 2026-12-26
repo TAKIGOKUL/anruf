@@ -2,4 +2,6 @@
 <paths>
     <!-- path_provider's getTemporaryDirectory() is the app cache dir -->
     <cache-path name="updates" path="updates/" />
+    <!-- progress backups shared through the share sheet -->
+    <cache-path name="backup" path="backup/" />
 </paths>

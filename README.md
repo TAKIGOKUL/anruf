@@ -35,17 +35,21 @@ A push to `master` also publishes a **GitHub Release** tagged `v<major.minor>.<r
 number to decide whether an update is available. You can also start the workflow by hand from the
 Actions tab ("Run workflow").
 
-### Signing (one-time setup)
+### Signing
 
 Android only installs an update over an existing app if both are signed with the same key.
-Add these four repository secrets under **Settings → Secrets and variables → Actions**:
 
-`ANRUF_KEYSTORE_BASE64`, `ANRUF_KEYSTORE_PASSWORD`, `ANRUF_KEY_ALIAS`, `ANRUF_KEY_PASSWORD`
+- **Without any setup**, CI makes one signing key and keeps it in the GitHub Actions cache, so
+  each release installs over the previous one. GitHub drops a cache that is unused for 7 days,
+  so after a week without any build the key changes once and the app has to be reinstalled.
+- **For a key that never changes**, add two repository secrets under
+  **Settings → Secrets and variables → Actions**: `ANRUF_KEYSTORE_BASE64` and
+  `ANRUF_KEYSTORE_PASSWORD` (`ANRUF_KEY_ALIAS` and `ANRUF_KEY_PASSWORD` are optional).
+  `tool/signing_secrets.sh` makes a keystore and prints both values. Switching to this key
+  needs one reinstall.
 
-`tool/signing_secrets.sh` prints them for you. Run it with `--debug` to reuse the Flutter debug
-key of the computer you build on, so the first GitHub release installs over the copy you already
-have. Without the secrets, CI still builds, but each APK uses a throwaway key and has to be
-installed fresh.
+Before a reinstall, use **Settings → Back up progress**; after it, **Restore progress**. The
+update sheet detects a key change before installing and walks through these steps.
 
 ## Natural voice and latency
 

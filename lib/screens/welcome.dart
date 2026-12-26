@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../data.dart';
 import '../services.dart';
 import '../ui.dart';
+import '../i18n.dart';
 
 /// First-run tour: what the app does, how a call works, pick a level and the
 /// evening call times, then grant permissions. Every page has a short English
@@ -41,13 +42,29 @@ class _WelcomeScreenState extends State<WelcomeScreen> {
   }
 
   @override
+  void initState() {
+    super.initState();
+    Lang.i.addListener(_relabel);
+  }
+
+  void _relabel() => setState(() {});
+
+  @override
+  void dispose() {
+    Lang.i.removeListener(_relabel);
+    _pc.dispose();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) => Scaffold(
         body: SafeArea(
           child: Column(children: [
-            Align(
-              alignment: Alignment.centerRight,
-              child: TextButton(onPressed: _finish, child: Text(_page == _count - 1 ? ' ' : 'Überspringen')),
-            ),
+            Row(children: [
+              const Padding(padding: EdgeInsets.only(left: 12), child: LangSwitch()),
+              const Spacer(),
+              TextButton(onPressed: _finish, child: Text(_page == _count - 1 ? ' ' : L('Überspringen', 'Skip'))),
+            ]),
             Expanded(
               child: PageView(
                 controller: _pc,
@@ -55,30 +72,30 @@ class _WelcomeScreenState extends State<WelcomeScreen> {
                 children: [
                   _Page(
                     top: Image.asset('assets/images/logo.png', width: 132, height: 132),
-                    title: 'Willkommen bei Anruf',
+                    title: L('Willkommen bei Anruf', 'Welcome to Anruf'),
                     body: 'Jeden Abend ruft dich Lena aus Berlin an. Ihr sprecht ein paar Minuten über echte Alltagsthemen – '
                         'so wird Deutschsprechen zur Gewohnheit.',
-                    en: 'Every evening Lena from Berlin calls you for a short German conversation.',
+                    en: 'Every evening Lena from Berlin calls you. You talk for a few minutes about real everyday topics, so speaking German becomes a habit.',
                   ),
-                  const _Page(
+                  _Page(
                     top: _Steps(),
-                    title: 'So läuft ein Anruf',
+                    title: L('So läuft ein Anruf', 'How a call works'),
                     body: 'Lena fragt etwas. Du antwortest einfach laut. Hängst du fest, tippe auf „Hilfe“ und lies die Beispielantwort vor. '
                         'Neue Wörter landen automatisch in deinem Wortschatz.',
-                    en: 'Lena asks, you answer out loud. Stuck? Tap “Hilfe” for a sample answer.',
+                    en: 'Lena asks something and you just answer out loud. Stuck? Tap “Help” and read out the sample answer. New words go into your vocabulary automatically.',
                   ),
                   _Page(
                     top: const Icon(Icons.stairs_outlined, size: 96, color: C.amber),
-                    title: 'Wo startest du?',
+                    title: L('Wo startest du?', 'Where do you start?'),
                     body: 'Wähle dein Niveau. Du kannst es später jederzeit ändern.',
                     en: 'Pick your level. You can change it any time.',
                     extra: ListenableBuilder(
                       listenable: Store.i,
                       builder: (_, _) => Column(children: [
                         for (final (l, d) in [
-                          ('B1', 'Ich kann einfache Gespräche führen'),
-                          ('B2', 'Ich spreche schon recht flüssig'),
-                          ('C1', 'Ich will nuanciert diskutieren'),
+                          ('B1', L('Ich kann einfache Gespräche führen', 'I can hold simple conversations')),
+                          ('B2', L('Ich spreche schon recht flüssig', 'I already speak quite fluently')),
+                          ('C1', L('Ich will nuanciert diskutieren', 'I want to discuss with nuance')),
                         ])
                           Padding(
                             padding: const EdgeInsets.only(bottom: 8),
@@ -94,10 +111,10 @@ class _WelcomeScreenState extends State<WelcomeScreen> {
                   ),
                   _Page(
                     top: const Icon(Icons.nights_stay_outlined, size: 96, color: C.amber),
-                    title: 'Deine Anrufzeiten',
+                    title: L('Deine Anrufzeiten', 'Your call times'),
                     body: 'Lena ruft dich standardmäßig dreimal am Abend an. Danach fragt Android nach Erlaubnis für '
                         'Benachrichtigungen, Wecker und Mikrofon – sonst kann sie nicht klingeln.',
-                    en: 'Lena calls three times each evening. Allow notifications, alarms and the microphone so she can ring.',
+                    en: 'By default Lena calls three times each evening. Android then asks you to allow notifications, alarms and the microphone, or she can\'t ring.',
                     extra: ListenableBuilder(
                       listenable: Store.i,
                       builder: (_, _) => Wrap(spacing: 8, runSpacing: 8, alignment: WrapAlignment.center, children: [
@@ -106,7 +123,7 @@ class _WelcomeScreenState extends State<WelcomeScreen> {
                             avatar: const Icon(Icons.call, size: 16, color: C.green),
                             label: Text(fmtTime(t), style: const TextStyle(fontWeight: FontWeight.w700)),
                           ),
-                        const Text('Änderbar in den Einstellungen', style: TextStyle(color: C.muted, fontSize: 12)),
+                        Text(L('Änderbar in den Einstellungen', 'Change them in Settings'), style: TextStyle(color: C.muted, fontSize: 12)),
                       ]),
                     ),
                   ),
@@ -133,7 +150,7 @@ class _WelcomeScreenState extends State<WelcomeScreen> {
                     shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
                   ),
                   onPressed: _next,
-                  child: Text(_page == _count - 1 ? (widget.replay ? 'Fertig' : 'Los geht\'s') : 'Weiter',
+                  child: Text(_page == _count - 1 ? (widget.replay ? L('Fertig', 'Done') : L('Los geht\'s', 'Let\'s go')) : L('Weiter', 'Next'),
                       style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600)),
                 ),
               ),
@@ -156,8 +173,8 @@ class _Page extends StatelessWidget {
           const SizedBox(height: 28),
           Text(title, textAlign: TextAlign.center, style: Theme.of(context).textTheme.headlineMedium),
           const SizedBox(height: 14),
-          Text(body, textAlign: TextAlign.center, style: const TextStyle(fontSize: 16, height: 1.45)),
-          const SizedBox(height: 10),
+          Text(Lang.i.en ? en : body, textAlign: TextAlign.center, style: const TextStyle(fontSize: 16, height: 1.45)),
+          if (!Lang.i.en) const SizedBox(height: 10),
           Text(en, textAlign: TextAlign.center, style: const TextStyle(color: C.muted, fontSize: 13, fontStyle: FontStyle.italic)),
           if (extra != null) ...[const SizedBox(height: 24), extra!],
         ],
@@ -168,10 +185,10 @@ class _Steps extends StatelessWidget {
   const _Steps();
   @override
   Widget build(BuildContext context) => Column(children: [
-        const _Step(Icons.ring_volume, C.green, 'Lena klingelt'),
-        const _Step(Icons.record_voice_over, C.amber, 'Sie fragt, du antwortest'),
-        const _Step(Icons.lightbulb_outline, C.blue, '„Hilfe“ zeigt eine Beispielantwort'),
-        _Step(Icons.insights, C.levelColors['B1']!, 'Wörter & Fortschritt werden gespeichert'),
+        _Step(Icons.ring_volume, C.green, L('Lena klingelt', 'Lena rings')),
+        _Step(Icons.record_voice_over, C.amber, L('Sie fragt, du antwortest', 'She asks, you answer')),
+        _Step(Icons.lightbulb_outline, C.blue, L('„Hilfe“ zeigt eine Beispielantwort', '“Help” shows a sample answer')),
+        _Step(Icons.insights, C.levelColors['B1']!, L('Wörter & Fortschritt werden gespeichert', 'Words & progress are saved')),
       ]);
 }
 
