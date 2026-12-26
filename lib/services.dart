@@ -122,7 +122,7 @@ class Voice {
         localeId: _sttLocale,
         partialResults: true,
         listenMode: ListenMode.dictation,
-        pauseFor: const Duration(seconds: 3),
+        pauseFor: Duration(seconds: Store.i.level == 'B1' ? 5 : 4), // room to think mid-sentence
         listenFor: const Duration(seconds: 40),
         cancelOnError: true,
       ),

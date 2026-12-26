@@ -20,6 +20,9 @@ class HelpScreen extends StatelessWidget {
           const _Section('Während des Anrufs', [
             _Item(Icons.mic, '„Frei sprechen“: Antworte einfach laut. Tippe auf „Fertig“, wenn du fertig bist.',
                 'Tap the mic and answer out loud.'),
+            _Item(Icons.send, 'Nicht sprechen können? Antwort tippen und auf den Pfeil tippen. Lena reagiert genauso.',
+                'Can\'t talk right now? Type your answer and tap send.'),
+            _Item(Icons.replay, '„Langsam“: Lena wiederholt ihren letzten Satz langsamer.', 'Lena repeats her last line more slowly.'),
             _Item(Icons.lightbulb_outline, 'Glühbirne: zeigt einen Hinweis und eine Beispielantwort, die du vorlesen kannst.',
                 'The bulb shows a hint and a sample answer.'),
             _Item(Icons.translate, 'Auf Englisch tippen → übersetzen → den deutschen Satz laut sagen.',

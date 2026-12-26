@@ -45,7 +45,9 @@ class NaturalVoice {
   final ValueNotifier<bool> speaking = ValueNotifier(false);
   String? error;
 
-  final _player = AudioPlayer();
+  // Mix with other audio instead of taking audio focus, so Lena's voice does
+  // not pause music or another app's call on the phone.
+  late final _player = AudioPlayer()..setAudioContext(AudioContextConfig(focus: AudioContextConfigFocus.mixWithOthers).build());
   SendPort? _worker;
   Isolate? _isolate;
   Future<bool>? _starting;

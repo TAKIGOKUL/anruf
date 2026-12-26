@@ -13,6 +13,14 @@ spoken German (B1 → C1) through short phone-call style conversations.
   **"So funktioniert's"** help page explaining every call control, in German with English lines.
 - **Words tab, organised**: search, level filter, a topic grid with progress, topic pages grouped
   by word type (Nomen, Verben, Adjektive …) and **flashcards** that start with words you heard in calls.
+- **Lena listens**: even without the offline model she reacts to what you said (mood, topic,
+  "und du?"), recasts one beginner mistake at a time, asks a fitting follow-up, and gives an
+  easier second go when you answer in English or say "Wie bitte?". Logic in `lib/lena.dart`;
+  `flutter test test/lena_chat_test.dart --reporter expanded` prints a before/after test chat.
+- **Animated Lena**: she blinks and breathes, moves her mouth while talking, tilts her head
+  while listening (`lib/lena_avatar.dart`).
+- **Beginner-friendly calls**: type and send an answer instead of speaking, "Langsam" repeats her
+  last line slower, longer pauses before the mic stops listening.
 - **Word of the day** and a "calls today" tracker on the Heute tab.
 - **Natural voice (optional)**: a human-sounding female voice (Supertonic 3, offline, about 130 MB),
   with five styles to choose from. The system voice stays the default.

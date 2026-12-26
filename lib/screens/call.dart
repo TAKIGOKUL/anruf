@@ -6,6 +6,8 @@ import 'package:material_ui/material_ui.dart';
 
 import '../brain.dart';
 import '../data.dart';
+import '../lena.dart';
+import '../lena_avatar.dart';
 import '../models.dart';
 import '../natural_voice.dart';
 import '../services.dart';
@@ -66,10 +68,7 @@ class _IncomingCallScreenState extends State<IncomingCallScreen> with SingleTick
                     ),
                   child!,
                 ]),
-                child: const CircleAvatar(
-                    radius: 60,
-                    backgroundColor: C.amber,
-                    child: Text('L', style: TextStyle(fontSize: 48, fontWeight: FontWeight.w700, color: C.bg))),
+                child: const LenaAvatar(size: 124),
               ),
               const SizedBox(height: 36),
               Text('Lena', style: Theme.of(context).textTheme.headlineLarge),
@@ -154,6 +153,7 @@ class CallScreen extends StatefulWidget {
 
 class _CallScreenState extends State<CallScreen> {
   final _rng = Random();
+  late final _lena = Lena(_rng);
   final _lines = <_Line>[];
   final _scroll = ScrollController();
   final _enCtl = TextEditingController();
@@ -205,7 +205,7 @@ class _CallScreenState extends State<CallScreen> {
   }
 
   /// Lena says a line (re-says it after a pause interrupted it).
-  Future<void> _say(String de, {String? en}) async {
+  Future<void> _say(String de, {String? en, bool slow = false}) async {
     if (_ended || de.trim().isEmpty) return;
     await _waitIfPaused();
     final line = _Line(lena: true, de: de, en: en);
@@ -221,8 +221,28 @@ class _CallScreenState extends State<CallScreen> {
       await _waitIfPaused();
       if (_ended) return;
       _interrupted = false;
-      await Voice.i.say(de);
+      await Voice.i.say(de, speed: slow ? Store.i.speed * 0.75 : null);
       if (!_interrupted) break;
+    }
+    // A short breath after each line, so a beginner can take it in before replying.
+    if (!_ended) await Future.delayed(const Duration(milliseconds: 350));
+  }
+
+  /// Lena says her last line again, about a quarter slower.
+  void _repeatSlow() {
+    if (_currentLena.isEmpty) return;
+    Voice.i.say(_currentLena, speed: Store.i.speed * 0.7);
+  }
+
+  /// German version of an English answer, for Lena to model back (null if
+  /// the answer is not English or the translator is not available).
+  Future<String?> _recastIfEnglish(String answer) async {
+    if (!Lena.analyze(answer).english) return null;
+    try {
+      if (!await Translator.i.ready()) return null;
+      return await Translator.i.toGerman(answer).timeout(const Duration(seconds: 3));
+    } catch (_) {
+      return null;
     }
   }
 
@@ -235,7 +255,7 @@ class _CallScreenState extends State<CallScreen> {
     return r;
   }
 
-  Future<_Answer?> _awaitAnswer({String hintEn = '', String modelDe = '', String modelEn = '', String tip = ''}) async {
+  Future<_Answer?> _awaitAnswer({String hintEn = '', String modelDe = '', String modelEn = '', String tip = '', bool retry = false}) async {
     if (_ended) return null;
     _answer = Completer<_Answer>();
     setState(() {
@@ -254,8 +274,12 @@ class _CallScreenState extends State<CallScreen> {
     _scrollDown();
     final a = await _answer!.future;
     if (_ended) return null;
-    _scores.add(a.score);
-    _turnsDone++;
+    if (retry && _scores.isNotEmpty) {
+      _scores[_scores.length - 1] = max(_scores.last, a.score); // a second go replaces the first, same turn
+    } else {
+      _scores.add(a.score);
+      _turnsDone++;
+    }
     return a;
   }
 
@@ -285,10 +309,9 @@ class _CallScreenState extends State<CallScreen> {
       if (a == null) return;
       final last = r == smallTalkRounds - 1;
       final smart = await _think(() => Brain.i.chat(level: Store.i.level, asked: asked, answer: a.de, lastRound: last));
-      final reply = smart ??
-          (last
-              ? '${_pick(st.reactions['positive'], 'Schön!')} Lass uns jetzt zusammen etwas üben.'
-              : '${_pick(st.reactions['neutral'], 'Verstehe.')} ${opener.followups.isEmpty ? 'Und was hast du heute Abend noch vor?' : opener.followups[r % opener.followups.length]}');
+      // Without the offline model, Lena still reacts to what was said:
+      // mood, topic, a question back, one gentle correction, a fitting follow-up.
+      final reply = smart ?? _lena.smallTalk(a.de, last: last, scripted: opener.followups, recast: await _recastIfEnglish(a.de));
       await _say(reply);
       asked = reply;
     }
@@ -301,16 +324,30 @@ class _CallScreenState extends State<CallScreen> {
         if (_ended) return;
         _seenWords.addAll(t.keywords.expand((k) => Content.i.index.find(k)));
         await _say(t.callerDe, en: t.callerEn);
-        final a = await _awaitAnswer(hintEn: t.hintEn, modelDe: t.modelDe, modelEn: t.modelEn, tip: t.tip);
+        var a = await _awaitAnswer(hintEn: t.hintEn, modelDe: t.modelDe, modelEn: t.modelEn, tip: t.tip);
         if (a == null) return;
+        final answer = a.de;
         final smart = await _think(() => Brain.i.react(
               level: sc.level,
               role: sc.roleEn.isNotEmpty ? sc.roleEn : sc.role,
               asked: t.callerDe,
-              answer: a.de,
+              answer: answer,
               freeSpeech: _enCtl.text.trim().isEmpty,
             ));
-        await _say(smart ?? t.reactionDe);
+        if (smart != null) {
+          await _say(smart);
+          continue;
+        }
+        // Off-target, English or "Wie bitte?": one easier second go, said slowly.
+        var retried = false;
+        if (_lena.needsRetry(t, a.de)) {
+          await _say(_lena.retryPrompt(t, a.de, recast: await _recastIfEnglish(a.de)), slow: true);
+          final b = await _awaitAnswer(hintEn: t.hintEn, modelDe: t.modelDe, modelEn: t.modelEn, tip: t.tip, retry: true);
+          if (b == null) return;
+          a = b;
+          retried = true;
+        }
+        await _say(_lena.scenarioReaction(t, a.de, more: !identical(t, sc.turns.last), retried: retried));
       }
       await _say(sc.outroDe, en: sc.outroEn.isEmpty ? null : sc.outroEn);
     }
@@ -358,7 +395,7 @@ class _CallScreenState extends State<CallScreen> {
     final target = _deCtl.text.trim();
     if (target.isEmpty) {
       // Free speech: any clearly recognised German sentence counts.
-      final ok = Verifier.tokens(heard).length >= 2;
+      final ok = Verifier.tokens(heard).isNotEmpty; // "gut" is a fine beginner answer
       setState(() {
         _heard = heard;
         _phase = Phase.yourTurn;
@@ -387,6 +424,16 @@ class _CallScreenState extends State<CallScreen> {
     setState(() => _lines.add(_Line(lena: false, de: de, en: _enCtl.text.trim().isEmpty ? null : _enCtl.text.trim(), match: r)));
     _scrollDown();
     _answer?.complete(_Answer(de, score));
+  }
+
+  /// A typed answer, for when speaking is not possible (on a call, in public,
+  /// or the recogniser keeps mishearing).
+  void _sendTyped() {
+    final de = _deCtl.text.trim();
+    if (de.isEmpty) return;
+    FocusScope.of(context).unfocus();
+    _attempts++;
+    _accept(de, 0.7, null);
   }
 
   void _skip() {
@@ -592,11 +639,15 @@ class _CallScreenState extends State<CallScreen> {
         child: Row(children: [
           ValueListenableBuilder(
             valueListenable: Voice.i.speaking,
-            builder: (_, speaking, _) => AnimatedContainer(
-              duration: const Duration(milliseconds: 250),
-              padding: const EdgeInsets.all(3),
-              decoration: BoxDecoration(shape: BoxShape.circle, border: Border.all(color: speaking ? C.amber : Colors.transparent, width: 2)),
-              child: const CircleAvatar(radius: 21, backgroundColor: C.amber, child: Text('L', style: TextStyle(fontWeight: FontWeight.w700, color: C.bg))),
+            builder: (_, speaking, _) => LenaAvatar(
+              size: 58,
+              mood: speaking
+                  ? LenaMood.talking
+                  : switch (_phase) {
+                      Phase.listening => LenaMood.listening,
+                      Phase.thinking => LenaMood.thinking,
+                      _ => LenaMood.idle,
+                    },
             ),
           ),
           const SizedBox(width: 12),
@@ -757,9 +808,18 @@ class _CallScreenState extends State<CallScreen> {
           onChanged: (_) => setState(() => _result = null),
           style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w500),
           decoration: InputDecoration(
-            hintText: 'Deutscher Satz (oder direkt frei sprechen)',
+            hintText: 'Deutsch tippen und senden, oder frei sprechen',
             isDense: true,
-            suffixIcon: _deCtl.text.isEmpty ? null : IconButton(icon: const Icon(Icons.volume_up, size: 20), onPressed: () => Voice.i.say(_deCtl.text)),
+            suffixIcon: _deCtl.text.isEmpty
+                ? null
+                : Row(mainAxisSize: MainAxisSize.min, children: [
+                    IconButton(icon: const Icon(Icons.volume_up, size: 20), onPressed: () => Voice.i.say(_deCtl.text)),
+                    IconButton(
+                      icon: const Icon(Icons.send, size: 20, color: C.amber),
+                      tooltip: 'Ohne Sprechen senden',
+                      onPressed: listening ? null : _sendTyped,
+                    ),
+                  ]),
           ),
         ),
         if (listening || _heard.isNotEmpty || r != null) ...[
@@ -798,7 +858,20 @@ class _CallScreenState extends State<CallScreen> {
             ),
           ),
           const Spacer(),
-          const SizedBox(width: 64),
+          SizedBox(
+            width: 64,
+            child: InkWell(
+              onTap: listening ? null : _repeatSlow,
+              borderRadius: BorderRadius.circular(12),
+              child: const Padding(
+                padding: EdgeInsets.symmetric(vertical: 4),
+                child: Column(mainAxisSize: MainAxisSize.min, children: [
+                  Icon(Icons.replay, size: 20, color: C.muted),
+                  Text('Langsam', style: TextStyle(color: C.muted, fontSize: 11)),
+                ]),
+              ),
+            ),
+          ),
         ]),
       ]),
     );
