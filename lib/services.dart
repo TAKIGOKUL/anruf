@@ -193,6 +193,9 @@ class CallAlarm {
   static const _testId = 1950;
   final plugin = FlutterLocalNotificationsPlugin();
   CallTap? onTap;
+  VoidCallback? onVocab; // the vocabulary reminder was tapped
+  bool launchedByVocab = false;
+  static const _vocabId = 1960;
 
   AndroidFlutterLocalNotificationsPlugin? get _android =>
       plugin.resolvePlatformSpecificImplementation<AndroidFlutterLocalNotificationsPlugin>();
@@ -206,11 +209,16 @@ class CallAlarm {
     await plugin.initialize(
       settings: const InitializationSettings(android: AndroidInitializationSettings('@mipmap/ic_launcher')),
       onDidReceiveNotificationResponse: (r) {
+        if (r.payload == 'vocab') return onVocab?.call();
         if (r.actionId == 'decline') return;
         onTap?.call(r.actionId == 'answer');
       },
     );
     final launch = await plugin.getNotificationAppLaunchDetails();
+    if (launch?.notificationResponse?.payload == 'vocab') {
+      launchedByVocab = launch?.didNotificationLaunchApp ?? false;
+      return false;
+    }
     return (launch?.didNotificationLaunchApp ?? false) && launch?.notificationResponse?.actionId != 'decline';
   }
 
@@ -258,6 +266,7 @@ class CallAlarm {
     for (var k = 0; k < 10; k++) {
       await plugin.cancel(id: _id + k);
     }
+    await scheduleVocab();
     if (!Store.i.dailyCall) return;
     final now = tz.TZDateTime.now(tz.local);
     final exact = await _android?.canScheduleExactNotifications() ?? false;
@@ -275,6 +284,33 @@ class CallAlarm {
         matchDateTimeComponents: DateTimeComponents.time,
       );
     }
+  }
+
+  /// One quiet daily reminder to practise words, an hour before the first call.
+  Future<void> scheduleVocab() async {
+    final reviewCount = Store.i.words.values.where((w) => !w.learned && w.seen > 0).length;
+    await plugin.cancel(id: _vocabId);
+    if (!Store.i.vocabReminder) return;
+    final first = Store.i.callTimes.isEmpty ? 19 * 60 : Store.i.callTimes.first;
+    final minutes = (first - 60).clamp(0, 24 * 60 - 1);
+    final now = tz.TZDateTime.now(tz.local);
+    var at = tz.TZDateTime(tz.local, now.year, now.month, now.day, minutes ~/ 60, minutes % 60);
+    if (!at.isAfter(now)) at = at.add(const Duration(days: 1));
+    await plugin.zonedSchedule(
+      id: _vocabId,
+      scheduledDate: at,
+      notificationDetails: const NotificationDetails(
+        android: AndroidNotificationDetails('anruf_vocab_v1', 'Wörter-Erinnerung',
+            channelDescription: 'Eine kurze tägliche Erinnerung, Wörter zu üben.', importance: Importance.defaultImportance, autoCancel: true),
+      ),
+      androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
+      title: 'Wörter üben 📚',
+      body: reviewCount > 0
+          ? '$reviewCount Wörter aus deinen Anrufen warten. Zwei Minuten Karteikarten?'
+          : 'Zwei Minuten Karteikarten vor Lenas Anruf?',
+      payload: 'vocab',
+      matchDateTimeComponents: DateTimeComponents.time,
+    );
   }
 
   /// Rings in 10 seconds, to test the call on the lock screen.

@@ -511,6 +511,9 @@ class _CallScreenState extends State<CallScreen> {
       isDismissible: false,
       builder: (_) => _Summary(rec: rec, newWords: Store.i.learnedCount() - before, usedBrain: _usedBrain),
     );
+    // After every call the learner lands on Progress to see what changed.
+    homeTab.value = 2;
+    CallAlarm.i.scheduleVocab(); // the reminder's word count changed
     if (mounted) Navigator.pop(context);
   }
 
@@ -941,8 +944,26 @@ class _Summary extends StatelessWidget {
           const SizedBox(height: 10),
           Text(L('Lena hat mit dem Offline-KI-Modell auf deine Antworten reagiert.', 'Lena answered you with the offline AI model.'), style: TextStyle(color: C.muted, fontSize: 12)),
         ],
+        if (Store.i.notes.isEmpty) ...[
+          const SizedBox(height: 12),
+          Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            const Icon(Icons.lightbulb_outline, color: C.amber, size: 18),
+            const SizedBox(width: 8),
+            Expanded(
+              child: Text(
+                  L('Tipp: Drück im nächsten Anruf lange auf eine Sprechblase, um den Satz in deinen Notizen zu speichern.',
+                      'Tip: in your next call, long-press a speech bubble to save that sentence to your notes.'),
+                  style: const TextStyle(color: C.muted, fontSize: 13)),
+            ),
+          ]),
+        ],
         const SizedBox(height: 20),
-        SizedBox(width: double.infinity, child: FilledButton(onPressed: () => Navigator.pop(context), child: Text(L('Fertig', 'Done')))),
+        SizedBox(
+            width: double.infinity,
+            child: FilledButton.icon(
+                icon: const Icon(Icons.insights),
+                onPressed: () => Navigator.pop(context),
+                label: Text(L('Fortschritt ansehen', 'See my progress')))),
       ]),
     );
   }

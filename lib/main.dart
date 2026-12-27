@@ -23,6 +23,7 @@ Future<void> main() async {
   final r = await Future.wait<Object?>([Store.i.load(), Content.i.load(), CallAlarm.i.init(), Lang.i.load()]);
   final launchedByCall = r[2] as bool;
   CallAlarm.i.onTap = (answered) => openCall(answered: answered);
+  CallAlarm.i.onVocab = openDailyFlashcards;
   runApp(AnrufApp(launchedByCall: launchedByCall));
   Voice.i.init();
   Brain.i.init();
@@ -39,6 +40,14 @@ void openCall({bool answered = false}) {
     fullscreenDialog: true,
     builder: (_) => answered ? const CallScreen() : const IncomingCallScreen(),
   ));
+}
+
+/// From the vocabulary reminder: the Words tab with today's flashcards on top.
+void openDailyFlashcards() {
+  homeTab.value = 1;
+  final ctx = navKey.currentContext;
+  final set = dailyPracticeSet();
+  if (ctx != null && set.isNotEmpty) openFlashcards(ctx, set, L('Üben', 'Practise'));
 }
 
 class AnrufApp extends StatefulWidget {
@@ -58,6 +67,7 @@ class _AnrufAppState extends State<AnrufApp> {
     super.initState();
     _life;
     if (widget.launchedByCall) WidgetsBinding.instance.addPostFrameCallback((_) => openCall());
+    if (CallAlarm.i.launchedByVocab && _onboarded) WidgetsBinding.instance.addPostFrameCallback((_) => openDailyFlashcards());
   }
 
   @override
@@ -85,18 +95,19 @@ class HomeShell extends StatefulWidget {
 }
 
 class _HomeShellState extends State<HomeShell> {
-  int tab = 0;
   static const pages = [TodayScreen(), VocabScreen(), ProgressScreen(), NotesScreen()];
 
   @override
   Widget build(BuildContext context) => ValueListenableBuilder(
         valueListenable: Lang.i,
         // Keyed by language so every tab redraws its text when the switch is flipped.
-        builder: (_, lang, _) => Scaffold(
+        builder: (_, lang, _) => ValueListenableBuilder(
+        valueListenable: homeTab,
+        builder: (_, tab, _) => Scaffold(
         body: SafeArea(child: KeyedSubtree(key: ValueKey(lang), child: IndexedStack(index: tab, children: pages))),
         bottomNavigationBar: NavigationBar(
           selectedIndex: tab,
-          onDestinationSelected: (i) => setState(() => tab = i),
+          onDestinationSelected: (i) => homeTab.value = i,
           destinations: [
             NavigationDestination(icon: Icon(Icons.call_outlined), selectedIcon: Icon(Icons.call), label: L('Heute', 'Today')),
             NavigationDestination(icon: Icon(Icons.menu_book_outlined), selectedIcon: Icon(Icons.menu_book), label: L('Wörter', 'Words')),
@@ -104,6 +115,7 @@ class _HomeShellState extends State<HomeShell> {
             NavigationDestination(icon: Icon(Icons.edit_note_outlined), selectedIcon: Icon(Icons.edit_note), label: L('Notizen', 'Notes')),
           ],
         ),
+      ),
       ),
       );
 }

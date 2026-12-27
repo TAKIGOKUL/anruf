@@ -176,9 +176,11 @@ class _VocabScreenState extends State<VocabScreen> {
             ),
           ]),
         ),
-        FilledButton(
-          onPressed: set.isEmpty ? null : () => openFlashcards(context, set, L('Üben', 'Practise')),
-          child: Text(L('Üben', 'Practise')),
+        Shimmer(
+          child: FilledButton(
+            onPressed: set.isEmpty ? null : () => openFlashcards(context, set, L('Üben', 'Practise')),
+            child: Text(L('Üben', 'Practise')),
+          ),
         ),
       ]),
     );
@@ -265,10 +267,13 @@ class _TopicScreenState extends State<TopicScreen> {
             appBar: AppBar(title: Text(topicLabelOf(topicLabels, widget.topic) ?? widget.topic)),
             floatingActionButton: unlearned.isEmpty
                 ? null
-                : FloatingActionButton.extended(
-                    onPressed: () => openFlashcards(context, unlearned.take(15).toList(), topicLabelOf(topicLabels, widget.topic) ?? ''),
-                    icon: const Icon(Icons.style_outlined),
-                    label: Text(L('Karteikarten', 'Flashcards')),
+                : Shimmer(
+                    radius: const BorderRadius.all(Radius.circular(16)),
+                    child: FloatingActionButton.extended(
+                      onPressed: () => openFlashcards(context, unlearned.take(15).toList(), topicLabelOf(topicLabels, widget.topic) ?? ''),
+                      icon: const Icon(Icons.style_outlined),
+                      label: Text(L('Karteikarten', 'Flashcards')),
+                    ),
                   ),
             body: Column(children: [
               Padding(
@@ -302,6 +307,19 @@ class _TopicScreenState extends State<TopicScreen> {
           );
         },
       );
+}
+
+/// Words from the learner's calls that aren't learned yet, most seen first.
+List<VocabEntry> wordsToReview() => [
+      for (final e in Store.i.words.entries)
+        if (!e.value.learned && e.value.seen > 0 && Content.i.byId[e.key]?.level == Store.i.level) Content.i.byId[e.key]!,
+    ]..sort((a, b) => Store.i.word(b.id).seen.compareTo(Store.i.word(a.id).seen));
+
+/// Review words first, then new words at the learner's level (15 at most).
+List<VocabEntry> dailyPracticeSet() {
+  final review = wordsToReview();
+  final fresh = Content.i.wordsAt(Store.i.level).where((v) => !Store.i.word(v.id).learned && !review.contains(v)).toList();
+  return [...review, ...fresh].take(15).toList();
 }
 
 Future<void> openFlashcards(BuildContext context, List<VocabEntry> words, String title) =>

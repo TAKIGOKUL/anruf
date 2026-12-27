@@ -10,6 +10,7 @@ import '../updater.dart';
 import 'call.dart';
 import 'help.dart';
 import 'settings.dart';
+import 'vocab.dart';
 import '../i18n.dart';
 
 class TodayScreen extends StatefulWidget {
@@ -24,6 +25,66 @@ class _TodayScreenState extends State<TodayScreen> {
   void initState() {
     super.initState();
     _tick = Timer.periodic(const Duration(seconds: 30), (_) => setState(() {}));
+    WidgetsBinding.instance.addPostFrameCallback((_) => Future.delayed(const Duration(milliseconds: 900), _vocabPopup));
+  }
+
+  /// Once a day, a small pop-up with three words to practise.
+  Future<void> _vocabPopup() async {
+    final s = Store.i;
+    final today = DateTime.now().toIso8601String().substring(0, 10);
+    if (!mounted || !s.onboarded || s.vocabPopupDay == today || ModalRoute.of(context)?.isCurrent != true) return;
+    final set = dailyPracticeSet();
+    if (set.isEmpty) return;
+    s.update(() => s.vocabPopupDay = today);
+    final review = wordsToReview().length;
+    await showModalBottomSheet(
+      context: context,
+      backgroundColor: C.surface,
+      showDragHandle: true,
+      builder: (c) => Padding(
+        padding: const EdgeInsets.fromLTRB(24, 0, 24, 24),
+        child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Text(L('Wörter des Tages', 'Words of the day'), style: Theme.of(c).textTheme.headlineMedium),
+          const SizedBox(height: 4),
+          Text(
+              review > 0
+                  ? L('$review Wörter aus deinen Anrufen warten aufs Wiederholen.', '$review words from your calls are waiting for review.')
+                  : L('Drei neue Wörter auf deinem Niveau.', 'Three new words at your level.'),
+              style: const TextStyle(color: C.muted)),
+          const SizedBox(height: 14),
+          for (final v in set.take(3))
+            Padding(
+              padding: const EdgeInsets.only(bottom: 10),
+              child: InkWell(
+                onTap: () => Voice.i.say(v.de),
+                borderRadius: BorderRadius.circular(12),
+                child: Row(children: [
+                  const Icon(Icons.volume_up, size: 18, color: C.muted),
+                  const SizedBox(width: 10),
+                  Expanded(child: Text(v.de, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w600))),
+                  Flexible(child: Text(v.en, textAlign: TextAlign.right, style: const TextStyle(color: C.muted))),
+                ]),
+              ),
+            ),
+          const SizedBox(height: 8),
+          Row(children: [
+            Expanded(child: TextButton(onPressed: () => Navigator.pop(c), child: Text(L('Später', 'Later')))),
+            const SizedBox(width: 10),
+            Expanded(
+              child: Shimmer(
+                child: FilledButton(
+                  onPressed: () {
+                    Navigator.pop(c);
+                    openFlashcards(context, set, L('Üben', 'Practise'));
+                  },
+                  child: Text(L('Jetzt üben', 'Practise now')),
+                ),
+              ),
+            ),
+          ]),
+        ]),
+      ),
+    );
   }
 
   @override

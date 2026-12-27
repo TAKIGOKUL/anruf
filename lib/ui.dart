@@ -107,3 +107,81 @@ String fmtDuration(int seconds) {
   final m = seconds ~/ 60, s = seconds % 60;
   return '${m.toString().padLeft(2, '0')}:${s.toString().padLeft(2, '0')}';
 }
+
+
+/// Which bottom tab the home screen shows. Set it to switch tabs from anywhere
+/// (for example 2 = Progress after a call).
+final homeTab = ValueNotifier<int>(0);
+
+/// Breathes (a slow, small grow and shrink) and sends a soft shine across its
+/// child now and then, to draw the eye to a button. Turns itself off when the
+/// phone asks for reduced motion.
+class Shimmer extends StatefulWidget {
+  final Widget child;
+  final BorderRadius radius;
+  const Shimmer({super.key, required this.child, this.radius = const BorderRadius.all(Radius.circular(99))});
+  @override
+  State<Shimmer> createState() => _ShimmerState();
+}
+
+class _ShimmerState extends State<Shimmer> with SingleTickerProviderStateMixin {
+  late final AnimationController _c = AnimationController(vsync: this, duration: const Duration(milliseconds: 2800))..repeat();
+
+  @override
+  void dispose() {
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    if (MediaQuery.maybeDisableAnimationsOf(context) ?? false) return widget.child;
+    return RepaintBoundary(
+      child: AnimatedBuilder(
+        animation: _c,
+        child: widget.child,
+        builder: (_, child) {
+          final t = _c.value;
+          // Breathing: one slow in and out per cycle.
+          final scale = 1 + 0.045 * (0.5 - 0.5 * _cos(t * 2 * 3.141592653589793));
+          // Shine: a light band sweeps across in the first 40 % of the cycle.
+          final sweep = (t / 0.4).clamp(0.0, 1.0);
+          return Transform.scale(
+            scale: scale,
+            child: Stack(children: [
+              child!,
+              if (t < 0.4)
+                Positioned.fill(
+                  child: IgnorePointer(
+                    child: ClipRRect(
+                      borderRadius: widget.radius,
+                      child: DecoratedBox(
+                        decoration: BoxDecoration(
+                          gradient: LinearGradient(
+                            begin: Alignment(-1.6 + 3.2 * sweep, -0.4),
+                            end: Alignment(-0.9 + 3.2 * sweep, 0.4),
+                            colors: const [Color(0x00FFFFFF), Color(0x55FFFFFF), Color(0x00FFFFFF)],
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+            ]),
+          );
+        },
+      ),
+    );
+  }
+
+  static double _cos(double x) {
+    // Small cosine without importing dart:math into the UI tokens file.
+    x = x % (2 * 3.141592653589793);
+    var term = 1.0, sum = 1.0;
+    for (var n = 1; n < 10; n++) {
+      term *= -x * x / ((2 * n - 1) * (2 * n));
+      sum += term;
+    }
+    return sum;
+  }
+}

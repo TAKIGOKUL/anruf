@@ -1,6 +1,9 @@
 import 'package:anruf/data.dart';
+import 'package:anruf/i18n.dart';
 import 'package:anruf/natural_voice.dart';
+import 'package:anruf/ui.dart';
 import 'package:anruf/updater.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
@@ -45,5 +48,24 @@ void main() {
     expect(c.length, greaterThanOrEqualTo(3));
     expect(c.first, 'Hallo!');
     expect(c.every((x) => x.trim().isNotEmpty), isTrue);
+  });
+
+  test('install failures name the real reason', () {
+    Lang.i.value = 'en';
+    expect(Updater.describeInstallStatus(-1, ''), isNull);
+    expect(Updater.describeInstallStatus(4, 'INSTALL_FAILED_VERSION_DOWNGRADE'), contains('newer'));
+    expect(Updater.describeInstallStatus(1, 'INSTALL_FAILED_UPDATE_INCOMPATIBLE: signatures do not match'), contains('different key'));
+    expect(Updater.describeInstallStatus(2, 'blocked by Play Protect'), contains('Play Protect'));
+    Lang.i.value = 'de';
+  });
+
+  testWidgets('the shimmering button still taps', (tester) async {
+    var taps = 0;
+    await tester.pumpWidget(MaterialApp(home: Scaffold(body: Center(child: Shimmer(child: FilledButton(onPressed: () => taps++, child: const Text('Üben')))))));
+    for (var i = 0; i < 12; i++) {
+      await tester.pump(const Duration(milliseconds: 250));
+    }
+    await tester.tap(find.text('Üben'));
+    expect(taps, 1);
   });
 }

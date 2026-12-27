@@ -252,6 +252,9 @@ class Store extends ChangeNotifier {
   String naturalVoiceId = '';
   String? voiceName;
   bool showEnglish = false; // show caller subtitles by default
+  bool vocabReminder = true; // daily notification with words to review
+  bool notesTipSeen = false;
+  String vocabPopupDay = ''; // last day the vocabulary pop-up was shown
 
   Future<void> load() async {
     _p = await SharedPreferences.getInstance();
@@ -272,6 +275,9 @@ class Store extends ChangeNotifier {
     dailyCall = _p.getBool('dailyCall') ?? true;
     voiceName = _p.getString('voiceName');
     showEnglish = _p.getBool('showEnglish') ?? false;
+    vocabReminder = _p.getBool('vocabReminder') ?? true;
+    notesTipSeen = _p.getBool('notesTipSeen') ?? false;
+    vocabPopupDay = _p.getString('vocabPopupDay') ?? '';
   }
 
   Timer? _saveTimer;
@@ -301,6 +307,9 @@ class Store extends ChangeNotifier {
     _p.setString('naturalVoiceId', naturalVoiceId);
     if (voiceName != null) _p.setString('voiceName', voiceName!);
     _p.setBool('showEnglish', showEnglish);
+    _p.setBool('vocabReminder', vocabReminder);
+    _p.setBool('notesTipSeen', notesTipSeen);
+    _p.setString('vocabPopupDay', vocabPopupDay);
   }
 
   void update(VoidCallback f) {

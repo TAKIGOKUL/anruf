@@ -186,6 +186,16 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 setState(() {});
               },
             ),
+            SwitchListTile(
+              title: Text(L('Wörter-Erinnerung', 'Vocabulary reminder')),
+              subtitle: Text(L('Jeden Tag eine Stunde vor dem ersten Anruf: kurz Karteikarten üben.', 'Every day, an hour before the first call: a quick flashcard session.')),
+              value: s.vocabReminder,
+              onChanged: (v) async {
+                s.update(() => s.vocabReminder = v);
+                setState(() {});
+                await CallAlarm.i.scheduleVocab();
+              },
+            ),
             for (var i = 0; i < s.callTimes.length; i++)
               ListTile(
                 leading: const Icon(Icons.schedule, color: C.muted),
