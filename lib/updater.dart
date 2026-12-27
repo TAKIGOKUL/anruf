@@ -95,6 +95,13 @@ class Updater {
     await check();
   }
 
+  /// True when this release's APK is already downloaded in full, so the
+  /// button can install straight away.
+  Future<bool> isDownloaded(Release r) async {
+    final file = File('${(await _dir()).path}/anruf-${r.version}.apk');
+    return r.size > 0 && file.existsSync() && file.lengthSync() == r.size;
+  }
+
   Future<Directory> _dir() async {
     final dir = Directory('${(await getTemporaryDirectory()).path}/updates');
     await dir.create(recursive: true);
@@ -207,24 +214,38 @@ class Updater {
   Future<void> _onNative(MethodCall call) async {
     if (call.method != 'installStatus') return;
     final m = Map<String, dynamic>.from(call.arguments as Map);
-    installMessage.value = describeInstallStatus(m['status'] as int? ?? -99, '${m['message'] ?? ''}');
+    final status = m['status'] as int? ?? -99;
+    if (status == 4) deleteDownload();
+    installMessage.value = describeInstallStatus(status, '${m['message'] ?? ''}');
   }
 
   /// Plain words for PackageInstaller's status codes.
-  static String? describeInstallStatus(int status, String detail) => switch (status) {
-        -1 => null, // waiting for the user to confirm
-        0 => L('Update installiert.', 'Update installed.'),
-        3 => L('Installation abgebrochen. Tippe nochmal, wenn du willst.', 'Install cancelled. Tap again whenever you like.'),
-        5 => L('Android lehnt das Update ab, weil es mit einem anderen Schlüssel signiert ist als deine App. '
-                'Sichere deinen Fortschritt, deinstalliere Anruf und installiere die neue Version von der Release-Seite.',
-            'Android refused the update because it is signed with a different key than your app. '
-                'Back up your progress, uninstall Anruf and install the new version from the release page.'),
-        6 => L('Nicht genug Speicherplatz für das Update.', 'Not enough storage space for the update.'),
-        7 => L('Dieses Update passt nicht zu deinem Handy.', 'This update is not compatible with your phone.'),
-        4 => L('Die Update-Datei ist beschädigt. Tippe nochmal, um sie neu zu laden.', 'The update file is damaged. Tap again to download it again.'),
-        2 => L('Android hat die Installation blockiert.', 'Android blocked the install.'),
-        _ => L('Installation fehlgeschlagen', 'Install failed') + (detail.isEmpty ? '.' : ': $detail'),
-      };
+  static String? describeInstallStatus(int status, String detail) {
+    final d = detail.toUpperCase();
+    final why = detail.isEmpty ? '' : L(' (Android sagt: $detail)', ' (Android says: $detail)');
+    if (status == -1) return null; // waiting for the user to confirm
+    if (status == 0) return L('Update installiert.', 'Update installed.');
+    if (status == 3) return L('Installation abgebrochen. Tippe nochmal, wenn du willst.', 'Install cancelled. Tap again whenever you like.');
+    if (d.contains('DOWNGRADE')) {
+      return L('Android lehnt das Update ab, weil deine installierte Version neuer ist.$why',
+          'Android refused the update because the version you have installed is newer.$why');
+    }
+    if (status == 5 || d.contains('SIGNATURE') || d.contains('UPDATE_INCOMPATIBLE')) {
+      return L(
+          'Android lehnt das Update ab, weil es mit einem anderen Schlüssel signiert ist als deine App. '
+              'Sichere deinen Fortschritt, deinstalliere Anruf und installiere die neue Version von der Release-Seite.$why',
+          'Android refused the update because it is signed with a different key than your app. '
+              'Back up your progress, uninstall Anruf and install the new version from the release page.$why');
+    }
+    return switch (status) {
+      6 => L('Nicht genug Speicherplatz für das Update.$why', 'Not enough storage space for the update.$why'),
+      7 => L('Dieses Update passt nicht zu deinem Handy.$why', 'This update is not compatible with your phone.$why'),
+      4 => L('Android konnte die Update-Datei nicht verwenden. Tippe nochmal, um sie neu zu laden.$why',
+          'Android could not use the update file. Tap again to download it again.$why'),
+      2 => L('Android oder Play Protect hat die Installation blockiert.$why', 'Android or Play Protect blocked the install.$why'),
+      _ => L('Installation fehlgeschlagen.$why', 'Install failed.$why'),
+    };
+  }
 }
 
 /// Progress backup to a file the user keeps (Downloads and/or the share sheet).
@@ -295,12 +316,17 @@ class _UpdateSheetState extends State<_UpdateSheet> with WidgetsBindingObserver 
   bool _busy = false;
   bool _keyMismatch = false;
   File? _apk; // downloaded and waiting for the install permission
+  bool _waitingForPermission = false; // sent to settings before the download
+  bool _ready = false; // the APK is already downloaded in full
 
   @override
   void initState() {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
     Updater.i.installMessage.addListener(_onInstall);
+    Updater.i.isDownloaded(widget.r).then((v) {
+      if (mounted) setState(() => _ready = v);
+    });
   }
 
   @override
@@ -322,7 +348,15 @@ class _UpdateSheetState extends State<_UpdateSheet> with WidgetsBindingObserver 
   /// Back from "allow installs" in Android settings: carry on without a second tap.
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
-    if (state == AppLifecycleState.resumed && _apk != null && !_busy) _install(_apk!);
+    if (state != AppLifecycleState.resumed || _busy) return;
+    if (_apk != null) {
+      _install(_apk!);
+    } else if (_waitingForPermission) {
+      _waitingForPermission = false;
+      Updater.i.canInstall().then((ok) {
+        if (ok && mounted) _go();
+      });
+    }
   }
 
   Future<void> _go() async {
@@ -331,7 +365,22 @@ class _UpdateSheetState extends State<_UpdateSheet> with WidgetsBindingObserver 
       _msg = null;
     });
     try {
+      // Ask for the install permission first, so the trip to Android settings
+      // happens before the download and nothing has to be fetched twice.
+      if (!await Updater.i.canInstall()) {
+        _waitingForPermission = true;
+        if (mounted) {
+          setState(() {
+            _msg = L('Erlaube Anruf einmalig, Apps zu installieren, und komm dann zurück. Danach lädt und installiert es von selbst.',
+                'Allow Anruf to install apps once, then come back. It downloads and installs by itself afterwards.');
+            _busy = false;
+          });
+        }
+        await Updater.i.openInstallSettings();
+        return;
+      }
       final apk = await Updater.i.download(widget.r);
+      if (mounted) setState(() => _ready = true);
       final sig = await Updater.i.checkApk(apk);
       if (sig == 'invalid') {
         await Updater.i.deleteDownload();
@@ -463,8 +512,12 @@ class _UpdateSheetState extends State<_UpdateSheet> with WidgetsBindingObserver 
             SizedBox(
               width: double.infinity,
               child: FilledButton.icon(
-                icon: const Icon(Icons.download),
-                label: Text(_busy ? L('Bitte warten…', 'Please wait…') : L('Herunterladen & installieren', 'Download & install')),
+                icon: Icon(_ready ? Icons.system_update : Icons.download),
+                label: Text(_busy
+                    ? L('Bitte warten…', 'Please wait…')
+                    : _ready
+                        ? L('Installieren', 'Install')
+                        : L('Herunterladen & installieren', 'Download & install')),
                 onPressed: _busy ? null : _go,
               ),
             ),
